@@ -1,6 +1,21 @@
 [
   {
     "id": 1,
+    "titulo": "Palmeiras conquista pela quarta vez a Libertadores da América",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/palmeiras-conquista-pela-quarta-vez-libertadores-da-america",
+    "resumo": "Com um gol do paraguaio Ramón Sosa, aos 6 minutos do segundo tempo, o Palmeiras superou o Estudiantes de La Plata (Argentina) por 1 a 0 e sagrou-se tetracampeão da Libert...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-11-28",
+    "hora": "Há 2h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 2,
     "titulo": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
@@ -10,12 +25,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 1h",
+    "hora": "Há 6h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 2,
+    "id": 3,
     "titulo": "Grécia encontra dois migrantes mortos e resgata 41 perto de Creta",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/grecia-encontra-migrantes-mortos-e-resgata-41-perto-de-creta",
@@ -25,12 +40,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 2h",
+    "hora": "Há 7h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 3,
+    "id": 4,
     "titulo": "“Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco",
@@ -40,12 +55,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 2h",
+    "hora": "Há 7h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 4,
+    "id": 5,
     "titulo": "Linha 17-Ouro do Metrô de São Paulo volta a operar após falha",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/linha-17-ouro-do-metro-de-sao-paulo-volta-operar-apos-falha",
@@ -55,12 +70,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-11-28",
-    "hora": "Há 2h",
+    "hora": "Há 7h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 5,
+    "id": 6,
     "titulo": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso",
@@ -70,12 +85,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 4h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 6,
+    "id": 7,
     "titulo": "Estados fazem Dia D contra dengue, zika e chikungunya",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
@@ -85,12 +100,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 4h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 7,
+    "id": 8,
     "titulo": "STF marca para 11 de dezembro análise de súmula sobre pautas-bomba",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba",
@@ -100,12 +115,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 4h",
+    "hora": "Há 10h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 8,
+    "id": 9,
     "titulo": "Decoração de Natal da cidade de São Paulo é alvo de críticas",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/iluminacao-de-natal-da-cidade-de-sao-paulo-e-alvo-de-criticas",
@@ -115,12 +130,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-11-28",
-    "hora": "Há 5h",
+    "hora": "Há 10h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 9,
+    "id": 10,
     "titulo": "Conceição Evaristo 80 anos: escrita literária como grito de liberdade",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/conceicao-evaristo-80-anos-escrita-literaria-como-grito-de-liberdade",
@@ -130,23 +145,8 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 5h",
+    "hora": "Há 10h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 10,
-    "titulo": "Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo",
-    "resumo": "A Mega-Sena sorteia neste domingo (29) prêmio estimado em R$ 82 milhões. As seis dezenas do concurso 3.092 serão sorteadas a partir das 11h (horário de Brasília) no Espaç...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Centro-Oeste",
-    "data_dia": "2026-11-28",
-    "hora": "Há 6h",
-    "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
@@ -160,7 +160,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-11-27",
-    "hora": "Há 19h",
+    "hora": "27/11 21:42",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -175,7 +175,7 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-11-27",
-    "hora": "Há 22h",
+    "hora": "27/11 18:33",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -190,7 +190,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-11-27",
-    "hora": "Há 23h",
+    "hora": "27/11 18:32",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -205,7 +205,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-11-27",
-    "hora": "Há 23h",
+    "hora": "27/11 17:48",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -310,9 +310,9 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Sudeste",
     "data_dia": "2026-11-28",
-    "hora": "Há 49 min",
+    "hora": "Há 5h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
     "id": 22,
@@ -325,7 +325,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 3h",
+    "hora": "Há 8h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -340,7 +340,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 6h",
+    "hora": "Há 11h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -355,7 +355,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-11-27",
-    "hora": "Há 22h",
+    "hora": "27/11 19:24",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -370,7 +370,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-11-27",
-    "hora": "Há 22h",
+    "hora": "27/11 18:37",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -385,7 +385,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-11-27",
-    "hora": "Há 22h",
+    "hora": "27/11 18:34",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -460,7 +460,7 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 4h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -475,7 +475,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 4h",
+    "hora": "Há 9h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -490,7 +490,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 5h",
+    "hora": "Há 10h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -505,7 +505,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 8h",
+    "hora": "Há 13h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -520,9 +520,9 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 6h",
+    "hora": "Há 1h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": false
+    "urgente": true
   },
   {
     "id": 36,
@@ -556,21 +556,6 @@
   },
   {
     "id": 38,
-    "titulo": "Mostra Nacional do Programa Saúde na Escola premia 10 experiências exitosas com protagonismo juvenil",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVd1OWdqbG9HbmxuN1I0UENqbi1Lc1hWRXBQREdIbXFlZ1VwOUlxeHJsS2hJZVdXTHFhTVA0X3RwdENrZ0o4OW5fTE9lTTZ2LTRFU19DZnBZbmtkQVMxQm5abXV5ZlpiWnBpOFZtMWd1SDQ2WVkzZG9Qa3dHeTdSaV9rb3JJVTJPYkdib3h4a2JoX2NBUnZ0QTE5QXNVaXdaWWhQNGNNdTJUWWUzMWM2TkJYaVZLYWM1NnFtZlhwajFBSVpjRXpJTkRONGdrei10OWdEVnhiRXpWd0Q1bGRJbUZMR0FyV0NUdE5qNVlhaGxuejFMeVE?oc=5",
-    "resumo": "Mostra Nacional do Programa Saúde na Escola premia 10 experiências exitosas com protagonismo juvenil  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-11-27",
-    "hora": "Há 22h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 39,
     "titulo": "Ministério da Saúde promove Dia D de combate à dengue e lança campanha de prevenção às arboviroses",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVF9Od0VFbU5QRElKSVh6ZGxKcjk1NEhybWdOVDNRcHZIaUQ4dGRPV2F2dHp1TTlUZnR1RlRuOHlYUWRaT3NWNW0wODc0aXdGM09EdzFDZUtKbmhjQVk4Ukl0dC1XMktVTmFzRThkS2t1N00wMFQyNkNYcE5jNmx0Vy10ZVBxLWpxSUVYTTdSNElVWVhZVmx1S2lKSldrbVZmc0dLUWZvcEM3c3AwaG50NlJTVjhVQmRtbms1OXFoaE90bThFMl9RUTRScXlkMk5kX3MtWFNpSGg2M3Zia0htU0JHOWk5X3NmS2M0RnhhOEc5Qk0?oc=5",
@@ -585,7 +570,7 @@
     "urgente": false
   },
   {
-    "id": 40,
+    "id": 39,
     "titulo": "Ministério da Saúde avança na construção de indicador nacional de feminicídio para fortalecer ações de prevenção",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOHZaTEpGUzhiX3pSWGN3WGtGLWcyLWU1UEFkd2xGVHE1X1ZYRXZmTlFxOTc1WGg5Mm9xdTdwZ1FISXNOU3FQUkdqd19MeWpHSFpWelNkcWlmaVFfNFNidnFCb1pNdm5xYWdVZGRxQi1SLTNFNFBPbGI3YmdXMmdWSmJNMDFodk9FcVJ4OG1NeldZUUtLaVhUWDJWN1ZLYW9LZ0s1cklwM21iRHFfYUZyYVRERUl2eExjbDFOQUpoakhnTTIxWUFSZXZ2Q2xINkV5dzF2aXY1TnBwTHdQWnVNYWQ1d3ctRjd2c1piNkRYaEZJZjRJSko5Y2lRRTVFRW80TFRFZXVR?oc=5",
@@ -600,17 +585,32 @@
     "urgente": false
   },
   {
-    "id": 41,
-    "titulo": "Processo de instalação das estações elevatórias da Margem Esquerda tem importante avanço nesta quinta-feira (26)",
-    "veiculo": "Prefeitura de Tubarão",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV2FncFFkM0NSQXdkQUJVUWRtRTh6bUdSTDFEVEpSS29saG1CU2xEa3p5Z2xLUDJqYnF1UnZ1ZENGd2tKNDNyak9meEVhaDFlaGNWTXZIQXhnYnJXNUpYWHBoSjFqdWZ6Tmc5MjVxR3F6SFJORFI5dDYxcHc3VEh4VUM3TlFKdWRGVzZ2YndsalczMmZtZDUzNEFNOHd2VzBReEg3R2pnVTN2MVNCUzNnU0U1RGdKRjZxMGE1Y1F6LUZNVndDN3BUell4YmJtUWxrOXRj?oc=5",
-    "resumo": "Processo de instalação das estações elevatórias da Margem Esquerda tem importante avanço nesta quinta-feira (26)  Prefeitura de Tubarão",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
+    "id": 40,
+    "titulo": "Ministério da Saúde inaugura sistema de abastecimento de água movido a energia solar em aldeia do Xingu",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZE1lcmpDMGVOZVgwa2U2a1pVemZmLUMxT1lSZC1RMmxvVFlSZlNMbmlJYVRDZk1JWVJKOE41eUZiOWhKQlRYRGZwcXY0dW0wMWNkZTdlMkpRa1pmd3laZFduNDVnZV9ObVBqV1dlemc2X1V0M20zWkhia3JlaDJxZzFYYmJVTlRYYXJjenRudVhUT0lwbHlQMkFOOTh2V2ZOc2Z1cFB3RlpEaDVld0NWY3hCRzMtXzZfS3NOU2h2M2Jid2JBX1EtNDZRVGVWeGZtMk8tcFo2S1dYT1dJanVyVk9ZWG1fUlNfOERIUWtDNEU0NG9VQnQ3SzFR?oc=5",
+    "resumo": "Ministério da Saúde inaugura sistema de abastecimento de água movido a energia solar em aldeia do Xingu  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-11-26",
-    "hora": "26/11 17:36",
+    "hora": "26/11 15:55",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 41,
+    "titulo": "CNMP ilumina sede de laranja em apoio à campanha pelo fim da violência contra meninas e mulheres",
+    "veiculo": "CNMP",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdW1IVmVrWTVDN3k3dmVNVWRTODR2dTFxSTkySDdIYTlNSE8wUVRKaTNnM1pLYmFYdzZXZHctM2dEb0EyMWpwWExLMG0zaGVMNExoRldXb3FaX1JCT1d0cFNkVlVWZ0VqQjhBWG5TLXl4Zk84dlctMlJ6QktHeFMyRTFnMGJQTVk2UERkcUZmVHF1WExOVE5zLW5DbTN2RTRKeHNGWmZsdXBPSnctZUVsbnI3YnF3ZlNkWHFWdTdkczBhRVFpMVdlWTlrN2hQcVUzUHhaRnJvU05WOV9Rbi1DN3pJSUo?oc=5",
+    "resumo": "CNMP ilumina sede de laranja em apoio à campanha pelo fim da violência contra meninas e mulheres  CNMP",
+    "imagem": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=800&q=80",
+    "categoria": "eleicoes",
+    "categoria_label": "🗳️ Eleições & Campanhas",
+    "regiao": "Nacional",
+    "data_dia": "2026-11-26",
+    "hora": "26/11 15:32",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -625,7 +625,7 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-11-28",
-    "hora": "Há 6h",
+    "hora": "Há 11h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   }
