@@ -1,6 +1,21 @@
 [
   {
     "id": 1,
+    "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
+    "resumo": "O ex-presidente Jair Bolsonaro recebeu alta neste sábado (5) do Hospital DF Star, em Brasília, onde estava internado por conta de uma obstrução intestinal e uma pneumonia...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Centro-Oeste",
+    "data_dia": "2026-12-05",
+    "hora": "Há 10h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 2,
     "titulo": "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
@@ -10,12 +25,12 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-05",
-    "hora": "Há 2h",
+    "hora": "Há 10h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 2,
+    "id": 3,
     "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
@@ -25,12 +40,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-05",
-    "hora": "Há 4h",
+    "hora": "Há 12h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 3,
+    "id": 4,
     "titulo": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
@@ -40,12 +55,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Norte",
     "data_dia": "2026-12-05",
-    "hora": "Há 4h",
+    "hora": "Há 12h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 4,
+    "id": 5,
     "titulo": "Shows na Central do Brasil iniciam comemoração do Trem do Samba",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/shows-na-central-do-brasil-iniciam-comemoracao-do-trem-do-samba",
@@ -55,12 +70,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-05",
-    "hora": "Há 4h",
+    "hora": "Há 12h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 5,
+    "id": 6,
     "titulo": "Santarém registra 434 casos de intoxicação por fumaça em 2026",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-registra-434-casos-de-intoxicacao-por-fumaca-em-2026",
@@ -70,12 +85,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-05",
-    "hora": "Há 5h",
+    "hora": "Há 13h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 6,
+    "id": 7,
     "titulo": "Arte de Mundano reivindica regularização da profissão de brigadista",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/arte-de-mundano-reivindica-regularizacao-da-profissao-de-brigadista",
@@ -85,12 +100,12 @@
     "categoria_label": "🌿 Meio Ambiente",
     "regiao": "Centro-Oeste",
     "data_dia": "2026-12-05",
-    "hora": "Há 6h",
+    "hora": "Há 14h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 7,
+    "id": 8,
     "titulo": "Seleção feminina sofre virada do Japão em último compromisso do ano",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-feminina-sofre-virada-do-japao-em-ultimo-compromisso-do-ano",
@@ -100,12 +115,12 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-05",
-    "hora": "Há 6h",
+    "hora": "Há 14h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 8,
+    "id": 9,
     "titulo": "Moraes pede vista em julgamento sobre escolas cívico-militares em SP",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
@@ -115,12 +130,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-05",
-    "hora": "Há 7h",
+    "hora": "Há 15h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 9,
+    "id": 10,
     "titulo": "Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul-neste-fim-de-semana",
@@ -130,23 +145,8 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-05",
-    "hora": "Há 7h",
+    "hora": "Há 16h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 10,
-    "titulo": "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sus-mais-medicos-especialistas-supera-meta-e-chega-2036-contratos",
-    "resumo": "O Projeto Mais Médicos Especialistas (PMM-E) bateu a marca de 2.036 profissionais em atuação em 730 estabelecimentos do Sistema Único de Saúde (SUS) localizadas em regiõe...",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-05",
-    "hora": "Há 8h",
-    "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
@@ -155,7 +155,7 @@
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/historia-e-memoria/memorias-do-jornalismo-os-filhos-da-terra/",
     "resumo": "O repórter que trouxe, já nos anos 1960, os indígenas para as páginas das revistas mais lidas no país, relembra seu longo contato com eles. E conta como aprendeu a admira...",
-    "imagem": "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=800&q=80",
+    "imagem": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/49450222962005151451.jpg",
     "categoria": "direitos",
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
@@ -275,7 +275,7 @@
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/leia-tambem/esg-o-capital-aceita-a-financiar-a-sustentabilidade/",
     "resumo": "A incorporação de critérios ambientais, sociais e de governança (ESG) ao universo das finanças corporativas foi apresentada como um dos […]\nThe post ESG: O capital aceita...",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "imagem": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
@@ -301,6 +301,21 @@
   },
   {
     "id": 21,
+    "titulo": "Mais Médicos Especialistas supera meta e amplia atendimento no SUS",
+    "veiculo": "Vermelho",
+    "link": "https://vermelho.org.br/2026/12/06/mais-medicos-especialistas-supera-meta-e-amplia-atendimento-no-sus/?utm_source=rss&utm_medium=rss&utm_campaign=mais-medicos-especialistas-supera-meta-e-amplia-atendimento-no-sus",
+    "resumo": "Com 2.036 profissionais em 425 municípios, iniciativa do governo Lula fortalece a saúde pública e amplia o acesso à assistência especializada no interior do país.\nO post ...",
+    "imagem": "https://vermelho.org.br/wp-content/uploads/2026/12/agora-tem-especialistas-1024x768.png",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-06",
+    "hora": "Há 16 min",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 22,
     "titulo": "Piloto que violou espaço aéreo cubano é liberado nos EUA",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/05/piloto-que-violou-espaco-aereo-cubano-e-liberado-nos-eua/?utm_source=rss&utm_medium=rss&utm_campaign=piloto-que-violou-espaco-aereo-cubano-e-liberado-nos-eua",
@@ -310,12 +325,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-05",
-    "hora": "Há 6h",
+    "hora": "Há 14h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 22,
+    "id": 23,
     "titulo": "Fortuna dos bilionários cresce 55,5% no Brasil e supera R$ 1 trilhão",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/05/fortuna-dos-bilionarios-cresce-555-no-brasil-e-supera-r-1-trilhao/?utm_source=rss&utm_medium=rss&utm_campaign=fortuna-dos-bilionarios-cresce-555-no-brasil-e-supera-r-1-trilhao",
@@ -325,12 +340,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-05",
-    "hora": "Há 10h",
+    "hora": "Há 19h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 23,
+    "id": 24,
     "titulo": "STF chega a cinco votos pela dosimetria e PL insiste em anistia",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/05/stf-chega-a-cinco-votos-pela-dosimetria-e-pl-insiste-em-anistia/?utm_source=rss&utm_medium=rss&utm_campaign=stf-chega-a-cinco-votos-pela-dosimetria-e-pl-insiste-em-anistia",
@@ -340,12 +355,12 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-05",
-    "hora": "Há 13h",
+    "hora": "Há 21h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 24,
+    "id": 25,
     "titulo": "Lula intensifica articulação sul-americana em reuniões com Bolívia, Paraguai e Uruguai",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/04/lula-intensifica-articulacao-sul-americana-em-reunioes-com-bolivia-paraguai-e-uruguai/?utm_source=rss&utm_medium=rss&utm_campaign=lula-intensifica-articulacao-sul-americana-em-reunioes-com-bolivia-paraguai-e-uruguai",
@@ -360,7 +375,7 @@
     "urgente": false
   },
   {
-    "id": 25,
+    "id": 26,
     "titulo": "Cuba denuncia violação de seu espaço aéreo em meio a ameaças dos EUA",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/04/cuba-denuncia-violacao-de-seu-espaco-aereo-em-meio-a-ameacas-dos-eua/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-denuncia-violacao-de-seu-espaco-aereo-em-meio-a-ameacas-dos-eua",
@@ -375,7 +390,7 @@
     "urgente": false
   },
   {
-    "id": 26,
+    "id": 27,
     "titulo": "Lula recebe Prêmio Pepe Mujica e defende articulação latino-americana contra a extrema direita",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/04/lula-recebe-premio-pepe-mujica-e-defende-unidade-latino-americana-contra-a-extrema-direita/?utm_source=rss&utm_medium=rss&utm_campaign=lula-recebe-premio-pepe-mujica-e-defende-unidade-latino-americana-contra-a-extrema-direita",
@@ -390,7 +405,7 @@
     "urgente": false
   },
   {
-    "id": 27,
+    "id": 28,
     "titulo": "Documentário retrata os bastidores da dança e da cultura popular no Agreste",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/04/documentario-retrata-os-bastidores-da-danca-e-da-cultura-popular-no-agreste/?utm_source=rss&utm_medium=rss&utm_campaign=documentario-retrata-os-bastidores-da-danca-e-da-cultura-popular-no-agreste",
@@ -405,7 +420,7 @@
     "urgente": false
   },
   {
-    "id": 28,
+    "id": 29,
     "titulo": "Pobreza cai ao menor nível da história, com 3,4 milhões de brasileiros a menos nessa condição",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/04/brasil-tira-34-milhoes-da-pobreza-em-2025-e-alcanca-menor-taxa-da-historia/?utm_source=rss&utm_medium=rss&utm_campaign=brasil-tira-34-milhoes-da-pobreza-em-2025-e-alcanca-menor-taxa-da-historia",
@@ -420,7 +435,7 @@
     "urgente": false
   },
   {
-    "id": 29,
+    "id": 30,
     "titulo": "STF cede à pressão bolsonarista e abre caminho à validação da Lei da Dosimetria",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/04/stf-cede-a-pressao-bolsonarista-e-abre-caminho-a-validacao-da-lei-da-dosimetria/?utm_source=rss&utm_medium=rss&utm_campaign=stf-cede-a-pressao-bolsonarista-e-abre-caminho-a-validacao-da-lei-da-dosimetria",
@@ -435,37 +450,7 @@
     "urgente": false
   },
   {
-    "id": 30,
-    "titulo": "Lula cobra unidade do Mercosul e anuncia negociações próprias diante de impasse no bloco",
-    "veiculo": "Vermelho",
-    "link": "https://vermelho.org.br/2026/12/04/lula-cobra-unidade-do-mercosul-e-anuncia-negociacoes-proprias-diante-de-impasse-no-bloco/?utm_source=rss&utm_medium=rss&utm_campaign=lula-cobra-unidade-do-mercosul-e-anuncia-negociacoes-proprias-diante-de-impasse-no-bloco",
-    "resumo": "Presidente critica acordos comerciais individuais de membros, defende a integração continental e adverte que o Brasil poderá rever sua participação nas regras comerciais ...",
-    "imagem": "https://vermelho.org.br/wp-content/uploads/2026/12/55688652982_7bee608837_o-1024x561.jpg",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Sul",
-    "data_dia": "2026-12-04",
-    "hora": "04/12 14:41",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
     "id": 31,
-    "titulo": "Santarém recebe Selo Prata do Ministério da Saúde por boas práticas rumo à eliminação da transmissão vertical do HIV | Saúde | Notícias",
-    "veiculo": "Prefeitura de Santarém",
-    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNbVkyeG4tb3M5M3lWUXFueVFKRk5SeW52WlhVUmtCSXJvSGdPQUV5a3I5TG81ajJvN0xrYjNaOU5NQ21fSWhXNk41Z3ZwR3o4dzVzakE0cGhsaHBmUFQwWmFCRkNXbi16bEtsc2wtTGVpNXJYX3BnZWFNbFlCMENJYlU4MHM4VmVabUxhUmVacmJrZGpzZGhnTDd3di0wQU1udXVVbEZfMUtRb1JJTG1iWlpoMVhQUmpKMnFJcll0R2FXTUpjQm1rYzNDZnlPb2NhN2JqSGliTVNjOGJJZVFRRGNYSEc3dUZLaEV6RnY1V1VoR1NGdkZYZE42cFR4UnZIRWVEMmdnVEpkSHNEX2l4Ylk5MnJqeU9ZNDAtOFBtWjA?oc=5",
-    "resumo": "Santarém recebe Selo Prata do Ministério da Saúde por boas práticas rumo à eliminação da transmissão vertical do HIV | Saúde | Notícias  Prefeitura de Santarém",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-05",
-    "hora": "Há 8h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 32,
     "titulo": "Ministério da Saúde certifica 12 estados e 104 municípios por avanços na eliminação da transmissão vertical de infecções",
     "veiculo": "GOV.BR",
     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbVFYRS1nQkNkdzRKbVRvbWppQVpGbkdZVTAzNFVibnVJOHJXcmduM0h0LTF5YWdIbm9wdG5zMVFFYmIzY0s0VExuZWduOGV1Z3Rwbm1mb1NTdmtNSG00NHFnaGhZa2V4X0g2UzNETGNPRUpGeGtvWGJSRGdUQnRkMDhvdjlmZlVzNzlLdmxyTTFPRVJRRWlyNGI2Y1FncnJIOGQ0UHFTRUFja0V5OE82b2c1ajZaN1RFbHVOQmFtdFFwR2NzRTNGaGlUNGNBbmJtVS1XSEdEdlZGMTBpRGY3UXJNVDhlcmlRMXZnTUpWZXlwZi1qcEVyQ0c3T1VxeWJrREhQVi1jQ3EyYm00dm94dw?oc=5",
@@ -480,22 +465,22 @@
     "urgente": false
   },
   {
-    "id": 33,
-    "titulo": "Novo Hamburgo recebe certificação do Ministério da Saúde pela eliminação da transmissão vertical do HIV",
-    "veiculo": "Prefeitura de Novo Hamburgo",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbF9hRmdvbDAwbmJYNWZGbG81Rm43MFhlZ3oxaVFwN3pJWXR2SFZ0WHJteEpXd2d5Mi1fYm5hVkpiRm9FcTBvb0hTSzlDaElCTlFoM2FVZ0JqMk5DeE5rX3RjMUFUUHQwamZZbmJQcmZXcHhmdWlBem1DSWhFcnQ4eDg1d01iRFVRVFFubDVtZUxVenJ3cDc1UEZwNWlEUUdBYmZhNkxCNVBQejlDNE03MWFKenZRMzRjZWNDNUhKTUFrVzlYSnJpWQ?oc=5",
-    "resumo": "Novo Hamburgo recebe certificação do Ministério da Saúde pela eliminação da transmissão vertical do HIV  Prefeitura de Novo Hamburgo",
+    "id": 32,
+    "titulo": "Santarém recebe Selo Prata do Ministério da Saúde por boas práticas rumo à eliminação da transmissão vertical do HIV | Saúde | Notícias",
+    "veiculo": "Prefeitura de Santarém",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNbVkyeG4tb3M5M3lWUXFueVFKRk5SeW52WlhVUmtCSXJvSGdPQUV5a3I5TG81ajJvN0xrYjNaOU5NQ21fSWhXNk41Z3ZwR3o4dzVzakE0cGhsaHBmUFQwWmFCRkNXbi16bEtsc2wtTGVpNXJYX3BnZWFNbFlCMENJYlU4MHM4VmVabUxhUmVacmJrZGpzZGhnTDd3di0wQU1udXVVbEZfMUtRb1JJTG1iWlpoMVhQUmpKMnFJcll0R2FXTUpjQm1rYzNDZnlPb2NhN2JqSGliTVNjOGJJZVFRRGNYSEc3dUZLaEV6RnY1V1VoR1NGdkZYZE42cFR4UnZIRWVEMmdnVEpkSHNEX2l4Ylk5MnJqeU9ZNDAtOFBtWjA?oc=5",
+    "resumo": "Santarém recebe Selo Prata do Ministério da Saúde por boas práticas rumo à eliminação da transmissão vertical do HIV | Saúde | Notícias  Prefeitura de Santarém",
     "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-05",
-    "hora": "Há 13h",
-    "tempo_leitura": "1 min de leitura",
+    "hora": "Há 16h",
+    "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 34,
+    "id": 33,
     "titulo": "Lula barrou mudanças nos pisos de saúde e educação em pacote fiscal",
     "veiculo": "O GLOBO",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGhyRUxZbzZNdkw2OUN1RUJOUk5DY3A3Mk5OQXlPU2k5US1kMW8xQUdfUUJBa0JSMDBjVl9vTnZWcFAyMWNKcmhGX1lvWFJxelpqMGNNa3IwNnNpYUVPRmx5TDBmTVB5bmloTmEwY1pXUGZwdEJKUkRsd3ZhNmRCZHhGZlhPQlJ1M21xNFNIbzhLWUVLT3pEM1A1bjhqT3lKSmowbHhub0xsOC0tWEJ2cVdlR0VoQjBTTzNNdnNpeldGTEhm0gHTAUFVX3lxTFBhVVhwOVotVkhEeDlJM3VYOGRjaHlZMmc1VVR5VWtzQ0hFRHQ5MngxZjVnS1BnajlMbjVPVWhLZzZvcllUd0VEUWRPM2RwMFFuWlM3TWlzYUhlOWNGWkV6dGZqNU5GaG41dUhlOUVNSk94UEdQMVFWcjRIYnBubmRNMHA5UHc2dDVHc2NJSm1DWjRveWw5QUNyMTZOcE53bVIwLVJVTV9ZeUZXbk5fWWhYTXhtMWZISEJScUNVeVJZalJoOHNLb1RNOGhVa1lpMmZKV2M?oc=5",
@@ -510,7 +495,7 @@
     "urgente": false
   },
   {
-    "id": 35,
+    "id": 34,
     "titulo": "Lula barra mudança em pisos de saúde e educação após impasse na equipe econômica sobre PEC",
     "veiculo": "Folha de S.Paulo",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUFVtcS1KR1hJbUZuQnJxMVVaaVYtSXJVckRrcnkyZDVtVmNFaTBmcXFWaUxZOWhXU2FPMEdrQUk3MU1XU2p5YTB1bFJuZEtaZFRvRWNGUDZHRVR2Mk1EMXNlQmxzcnZleDMwNjN0ZVJBTmF2NzE3NkRpaTVjSm54LUdpbjBkMXh1SFkwd3B2eXVBVEJVb243TkNXLUNXM2U2Nnc1LTY3ZTMteUhmTzZ1NFlmcWh2OE9Fb3NCdGpsdWo0bHBFLWZuYnZyTWNyd3hqZFNFLWRQbFV1QQ?oc=5",
@@ -521,6 +506,21 @@
     "regiao": "Nacional",
     "data_dia": "2026-12-03",
     "hora": "03/12 15:10",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 35,
+    "titulo": "Novo Hamburgo recebe certificação do Ministério da Saúde pela eliminação da transmissão vertical do HIV",
+    "veiculo": "Prefeitura de Novo Hamburgo",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbF9hRmdvbDAwbmJYNWZGbG81Rm43MFhlZ3oxaVFwN3pJWXR2SFZ0WHJteEpXd2d5Mi1fYm5hVkpiRm9FcTBvb0hTSzlDaElCTlFoM2FVZ0JqMk5DeE5rX3RjMUFUUHQwamZZbmJQcmZXcHhmdWlBem1DSWhFcnQ4eDg1d01iRFVRVFFubDVtZUxVenJ3cDc1UEZwNWlEUUdBYmZhNkxCNVBQejlDNE03MWFKenZRMzRjZWNDNUhKTUFrVzlYSnJpWQ?oc=5",
+    "resumo": "Novo Hamburgo recebe certificação do Ministério da Saúde pela eliminação da transmissão vertical do HIV  Prefeitura de Novo Hamburgo",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-05",
+    "hora": "Há 21h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -541,21 +541,6 @@
   },
   {
     "id": 37,
-    "titulo": "Mestrado vai qualificar profissionais do SUS para a tomada de decisão em saúde na Amazônia Legal",
-    "veiculo": "GOV.BR",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbEx1aUFnSHVTVXI3YTJxMVZhYWtxcDB5NDFBNUNSUjZpVFg2Z1ktN3gtQi0tYktlRHNPeDRHSkhIRnJWZFpDM3MyYXRmTXhtS2JTMDF1U08za2JHM2IwclRDUktGX1cwMXJvUTdfZkFUUjhNb1FWR3JaNC1BMV9Hdkczdkc5cmh4M1dweDBhdE1fSEdvWTlNY2NlTzJFRDJlNC1senMybHJjU3QwWE83NV9Ccy04TjBzaEJUZ1ZrTWpkSmZTYTdJZ1JCRXdUOWV0bS14cU9COElyejhQUC0xd0dTQ1RIU1FrOXN4Wm5veHE?oc=5",
-    "resumo": "Mestrado vai qualificar profissionais do SUS para a tomada de decisão em saúde na Amazônia Legal  GOV.BR",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Norte",
-    "data_dia": "2026-12-04",
-    "hora": "04/12 14:26",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 38,
     "titulo": "Ministério da Saúde defende dados e inteligência artificial a serviço do cuidado no SUS em encontro da ImpulsoGov",
     "veiculo": "GOV.BR",
     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVGxnRDRidEFTX2tjV2IzcXIxUVZuMmRDS01pZDVFMWI2RmlYSGFtTWlTQUtGVWhORXZFTm9sU3JxSWRfempDSERJSU9nMVFuLU9CTTVKbk9wRnQzVTVfN2hwdlljdzJsTThWdllXbVNJczAzQTFkRjNjQk5YajFEX3ZrVURTbkJNbjRFYmY2eGY0U2dKUmZydnQ2WlRMdkRBSi00OGFrWDVubjAtdmsxS1Vnc1RfYldySWxBclVyUGVsS3FXN3NkeTFuQXBtcHdTTGRQYTVoVGNyaUM0dklCWjlSVVpWakNxMDl2YzFBcnNlOXozcWNUdWIyS201TjA1OENyNXdqYw?oc=5",
@@ -570,17 +555,32 @@
     "urgente": false
   },
   {
+    "id": 38,
+    "titulo": "Entenda os procedimentos a que Lula se submeteu para retirar excesso de pele na pálpebra e lesão de pele no braço",
+    "veiculo": "O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUGFRT1ZEMXRJZ0UxZGRUaXBlcDR5eEVqWHFIR3dCVGV2RGxKeWZidTVzcTZ5NnEyejdUMlNuLXlWNGhFZk1NNm9Tb3pMTXJBX1VDNGRMX1VXV0RIVFFVOHFKb2hSVi1KYjQ1MWV3c3hUbG9obzRJdllMWmlEUUlGYmRZT19yaUFXNkowZ1RybmZ4VnpOT1dldF9rZ3RDVTQwZTVlblRDQmMyZ0Z3LUs4WTJSUzAxYVktSmhIMzBvNG1pZGljbWlmZXAycEM2SUZXREdIblBRYjhyY0NqZkJYMGJTeTk3LU9mRDZINnJLT0RVVWxUaUg3SDVHdUNuQdIBjAJBVV95cUxOUjhlcnI2QkNGMlVyMVN6UWtfblFycEpod2VEUHNJYWVzWWp5ZTFDb3E3T2t5cS0yVkxDYThubEdlbzZURDZNbTQ3TzIzWmEyNGctTXpYdy03V2F0SlJDSkplMXdpOEpQM045RGtEN3pmWDZ5cGFrZGt6SktxbmhkRFU3MUtkR0RzUHFQdVI4R0R0VEhOaGRHUk1vel92ZWJxUUJCM0FiZHZrUEFyWmtBQWNIYW05RUZ3cm51d2szRHZDajVJdU1fYVR3VXJfUDU5RTlKTWg5X0V3WVlWejRYREN3TjRYN1Rqd3ZYSENqTGU4bHNLcjVOajhVYmF3VTlraU9oRjlxUDVVSlBV?oc=5",
+    "resumo": "Entenda os procedimentos a que Lula se submeteu para retirar excesso de pele na pálpebra e lesão de pele no braço  O GLOBO",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-05",
+    "hora": "Há 11h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
     "id": 39,
-    "titulo": "Ministério da Saúde reforça Política Antimanicomial e cuidado em liberdade",
+    "titulo": "Mestrado vai qualificar profissionais do SUS para a tomada de decisão em saúde na Amazônia Legal",
     "veiculo": "GOV.BR",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEt2WmxxVFo0ak9HWTJqRjBZXzV1Qkg2cUNtMVdMbEw0UXUzTGxiV3R6c3J6YzFnLTVKQ3ctWmlKYnllUVpNTHYxeUlxbWZRNXp3X2R1MlpKNVpmVmxLdXRNdklrMjFzM3BFV2JyY01Bem8xbkVwcDhTa1V5UEJ3LXJaRnUzOXNVVUF4aXRtWktOR1M4ZElNeUpGTGtZeWJLdE1YMlhSN3hPVHh4bWtIWEhpWFFWbl92RTRQbVdMeGtJTjdMZTZzT3JoYmtwbF9NVVlN?oc=5",
-    "resumo": "Ministério da Saúde reforça Política Antimanicomial e cuidado em liberdade  GOV.BR",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbEx1aUFnSHVTVXI3YTJxMVZhYWtxcDB5NDFBNUNSUjZpVFg2Z1ktN3gtQi0tYktlRHNPeDRHSkhIRnJWZFpDM3MyYXRmTXhtS2JTMDF1U08za2JHM2IwclRDUktGX1cwMXJvUTdfZkFUUjhNb1FWR3JaNC1BMV9Hdkczdkc5cmh4M1dweDBhdE1fSEdvWTlNY2NlTzJFRDJlNC1senMybHJjU3QwWE83NV9Ccy04TjBzaEJUZ1ZrTWpkSmZTYTdJZ1JCRXdUOWV0bS14cU9COElyejhQUC0xd0dTQ1RIU1FrOXN4Wm5veHE?oc=5",
+    "resumo": "Mestrado vai qualificar profissionais do SUS para a tomada de decisão em saúde na Amazônia Legal  GOV.BR",
     "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
+    "regiao": "Norte",
     "data_dia": "2026-12-04",
-    "hora": "04/12 15:14",
+    "hora": "04/12 14:26",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -603,29 +603,29 @@
     "id": 41,
     "titulo": "Com apoio do Governo da Bahia, campanha Verão Sem Importunação reforça proteção às mulheres",
     "veiculo": "ba.gov.br",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLXBLa29EcnRnaUQ1eWFveF9zSU9YWWd6RF9ESGhhSWFsVGx6RUhJakF4RWptTVVOSXNsSHE4NXVqd1hUbmVUOGtJeXRHdVpQNVZKSjh6N0txUzN3TS10N2Vkb0dmOHlLd21vYkZHbnQ0TlkyNXh6WXRUclM2VFB1dG5IWWtTMmJDbnBVRE5iSEl5VkFOQmZuTk40RTRPX0kyQW5ydUZTZnRZNkZZbE93bTZ5S0RtM2Q4Q2hIRkV1VzdWVnNkUlE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdU1mVmZyOHB1ZUJDbmk3aHFKMXJtWWxnYTVITDFyNEw1UnA5emVPazFkcGNQLW1oa2RLenZTUUM1WWNnUjAtWVdTNWhhejhubzRCNEVSbjhKZUpReU9wZ0JpUVI1NlBzT2x3REp4OUJ4Y2huTExDZmVMdUtjenBOSnRXbjFzQk9aYWpWTmhRNFI1R0N0RmZtUXRwZVpBd2gwc0w2ZElaaDRZSlZaNTRucXpTWGFCWFdSbE4ycVJUZU9VZGtE?oc=5",
     "resumo": "Com apoio do Governo da Bahia, campanha Verão Sem Importunação reforça proteção às mulheres  ba.gov.br",
     "imagem": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=800&q=80",
     "categoria": "eleicoes",
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nordeste",
     "data_dia": "2026-12-05",
-    "hora": "Há 4h",
+    "hora": "Há 12h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
     "id": 42,
-    "titulo": "Parceria entre MST e China prevê fábrica de máquinas agrícolas no RJ",
-    "veiculo": "TV Brasil |",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRW9lYUlVTHp4ZXFmSEZaQUxxRXhiTGs3dktNWlZMZlJHMVpoVTR3OUlPSnpZNmFPS1p5RzBJdGtJdXNVMlU0Q2R0MWVVa1Z3VTNueE0yVVd1Z2w0ekR3MmJhcDJIVmVmOENFMjZ2YlRCQ0xYb3ZXcFc3WGktaTB1S0RoSG1vZkduQnpFTUdiZmVVcU5taExXa0RWQTdybDBTNHM4SHdlWVhEbHZ1ODZmREVTLWFtWUJsbUZPNw?oc=5",
-    "resumo": "Parceria entre MST e China prevê fábrica de máquinas agrícolas no RJ  TV Brasil |",
+    "titulo": "MST realiza Feira de Saberes e Sabores da Reforma Agrária em João Pessoa",
+    "veiculo": "mst.org.br",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUhrN09WZXlkRV9QWEV4Y2VvUmJUTnpWQVFZd3RqaE8tNnJqM0h2eGo3M3FJVFJ4OF9yV1J4VUpvQTdBUDdfV0V5bW5udlpPQ2FxVzE4bHV1cExJT1JPMTg2ai1RWjdKbGhxZ0cyYVNnams2SzBXWnhNLURZX1djWE91TVB2NHJGRmpVV19YQWFmY0dZTG5KRS1LVnVBQ3RRc3dxX0tn?oc=5",
+    "resumo": "MST realiza Feira de Saberes e Sabores da Reforma Agrária em João Pessoa  mst.org.br",
     "imagem": "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=800&q=80",
     "categoria": "direitos",
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
-    "data_dia": "2026-12-05",
-    "hora": "Há 4h",
+    "data_dia": "2026-12-04",
+    "hora": "04/12 10:46",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   }
