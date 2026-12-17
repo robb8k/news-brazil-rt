@@ -1,6 +1,21 @@
 [
   {
     "id": 1,
+    "titulo": "Professor André Aires, espancado no Rio, recebe alta hospitalar",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar",
+    "resumo": "Depois de passar 32 dias internado, o professor e escritor André Aires, de 42 anos, recebeu alta nesta quarta-feira (16) do Hospital Municipal Miguel Couto, na Gávea, zon...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-16",
+    "hora": "Há 10h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 2,
     "titulo": "Chuva e ventos fortes provocam transtornos em municípios do Rio",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio",
@@ -10,12 +25,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 3h",
+    "hora": "Há 10h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 2,
+    "id": 3,
     "titulo": "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro",
@@ -25,12 +40,12 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 3h",
+    "hora": "Há 10h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 3,
+    "id": 4,
     "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
@@ -40,12 +55,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 3h",
+    "hora": "Há 10h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 4,
+    "id": 5,
     "titulo": "Tarifas de preservativos femininos e simuladores médicos são zeradas",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas",
@@ -55,12 +70,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 3h",
+    "hora": "Há 10h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 5,
+    "id": 6,
     "titulo": "PL dos Mercados Digitais é aprovado no Senado e segue para sanção",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao",
@@ -70,12 +85,12 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 4h",
+    "hora": "Há 11h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 6,
+    "id": 7,
     "titulo": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras",
@@ -85,12 +100,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 4h",
+    "hora": "Há 11h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 7,
+    "id": 8,
     "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas",
@@ -100,12 +115,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 4h",
+    "hora": "Há 11h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 8,
+    "id": 9,
     "titulo": "Estado brasileiro é condenado por falhas em caso de morte de bebês",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estado-brasileiro-e-condenado-por-falhas-em-caso-da-morte-de-bebes",
@@ -115,23 +130,8 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 4h",
+    "hora": "Há 11h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 9,
-    "titulo": "Chuva bloqueia Marginal Tietê e prefeitura suspende rodízio em SP",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-bloqueia-marginal-tiete-e-prefeitura-suspende-rodizio-em-sp",
-    "resumo": "A chuva que atinge a capital paulista desde a manhã desta quarta-feira (16) causa o transbordamento de rios e o alagamento de ruas e avenidas da cidade. O congestionament...",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-16",
-    "hora": "Há 4h",
-    "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
@@ -145,7 +145,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Sul",
     "data_dia": "2026-12-16",
-    "hora": "Há 7h",
+    "hora": "Há 14h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -160,7 +160,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 7h",
+    "hora": "Há 14h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -175,7 +175,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 7h",
+    "hora": "Há 14h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -190,7 +190,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 7h",
+    "hora": "Há 14h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -205,7 +205,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 9h",
+    "hora": "Há 16h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -220,7 +220,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 9h",
+    "hora": "Há 16h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -235,7 +235,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 9h",
+    "hora": "Há 16h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -295,7 +295,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 3h",
+    "hora": "Há 10h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -310,7 +310,7 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 5h",
+    "hora": "Há 12h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -325,7 +325,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 6h",
+    "hora": "Há 13h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -340,7 +340,7 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 6h",
+    "hora": "Há 13h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -355,7 +355,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 6h",
+    "hora": "Há 13h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -370,7 +370,7 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 7h",
+    "hora": "Há 14h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -385,7 +385,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 8h",
+    "hora": "Há 15h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -400,7 +400,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 9h",
+    "hora": "Há 16h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -415,7 +415,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 9h",
+    "hora": "Há 16h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -430,7 +430,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 9h",
+    "hora": "Há 16h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -445,7 +445,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 6h",
+    "hora": "Há 13h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -460,7 +460,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 8h",
+    "hora": "Há 15h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -475,7 +475,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 9h",
+    "hora": "Há 16h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -496,21 +496,6 @@
   },
   {
     "id": 34,
-    "titulo": "Governo Lula desmente cortes no Farmácia Popular e no Pé-de-Meia",
-    "veiculo": "Partido dos Trabalhadores",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTjJialpkQ0lpUVJMRWMzMXBPeWthSXBMOEd0c09adl9uaWtmM3FBR1JVREJWaW9wX0ctV0VKeFpERnExVHc0YXZGck1kbXJUQnFXeWNFbVFlSGVQbm5nQ1A4X0FGcEtkNTdycXNrNDVpWkl6aVU5Rkg5ZXJOajFvamItLVlWMXVnYVBB0gGTAUFVX3lxTE9yS3h4aHJlY0psVlFzZklVOW56S2Q4OWY2Z0daSXNXY2dwZm4zXzlKNVg0RG52aTBuWVdEYmFGWmxlcVJWdUczNFF5cU1xRjFVamRpZWZpNzVoc21rX2g0MlpmZWo0YkNXZmNFS2YxOTBmMGlfdktTa0lPbVMwT0FPWHNSUFRETkJ2Q3BtdmNtaldxOA?oc=5",
-    "resumo": "Governo Lula desmente cortes no Farmácia Popular e no Pé-de-Meia  Partido dos Trabalhadores",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-16",
-    "hora": "Há 6h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 35,
     "titulo": "Minas Gerais apresenta ao Ministério da Saúde experiência pioneira de ampliação da triagem neonatal",
     "veiculo": "Secretaria de Estado de Saúde de Minas Gerais",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOW01Sjc5S0hUbXMxd0F6c2F2bWhiMTdDN3c4a2JodHFCYk1FeHgtLUZLQjRhNWhSSzc3cTg4aWpNT3AwMUp0U2tzMDJRQmNYakJ6WkJKX2dPNHNhV2hfS01FWVNGUk42a1FLeEprbjdaWUxCR3RPUU5CcVpEZ3Brckw5S0RocS1Wby1fTER3MmZNdklwRW8zeFI2ekdWc2pVbE9yTF8zX0tsNXRxWHVOb3pKQWhlTWltTl8xNkpjck0zSUNsLUFxeXZOQzJONnFUdFl3?oc=5",
@@ -520,7 +505,22 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Sudeste",
     "data_dia": "2026-12-16",
-    "hora": "Há 11h",
+    "hora": "Há 18h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 35,
+    "titulo": "Governo Lula desmente cortes no Farmácia Popular e no Pé-de-Meia",
+    "veiculo": "Partido dos Trabalhadores",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTjJialpkQ0lpUVJMRWMzMXBPeWthSXBMOEd0c09adl9uaWtmM3FBR1JVREJWaW9wX0ctV0VKeFpERnExVHc0YXZGck1kbXJUQnFXeWNFbVFlSGVQbm5nQ1A4X0FGcEtkNTdycXNrNDVpWkl6aVU5Rkg5ZXJOajFvamItLVlWMXVnYVBB0gGTAUFVX3lxTE9yS3h4aHJlY0psVlFzZklVOW56S2Q4OWY2Z0daSXNXY2dwZm4zXzlKNVg0RG52aTBuWVdEYmFGWmxlcVJWdUczNFF5cU1xRjFVamRpZWZpNzVoc21rX2g0MlpmZWo0YkNXZmNFS2YxOTBmMGlfdktTa0lPbVMwT0FPWHNSUFRETkJ2Q3BtdmNtaldxOA?oc=5",
+    "resumo": "Governo Lula desmente cortes no Farmácia Popular e no Pé-de-Meia  Partido dos Trabalhadores",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-16",
+    "hora": "Há 13h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -535,27 +535,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 9h",
+    "hora": "Há 16h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
     "id": 37,
-    "titulo": "Ministério da Saúde inaugura Polo Base para reforçar assistência a indígenas na Bahia",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYlluOTc5ZXYtVFJjSDBWYTk1WHdGNEZoSllCN0JqS3plSncySndxSXZHYkc1N2xTdnV4d0FCTXpFWklmenFnN1hiZHBKd0wzTDM1Yzl4ZU55cnRqdmlHaVFzUFBUV0dTTTdFWGtFaGc1enZVcmphbWhlWkN3bGllQWJNOVd0OW5NZDhoa1V3NDlENnVNZnllVFRZc0R6alJDWnNpSWFscTYxV0VRQVQ5MktPbUxFZ1NVb1dWdHMxTmVmYUo2N3pwRXNZY3pEUjVYWGE5NER4eDRlei13YThDSDdB?oc=5",
-    "resumo": "Ministério da Saúde inaugura Polo Base para reforçar assistência a indígenas na Bahia  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nordeste",
-    "data_dia": "2026-12-16",
-    "hora": "Há 8h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 38,
     "titulo": "Lula critica G20 por pouco investimento em energia limpa e uso de petróleo como arma",
     "veiculo": "Agência Gov",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0g3Nkc3X3JrMjhzVUNIeTJ4YkZSSzdKUVRFSHUwUDRjelpaa2FVTlhPdVAzUWJlVHJwZFY3TURzdWpTZldKcFdyYUNWMTQ3cGdLS3JVeDFybXNkcTRwaDNLVWZOaUJQUjRJZTNaSWtrSEluRlloQWVDRlJRSkRsR3hCLUdVMDJ3WUZkQkZrc01pMng0UXZGaEd5RnhMckNLTlBLZUJCcWhZLUlmMjVXUTYwZUMwRWoyVmdvbGh2TQ?oc=5",
@@ -570,33 +555,48 @@
     "urgente": false
   },
   {
+    "id": 38,
+    "titulo": "Ministério da Saúde inaugura Polo Base para reforçar assistência a indígenas na Bahia",
+    "veiculo": "GOV.BR",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYlluOTc5ZXYtVFJjSDBWYTk1WHdGNEZoSllCN0JqS3plSncySndxSXZHYkc1N2xTdnV4d0FCTXpFWklmenFnN1hiZHBKd0wzTDM1Yzl4ZU55cnRqdmlHaVFzUFBUV0dTTTdFWGtFaGc1enZVcmphbWhlWkN3bGllQWJNOVd0OW5NZDhoa1V3NDlENnVNZnllVFRZc0R6alJDWnNpSWFscTYxV0VRQVQ5MktPbUxFZ1NVb1dWdHMxTmVmYUo2N3pwRXNZY3pEUjVYWGE5NER4eDRlei13YThDSDdB?oc=5",
+    "resumo": "Ministério da Saúde inaugura Polo Base para reforçar assistência a indígenas na Bahia  GOV.BR",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nordeste",
+    "data_dia": "2026-12-16",
+    "hora": "Há 15h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
     "id": 39,
     "titulo": "Mais Médicos dobra número de profissionais em atuação no país entre 2022 e 2026 — Ministério da Saúde",
-    "veiculo": "Governo Federal",
+    "veiculo": "GOV.BR",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd3VTMklwcHVMZlVVY0g3ckV4ZlRGZlp3aVl5c2lBNnhWU2tGc3NnMGZMTjk1WFh6MkZLbmdDTlBDRngzNjlnUHpQSjNGVktOc01RODZsVDAyZ1I0R2JfY1NWUktzQ29wVlBPUS1jaFVFUGJkNzdFTnprdmY4MDBkWXpNQmNaRFViTWUwWlFrOUNuZ3dCTXdJNk1rLVp0MGd3NUlLMU13N0VEOHRiYW1DSWJJODZqajF3OWh4Mzdsb2FuSDVZSWhfdWFwSTlrdU56ZHlGOHZWQjU0QQ?oc=5",
-    "resumo": "Mais Médicos dobra número de profissionais em atuação no país entre 2022 e 2026 — Ministério da Saúde  Governo Federal",
+    "resumo": "Mais Médicos dobra número de profissionais em atuação no país entre 2022 e 2026 — Ministério da Saúde  GOV.BR",
     "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 8h",
-    "tempo_leitura": "2 min de leitura",
+    "hora": "Há 15h",
+    "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
     "id": 40,
-    "titulo": "Carretas do Agora Tem Especialistas realizam 1,8 milhão de procedimentos em todo o país — Ministério da Saúde",
+    "titulo": "Em Salvador (BA), Ministério da Saúde capacita entregadores para prestar primeiros socorros no trânsito",
     "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ3J2Q2xrTzlCRTRQeThkNTM4cXd2S1hvODJNMDNHTHVMSXFibzhNRzU5R3NSYXRENzBvWmpyVmppWW9NV2JfTzVwUFlSdE1zTDliMXl4a1ZPVHkwdUFseUFyekhYaHhoY1EzUHJYVmNRVV90Um1NS0VOMWtfWTdWaXVlajJfbEZJUWZ4YWZFMW1wVFZGZWN4TVRjQXNpajNkUWFLUjhQR2pqZ3h1VDFXVi1CR3BnTVRkeS1ORUNjbU9iRDZWaDU3aENXLUtyOXRsQ2lldEdkWGhFVE9oLVh5NkQ2YmM?oc=5",
-    "resumo": "Carretas do Agora Tem Especialistas realizam 1,8 milhão de procedimentos em todo o país — Ministério da Saúde  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-16",
-    "hora": "Há 11h",
-    "tempo_leitura": "2 min de leitura",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPY1hhNHZyNkVOYTg4S1R2ZmRvbnQ1MnNKaUdzUmFnRkprMnE0ZW8wdFk4Ml9ITFMwZGZ6N3p6U09LMDNfdV9Ya2FHMHVpc2ZqYW01eUd1ZnJoTjBOajJuRmdLVVM3em80TGVlamN4UDRoTWp4Zm92b0dXYzRGa0d1QzFRdF9DXzVXdFd1b0JmN21FUlhMX3dzZUR4NEp6VXhZY0ZYLUp2UFcyekE1UmtOSEJlM3FlRTNEQXZscnZHR2g2RUQ3U0FJNm1PNklTeTFMNnNTT2l1SHhfc29LWC1hUE0xd1BBd0ZDOG03aElXdWVFN3lUZXc?oc=5",
+    "resumo": "Em Salvador (BA), Ministério da Saúde capacita entregadores para prestar primeiros socorros no trânsito  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
+    "categoria": "economia",
+    "categoria_label": "📈 Conquistas & Economia",
+    "regiao": "Nordeste",
+    "data_dia": "2026-12-15",
+    "hora": "15/12 21:33",
+    "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
@@ -610,23 +610,23 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 5h",
+    "hora": "Há 12h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
     "id": 42,
-    "titulo": "39º Encontro Estadual do MST debate agricultura familiar em Salvador",
-    "veiculo": "ba.gov.br",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOanlreHBfN0hOY0lQbzViUy14VDNNNmhLbkNWUTFpT1hrRGo0dGhWWXkyOW94a0FpcjVkRWN0LVRJdi1raG1vWGFoRlYxQm5sRzRnUTRiclhZcll1YW9pajNRSG1zUHllOTJnd0pPSG9rX0NxVmo4OVh5bGd0ZjUwZWMwNzF2bGZoQ3pkZ2p2bFpFRzVaWDV6bV9HTFBBX2FoTkNiWURLd3ZseGJQVjlLcXVNTm9WR1kt?oc=5",
-    "resumo": "39º Encontro Estadual do MST debate agricultura familiar em Salvador  ba.gov.br",
+    "titulo": "Partilha e resistência encerram a V Feira Estadual da Reforma Agrária e Agroecologia",
+    "veiculo": "mst.org.br",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHhlcXotU29GRVU1T3dJTld4MmdGOHBDMm1KN1lJczRZWHZ3TjVTdURid2lqWnh5bjBKTGRHV3VKTlFXWTNPZ0J1cktpZGVMUWxoM0M0QXBMSFBFejNTM0VyLUNZVDdoX05FTmEzZ3hia0cwdVFHQTlUVWlPc0lzelZMa1NuVFlzcVBBajFiZnotQVdUb3E3SUVQLTdZRWt5QTgyWDBLdlF0bkVtXzB4Z2w2OTBxUQ?oc=5",
+    "resumo": "Partilha e resistência encerram a V Feira Estadual da Reforma Agrária e Agroecologia  mst.org.br",
     "imagem": "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=800&q=80",
     "categoria": "direitos",
     "categoria_label": "✊ Direitos & Mobilização",
-    "regiao": "Nordeste",
+    "regiao": "Nacional",
     "data_dia": "2026-12-16",
-    "hora": "Há 2h",
+    "hora": "Há 12h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   }
 ]
