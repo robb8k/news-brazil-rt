@@ -1,6 +1,36 @@
 [
   {
     "id": 1,
+    "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+    "resumo": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados n...",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Sudeste",
+    "data_dia": "2026-12-18",
+    "hora": "Há 3h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 2,
+    "titulo": "Governo lança projeto para ampliar cidadania digital em favelas",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
+    "resumo": "Moradores de favelas de Fortaleza (CE) vão participar da criação e do aprimoramento de serviços públicos digitais do governo federal. \n\nO Ministério da Gestão e da Inovaç...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-18",
+    "hora": "Há 3h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 3,
     "titulo": "AGU processa Meta e TikTok por lucros com anúncios de bets",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
@@ -10,12 +40,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 39 min",
+    "hora": "Há 3h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 2,
+    "id": 4,
     "titulo": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
@@ -25,12 +55,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 56 min",
+    "hora": "Há 4h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 3,
+    "id": 5,
     "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
@@ -40,12 +70,12 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 1h",
+    "hora": "Há 4h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 4,
+    "id": 6,
     "titulo": "Homicídio e feminicídio registram queda em 2026, aponta ministério",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
@@ -55,12 +85,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 1h",
+    "hora": "Há 4h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 5,
+    "id": 7,
     "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
@@ -70,12 +100,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 1h",
+    "hora": "Há 4h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 6,
+    "id": 8,
     "titulo": "Novas manchas de óleo devem chegar ao litoral da Paraíba",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba",
@@ -85,12 +115,12 @@
     "categoria_label": "🌿 Meio Ambiente",
     "regiao": "Nordeste",
     "data_dia": "2026-12-18",
-    "hora": "Há 2h",
+    "hora": "Há 5h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 7,
+    "id": 9,
     "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
@@ -100,27 +130,12 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 2h",
+    "hora": "Há 5h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 8,
-    "titulo": "Nova plataforma vai facilitar o reaproveitamento de bens públicos",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos",
-    "resumo": "O governo federal criou uma nova plataforma para o reaproveitamento de equipamentos como computadores, móveis, livros e até mesmo veículos.\n\nLançada nesta sexta-feira (18...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-18",
-    "hora": "Há 2h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": true
-  },
-  {
-    "id": 9,
+    "id": 10,
     "titulo": "Cultura Digital: Quando o Brasil ousou",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/descolonizacoes/cultura-digital-quando-o-brasil-ousou/",
@@ -130,12 +145,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 2h",
+    "hora": "Há 5h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 10,
+    "id": 11,
     "titulo": "Dowbor expõe a nova teia do capitalismo global",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/mercadovsdemocracia/dowbor-expoe-nova-teia-do-capitalismo-global/",
@@ -145,12 +160,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 2h",
+    "hora": "Há 5h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 11,
+    "id": 12,
     "titulo": "Como Cuba resiste ao cerco e às ameaças",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/crise-civilizatoria/como-cuba-resiste-ao-cerco-e-as-ameacas/",
@@ -160,12 +175,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 4h",
+    "hora": "Há 7h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 12,
+    "id": 13,
     "titulo": "Sabesp: quem arcará com o reajuste da tarifa?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/outras-cidades/sabesp-quem-arcara-com-o-reajuste-da-tarifa/",
@@ -175,12 +190,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 4h",
+    "hora": "Há 7h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 13,
+    "id": 14,
     "titulo": "Uma alternativa para a soberania digital brasileira",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/tecnologiaemdisputa/para-comecar-a-livrar-o-brasil-das-big-techs/",
@@ -190,12 +205,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 5h",
+    "hora": "Há 8h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 14,
+    "id": 15,
     "titulo": "A Europa ensaia sua economia de guerra",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/geopoliticaeguerra/a-europa-ensaia-sua-economia-de-guerra/",
@@ -205,12 +220,12 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 5h",
+    "hora": "Há 9h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 15,
+    "id": 16,
     "titulo": "A reforma agrária na roda de samba",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/outras-cidades/a-reforma-agraria-na-roda-de-samba/",
@@ -220,12 +235,12 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 7h",
+    "hora": "Há 10h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 16,
+    "id": 17,
     "titulo": "A dependência digital do futebol brasileiro",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/crise-brasileira/dependencia-digital-do-futebol-brasileiro/",
@@ -240,7 +255,7 @@
     "urgente": false
   },
   {
-    "id": 17,
+    "id": 18,
     "titulo": "Global Chaina? Marx e o mercado imobiliário da China",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/outras-cidades/global-chaina-marx-e-o-mercado-imobiliario-da-china/",
@@ -255,7 +270,7 @@
     "urgente": false
   },
   {
-    "id": 18,
+    "id": 19,
     "titulo": "Precarização e medo das escolas de São Paulo",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/crise-brasileira/precarizacao-e-medo-das-escolas-de-sao-paulo/",
@@ -270,7 +285,7 @@
     "urgente": false
   },
   {
-    "id": 19,
+    "id": 20,
     "titulo": "Milei aposta em repressão e ativista de direitos humanos é presa",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/18/milei-aposta-em-repressao-e-ativista-de-direitos-humanos-e-presa/?utm_source=rss&utm_medium=rss&utm_campaign=milei-aposta-em-repressao-e-ativista-de-direitos-humanos-e-presa",
@@ -280,12 +295,12 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 1 min",
+    "hora": "Há 3h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 20,
+    "id": 21,
     "titulo": "Lula entrega 2,2 mil moradias e garante revolução na educação digital",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/18/lula-entrega-22-mil-moradias-e-garante-revolucao-na-educacao-digital/?utm_source=rss&utm_medium=rss&utm_campaign=lula-entrega-22-mil-moradias-e-garante-revolucao-na-educacao-digital",
@@ -295,12 +310,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 2h",
+    "hora": "Há 5h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 21,
+    "id": 22,
     "titulo": "Câmara e Senado votam marco da inteligência artificial na segunda-feira (21)",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/18/camara-e-senado-votam-marco-da-inteligencia-artificial-na-segunda-feira-21/?utm_source=rss&utm_medium=rss&utm_campaign=camara-e-senado-votam-marco-da-inteligencia-artificial-na-segunda-feira-21",
@@ -310,12 +325,12 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 3h",
+    "hora": "Há 6h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 22,
+    "id": 23,
     "titulo": "Símbolo de resistência e brasilidade, Caetano será homenageado pela UFRJ",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/18/simbolo-de-resistencia-e-brasilidade-caetano-sera-homenageado-pela-ufrj/?utm_source=rss&utm_medium=rss&utm_campaign=simbolo-de-resistencia-e-brasilidade-caetano-sera-homenageado-pela-ufrj",
@@ -325,12 +340,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 3h",
+    "hora": "Há 6h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 23,
+    "id": 24,
     "titulo": "Bahia aprova cadastro estadual de autores de violência contra mulheres",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/18/bahia-aprova-cadastro-estadual-de-autores-de-violencia-contra-mulheres/?utm_source=rss&utm_medium=rss&utm_campaign=bahia-aprova-cadastro-estadual-de-autores-de-violencia-contra-mulheres",
@@ -340,12 +355,12 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nordeste",
     "data_dia": "2026-12-18",
-    "hora": "Há 3h",
+    "hora": "Há 6h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 24,
+    "id": 25,
     "titulo": "Zeferina, a guerreira que fez o Império tremer há 200 anos",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/18/zeferina-a-guerreira-que-fez-o-imperio-tremer-ha-200-anos/?utm_source=rss&utm_medium=rss&utm_campaign=zeferina-a-guerreira-que-fez-o-imperio-tremer-ha-200-anos",
@@ -355,12 +370,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nordeste",
     "data_dia": "2026-12-18",
-    "hora": "Há 3h",
+    "hora": "Há 6h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 25,
+    "id": 26,
     "titulo": "Brasil tem queda de 10% nos homicídios e de 6% nos feminicídios",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/18/brasil-tem-queda-de-10-nos-homicidios-e-de-6-nos-feminicidios/?utm_source=rss&utm_medium=rss&utm_campaign=brasil-tem-queda-de-10-nos-homicidios-e-de-6-nos-feminicidios",
@@ -370,12 +385,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 3h",
+    "hora": "Há 6h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 26,
+    "id": 27,
     "titulo": "Fachin cita ano de “asperezas” e reafirma compromisso com transparência",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/18/fachin-cita-ano-de-asperezas-e-reafirma-compromisso-com-transparencia/?utm_source=rss&utm_medium=rss&utm_campaign=fachin-cita-ano-de-asperezas-e-reafirma-compromisso-com-transparencia",
@@ -385,12 +400,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 4h",
+    "hora": "Há 7h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 27,
+    "id": 28,
     "titulo": "Lula encerra mandato com aprovação de 50%, aponta Ipespe",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/18/lula-encerra-mandato-com-aprovacao-de-50-aponta-ipespe/?utm_source=rss&utm_medium=rss&utm_campaign=lula-encerra-mandato-com-aprovacao-de-50-aponta-ipespe",
@@ -400,12 +415,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sul",
     "data_dia": "2026-12-18",
-    "hora": "Há 4h",
+    "hora": "Há 7h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 28,
+    "id": 29,
     "titulo": "IBGE: violência atingiu quase 20% das brasileiras entre 15 e 49 anos",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/18/ibge-violencia-atingiu-quase-20-das-brasileiras-entre-15-e-49-anos/?utm_source=rss&utm_medium=rss&utm_campaign=ibge-violencia-atingiu-quase-20-das-brasileiras-entre-15-e-49-anos",
@@ -415,39 +430,24 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 5h",
+    "hora": "Há 8h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 29,
-    "titulo": "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMHQ4aFlqM2VsdTBYdXd2QVZDZlU0YmRVa3JWMHNEV0xnNnFYMVRJYWZpNGxuNG85alJlVEpkcklpbV9LbDV0US1tb3NLUUVIN3RVSlpNN2M1eFJEMDc5ZnFhS19MN1poN2JhcWpDSTVtM2dZWEpoVXBhOXUwU0FSQmF1R0lOVHhXMnVMd01NbFloU0RfWjZ1enFCcFZMWi03dVBXUXVOcExWbElfWW9ZbnZhY3F2eFRGazAwdno1ek1SYUZuczdlRDk4bzdkZl9yUkNVdUdfU0VyS2NY?oc=5",
-    "resumo": "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-18",
-    "hora": "Há 1h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": true
-  },
-  {
     "id": 30,
-    "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
-    "veiculo": "Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVN6cExKTk92YURGT2piZmtKVWlMazZhY29rWXJEWllwZS1jM0ZmSlZ4dDlQajliNFdwM2kyWUgxeldUR2NScjJWUU5HNW00WlFXZm9vZlptNHhUWTZIMjZXVjlvLUZuLUF5c1pHN21LUGZ4MG51ZXpkakF1Z09Mdzh5c2U3SjNCR2VWb1FRSFZBNkd5Tk14cVBBTXBqOEI2MFFxV25COTlwcHF3QWtrRm5MWlRzUWNTUTZ3VkN3?oc=5",
-    "resumo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox  Agência Brasil",
+    "titulo": "Covid-19: Ministério da Saúde reforça importância da vacinação de crianças e idosos",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV1RzMGFscjZ4QW9JNXNyS2YwNW9FaXhzZmpiODgxUFdSWFZzcldEV04zem9WVDFQbmQ0a0dybWFLLVdDYkozTDZ0YkRrNGdEUkt3WEUzclZUZWZDUDBJbjViWDBoTFRJbjRBLWo4d0x0YndMdEp2TzRfeHdXZzZDbFI4QkFCTXF6ajZ4MHdteTJVUVRINlhLU1RkSFJ5anFZdms2amFKR0FXUW9GNmJDN3pNa0hBbUpLb29nQzB3UjJvZHcyM1ZUMWh3T3JZRVpQTXpJT2N4QjNZc0VUWlE?oc=5",
+    "resumo": "Covid-19: Ministério da Saúde reforça importância da vacinação de crianças e idosos  Governo Federal",
     "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 11 min",
+    "hora": "Há 9h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
     "id": 31,
@@ -460,7 +460,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 3h",
+    "hora": "Há 6h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -475,7 +475,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nordeste",
     "data_dia": "2026-12-18",
-    "hora": "Há 6h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -490,9 +490,9 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Sudeste",
     "data_dia": "2026-12-18",
-    "hora": "Há 2h",
+    "hora": "Há 5h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
     "id": 34,
@@ -511,16 +511,16 @@
   },
   {
     "id": 35,
-    "titulo": "Covid-19: Ministério da Saúde reforça importância da vacinação de crianças e idosos",
+    "titulo": "SUS passa a ter uma estratégia nacional para a formação de doulas em todo o território nacional",
     "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV1RzMGFscjZ4QW9JNXNyS2YwNW9FaXhzZmpiODgxUFdSWFZzcldEV04zem9WVDFQbmQ0a0dybWFLLVdDYkozTDZ0YkRrNGdEUkt3WEUzclZUZWZDUDBJbjViWDBoTFRJbjRBLWo4d0x0YndMdEp2TzRfeHdXZzZDbFI4QkFCTXF6ajZ4MHdteTJVUVRINlhLU1RkSFJ5anFZdms2amFKR0FXUW9GNmJDN3pNa0hBbUpLb29nQzB3UjJvZHcyM1ZUMWh3T3JZRVpQTXpJT2N4QjNZc0VUWlE?oc=5",
-    "resumo": "Covid-19: Ministério da Saúde reforça importância da vacinação de crianças e idosos  Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDEyX01QUXkzNEk4bzVJZEZZZ2ctaTY1ZG9XMGpRMmxqUGxQUC1wUDc4QmtBeGNkQ0M1YkREdDZaaXN2WmdqaTYyV2diaFhHdnZXVzBrdUxIWDlYR09UbXZiUWh5WmNWRUdjSmxnMXRINldnbERVai1pZWV4SlpVdTRQc1ktdjI1a2pYazJqbHFzQ19UUTlwTzc5WXRGZi1WcWp2a2d3SkM1VldSZEx4d2VaRlAteHFoT2JpdExmNHlMa1NpY2pFQnpNUHFKbGpUVTlROXFIS1czTDg5bVVrR1FyaU1jNzBabl81YWNPbw?oc=5",
+    "resumo": "SUS passa a ter uma estratégia nacional para a formação de doulas em todo o território nacional  Governo Federal",
     "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 6h",
+    "hora": "Há 7h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -535,16 +535,16 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 11h",
+    "hora": "Há 14h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
     "id": 37,
-    "titulo": "SUS passa a ter uma estratégia nacional para a formação de doulas em todo o território nacional",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDEyX01QUXkzNEk4bzVJZEZZZ2ctaTY1ZG9XMGpRMmxqUGxQUC1wUDc4QmtBeGNkQ0M1YkREdDZaaXN2WmdqaTYyV2diaFhHdnZXVzBrdUxIWDlYR09UbXZiUWh5WmNWRUdjSmxnMXRINldnbERVai1pZWV4SlpVdTRQc1ktdjI1a2pYazJqbHFzQ19UUTlwTzc5WXRGZi1WcWp2a2d3SkM1VldSZEx4d2VaRlAteHFoT2JpdExmNHlMa1NpY2pFQnpNUHFKbGpUVTlROXFIS1czTDg5bVVrR1FyaU1jNzBabl81YWNPbw?oc=5",
-    "resumo": "SUS passa a ter uma estratégia nacional para a formação de doulas em todo o território nacional  Governo Federal",
+    "titulo": "Em Teresina, Governo Federal entrega 176 unidades do Minha Casa, Minha Vida",
+    "veiculo": "Rede do Esporte",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbFFwamtEcEFMN1pwRHNoamFjcWFMNDRxVnZMMVpwbVc5NHc4WV9Jc3pWRUFlMjhmY1lPSUZxOU1QMDRGdFBZd1k2Z3F0NERkWlQwZVYzeGhjb1BqTkdlX3NHLUdPejBLYTltT093dkRmZ3hSdnVuTVlueEJZRlpSZHBKWktwY2xieXVqZzBVUWhvZU5xb3BQS2REa0NNTmJzS3B4Z25vZThDbFp2UXppTTl2clRjR1hXcGo3S2tob0c3aDVieUFjU05ncUZWWEhVVW04?oc=5",
+    "resumo": "Em Teresina, Governo Federal entrega 176 unidades do Minha Casa, Minha Vida  Rede do Esporte",
     "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
@@ -571,6 +571,21 @@
   },
   {
     "id": 39,
+    "titulo": "Ministério das Cidades entrega 87 moradias do Minha Casa, Minha Vida Rural em Cametá e Igarapé-Miri, no Pará",
+    "veiculo": "www.gov.br",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jWVVKUWN2SmhUVmplN2hTdjdUdXB6a3BQcE1qYXI3VEFtaFlSMl9fbmdtd2JPbWg4cW51WWZvd2tmU3NTZkpBVlpMY1FacEV0RVFZOF84X1VsT1lCU0Y1eGFyd3NGNkNsMFk5ZVBQQ2FPZllxQ0JBa25Wb0Q?oc=5",
+    "resumo": "Ministério das Cidades entrega 87 moradias do Minha Casa, Minha Vida Rural em Cametá e Igarapé-Miri, no Pará  www.gov.br",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Norte",
+    "data_dia": "2026-12-18",
+    "hora": "Há 2h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 40,
     "titulo": "Lula sanciona lei que institucionaliza a Força Nacional do SUS para fortalecer assistência a emergências",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNDdtd2pwSU5LRWxESUJ6UU9QQzZJcEZGV1c3cmYwRUtLNkhHV0Z4Y29yaHh1VXdkNFg5bFo2em1qVldTVG5MUUctN0xyX3Y4WVFJMnpoR096RU8zeElvSVRFMEswZ1F4bEhQa2NPb2kxaHU1ajktaU50OHM2ajlEMjdFaUFKNUF0Y3pYR182VnRheklQckxSRzZjdlRRX3RpaUNhUVlVbjVpanRXa3NHd25SMmdKVkZROTh2bkxyeXZ3c1ZZbGpLZnNITzZTT3ZDNmNrUHhjY0xDZkJHeHlYV1RGUjgtclhRNzBSRnZPRnZHOTFDeV9aSlA4aw?oc=5",
@@ -585,21 +600,6 @@
     "urgente": false
   },
   {
-    "id": 40,
-    "titulo": "Aprendizagem profissional alcança recorde histórico com mais de 747 mil contratos no país",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV1BaSV9QSmREa0h4a0R2RnFmaEdINTBaUENmYmpxazZvblcxUWdJMFhoUm5hbkx1UHhpVEZKUHdTR0U1NDFMN2tLdWV1eHBMODA1LVdmM21FVDV0OHBOU1FTcjRaZXczdmV2amFvQW51ejBUMzhZbW1uMmZlWFMzODFCOUNMbmUxQTBWLXNiMGVXRDBXYkZMOGZDSlIxUVYwX2RCNF9reHNmcGx6eHVxVXpfdktLS2hzQ0xubU9hQVRvSFVRRTVtSm1fRG5EYUdtTHJyNzllYVZ0Mllxem4zWElwRlBkQjRrX21PSlBOd2F6Y3RVU3IwVFFDaU1PQQ?oc=5",
-    "resumo": "Aprendizagem profissional alcança recorde histórico com mais de 747 mil contratos no país  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-18",
-    "hora": "Há 4h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
     "id": 41,
     "titulo": "Mônica Bergamo: Hugo Motta propõe ao PSOL isolar PL em troca de apoio à reeleição na Câmara",
     "veiculo": "Folha de S.Paulo",
@@ -610,7 +610,7 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 13h",
+    "hora": "Há 16h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -625,7 +625,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "Há 5h",
+    "hora": "Há 9h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   }
