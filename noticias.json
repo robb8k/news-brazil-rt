@@ -10,9 +10,9 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 2h",
+    "hora": "Há 8h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
     "id": 2,
@@ -25,7 +25,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Sudeste",
     "data_dia": "2026-12-19",
-    "hora": "Há 3h",
+    "hora": "Há 8h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -40,7 +40,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 3h",
+    "hora": "Há 8h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -55,7 +55,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-19",
-    "hora": "Há 4h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -70,7 +70,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 4h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -85,7 +85,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 4h",
+    "hora": "Há 9h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -100,7 +100,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 6h",
+    "hora": "Há 11h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -115,7 +115,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 6h",
+    "hora": "Há 11h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -130,7 +130,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-19",
-    "hora": "Há 7h",
+    "hora": "Há 12h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -295,7 +295,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 9h",
+    "hora": "Há 14h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -310,7 +310,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 9h",
+    "hora": "Há 14h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -325,7 +325,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 10h",
+    "hora": "Há 15h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -340,7 +340,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 10h",
+    "hora": "Há 15h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -355,7 +355,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 11h",
+    "hora": "Há 16h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -571,6 +571,21 @@
   },
   {
     "id": 39,
+    "titulo": "Mpox: Ministério da Saúde entrega 500 frascos da vacina contra a mpox ao Distrito Federal",
+    "veiculo": "www.gov.br",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcDc0TGFxeXdVN01TUzZOR3dHT09ZYkJNNFlxN09wa21JZ09oclJvZlExQk9sR0twdTBiNm9iZG9Gd0VJd2dWVFN5TUsxNGFXdGROUlcxZjlzSk9wS3BNNy1BbGxCclZJaTFnRl9lZXlxWUxRZ3VfTWRfT3doRkU1MUVBbldqa0xJMEk5Nl9KQkI5V2prTTE1RXhzWEVHRnhHNXdxVDVkSmc2a2R2N1BVeEc1bGllOGNBc214c2drNkVHTWV6QXoxOFBtQUpHM3dMWFJCQjhHTzF1NS1IaDVfbVBPOHVqZHNQc0Jmby1VTEJBMENIbHg3dVJlYm1qVl9SS3pPVUpHSXd6bG5fWWxWOEtB?oc=5",
+    "resumo": "Mpox: Ministério da Saúde entrega 500 frascos da vacina contra a mpox ao Distrito Federal  www.gov.br",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-19",
+    "hora": "Há 7h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 40,
     "titulo": "Lula e Padilha entregam Medalha do Mérito Oswaldo Cruz a 137 personalidades e instituições — Ministério da Saúde",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVJ1REV4TWNRbnFCWDlXSTc4dmJJb29rb0dzNTJNVXZfRlZuX210bG9FZ2RRX0xQWEZSQmRUSko0MUltZ0RNU2pmYnNWVkM2RjBVU3RkdUZpLVI5OWJRWktjelBqU1ZLT2F4bEN3QzVNYlpDbktLQU5rMjlQQ3RiOTlPWG9RS1hsRXRxVDJmcmQ5dmwtTXFEZGF0VE1mamZMZ2pxYzVla0xQV3FWODhkYVg2aXF4NmtZdlpsaElBQXB4MlVVdDBLWG1JTXZIQlBjWFAxYzdsN09KdTAzUUlUOTdrWk1XRnFO?oc=5",
@@ -582,21 +597,6 @@
     "data_dia": "2026-12-17",
     "hora": "17/12 13:17",
     "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 40,
-    "titulo": "Redução dos casos de malária aproxima Brasil da meta de eliminação — Ministério da Saúde",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTJoR2FqRTEtRXRSLVMtZGI5QUtsQm43cWY2RkpLQXUtaTVKcExPWUpZd1E1cDUwNlBWQnZWa2xSdmVDRndzYjdNbVg4OF80clpCQ2tfNFFGRnpLMEpZUGx5Vmk4QzRzYm9Rd2h4ejB4MGhXQ25pbDhIVXBmVmNtdFZkS3dmT2hXeVFfS2VQcW0yaVIyTDdBcTVLYlA2ZThZV0dPTVJKVlZiczlxOXlSQUFncWk0aTRLSjNWYVdEX0tjdHkwTXNHbA?oc=5",
-    "resumo": "Redução dos casos de malária aproxima Brasil da meta de eliminação — Ministério da Saúde  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-17",
-    "hora": "17/12 18:31",
-    "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
@@ -616,16 +616,16 @@
   },
   {
     "id": 42,
-    "titulo": "Discussão sobre mineração alerta para impactos nos territórios e reforça importância da luta coletiva",
+    "titulo": "Jovem Sem Terra afirma que o campo é também lugar de sonhos, conquistas e futuro",
     "veiculo": "mst.org.br",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd005akJFVHVBdkdHaFd5THNNb2djNWpfTnRwNzBkZElSUUl3dkZJekxJUWdGQVBpUmtnQlVFQVdoZWhTaDRRN1U1MkF4OHBSNDVPNkRMbjVPNUVadERuT0k3SzdjR1JidFk3bDBVZjhEUmVrdjlUT2NpQkJ3REMzdllFY0pOOUQyNkk4T2FPRGxjZUJMU0NxVFZLYlRNTHpGWHJRT19IYmhvQnZ4MlpkRl9GN3BwQ2xxS1h1aTU5cS1NdWRsc0cyNkdpZnk?oc=5",
-    "resumo": "Discussão sobre mineração alerta para impactos nos territórios e reforça importância da luta coletiva  mst.org.br",
-    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
-    "categoria": "economia",
-    "categoria_label": "📈 Conquistas & Economia",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdm5GVHhQYkpSUkFCc1hRTERvSWpNdVUtcDQtZUxnSHc1QzY3NWN4a3lrU3IydTBUS0RJc3FEQVBhMndiakhMYWcwWEJCMTBfODlDUTFwSXVsVnk0NGJ3QUNtVFZ2NUllZE84UEhSdjJjY193al9UbkUtYWd4aXpaZWVtUTByb1V6blJUR1h5aEZDdTRtdXBXX3Q3dTBlMko4cmNxSmJ5VHI5SFJZZ1RN?oc=5",
+    "resumo": "Jovem Sem Terra afirma que o campo é também lugar de sonhos, conquistas e futuro  mst.org.br",
+    "imagem": "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=800&q=80",
+    "categoria": "direitos",
+    "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "18/12 14:54",
+    "hora": "18/12 11:09",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   }
