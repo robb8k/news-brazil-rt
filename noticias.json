@@ -1,10 +1,10 @@
 [
   {
     "id": 1,
-    "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
+    "titulo": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
-    "resumo": "O maior volume de vendas no varejo natalino deve ser registraado na próxima semana. Segundo pesquisa do Reclame Aqui 76,7% das pessoas que pretendem presentear ainda não ...",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
+    "resumo": "Em mensagem de despedida do cargo que ocupa há quase quatro anos, o ministro das Relações Exteriores, Mauro Vieira, afirmou, neste domingo (20), que o Brasil deixou o iso...",
     "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
     "categoria": "geral",
     "categoria_label": "📢 Notícias do Povo",
@@ -16,6 +16,66 @@
   },
   {
     "id": 2,
+    "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+    "resumo": "O governo federal publicou uma Medida Provisória (MP) que estabelece um plano de emergência para proteger e garantir a disponibilidade do dinheiro oriundo de processos ju...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-20",
+    "hora": "Há 2h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 3,
+    "titulo": "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca",
+    "resumo": "O brasileiro Arthur Sales, atleta do clube sul-africano Mamelodi Sundowns, recentemente vice-campeão do Intercontinental de clubes contra o PSG, foi internado após sofrer...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Sul",
+    "data_dia": "2026-12-20",
+    "hora": "Há 4h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 4,
+    "titulo": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
+    "resumo": "O presidente Luiz Inácio Lula da Silva criticou neste domingo (20) lideranças políticas que adotam uma postura submissa frente a governantes estrangeiros na expectativa d...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-20",
+    "hora": "Há 4h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 5,
+    "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
+    "resumo": "O maior volume de vendas no varejo natalino deve ser registraado na próxima semana. Segundo pesquisa do Reclame Aqui 76,7% das pessoas que pretendem presentear ainda não ...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-20",
+    "hora": "Há 5h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 6,
     "titulo": "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
@@ -25,12 +85,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 3h",
+    "hora": "Há 6h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 3,
+    "id": 7,
     "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
@@ -40,12 +100,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 3h",
+    "hora": "Há 6h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 4,
+    "id": 8,
     "titulo": "Exposição fotográfica em São Luís faz homenagem aos impérios africanos",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
@@ -55,12 +115,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 3h",
+    "hora": "Há 6h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 5,
+    "id": 9,
     "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
@@ -70,12 +130,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-20",
-    "hora": "Há 4h",
+    "hora": "Há 7h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 6,
+    "id": 10,
     "titulo": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv",
@@ -85,67 +145,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 4h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 7,
-    "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
-    "resumo": "O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de trabalho semanais por ...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-20",
-    "hora": "Há 4h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 8,
-    "titulo": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores",
-    "resumo": "Cheia de planos e empolgada com o primeiro emprego como professora da educação infantil, Maria* trocou o sorriso por uma expressão de decepção no primeiro dia de aula, no...",
-    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
-    "categoria": "economia",
-    "categoria_label": "📈 Conquistas & Economia",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-20",
-    "hora": "Há 5h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 9,
-    "titulo": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
-    "resumo": "O sétimo programa inédito da nova temporada de Meu Pedaço do Brasil, que vai ao ar neste domingo (20), às 18h30, na TV Brasil, mostra que Brasília ainda vibra ao som do r...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Centro-Oeste",
-    "data_dia": "2026-12-20",
-    "hora": "Há 5h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 10,
-    "titulo": "Espetáculo natalino no Recife ressalta elementos da cultura nordestina",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina",
-    "resumo": "Sem Papai Noel, renas, culto à neve ou outros elementos da cultura estrangeira, o espetáculo  Baile do Menino Deus: Uma brincadeira de Natal será encenado de 23 a 25 de d...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nordeste",
-    "data_dia": "2026-12-20",
-    "hora": "Há 6h",
+    "hora": "Há 7h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -310,9 +310,9 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 2h",
+    "hora": "Há 6h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
     "id": 22,
@@ -325,7 +325,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 7h",
+    "hora": "Há 10h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -340,7 +340,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 7h",
+    "hora": "Há 10h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -355,7 +355,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 7h",
+    "hora": "Há 11h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -370,7 +370,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 8h",
+    "hora": "Há 11h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -481,36 +481,21 @@
   },
   {
     "id": 33,
-    "titulo": "Governo Lula quer “industrializar” obras do Minha Casa, Minha Vida",
-    "veiculo": "Poder360",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOblRzSzlaMTRCRl9zVkRtbmlKQjZfM1M3MkNEdy02bzUybEJDN3BnWDBHSHdqb0ZmMjYtZ29xTTN4VXhJUlRxVzBtbHA4T0FWbkgtVnhjdTRUdFhCNWtWNFZ5WmZsdmRIeHRJd2oyRnp1bjFEV3o0dTFxcXlmMFZWMEFkUFI0NmpEVlhURmM3dFpsX3V1YkxQRXJTbHRUU0hwUGh4WFpIZTAxUQ?oc=5",
-    "resumo": "Governo Lula quer “industrializar” obras do Minha Casa, Minha Vida  Poder360",
+    "titulo": "Governo Lula garante orçamento recorde para saúde e educação em 2027",
+    "veiculo": "Partido dos Trabalhadores",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3A0WmVSMy1TYm0tZHdfWUNLTWVBend4UG9sZGE2SHMzZ0VYOVFsX3I5VWJYZ3o4dWFTOUNsRzZ0NzFfYWZCQnQ3U3loZG1aRDZvcnN6RDlSdFFjai14TFBEdW9jOEZxSENIYkdVNGlUT1hfLU5MMXoxMVYzZkRTZlBBZVFFVHcxY25zbkRmYy3SAZgBQVVfeXFMUDhQM0tsdGFqWXNWT3UyMXF1S2UxRkRMZlFLdVZya3MtWkwwaUhlSWEwNExUMm9jZWpBMDh0ekx0bFRaVlVsbzNxRzJxOEFUX0dvZ0xYejc0Q1VWemFlRFJVakNqU3pJcllLWHh4S2JNRmR4TE5jQ1dnSXpmRmx3Ri16TkVudUxjcVpadWxCQ1ZUQ05aaFJKZHM?oc=5",
+    "resumo": "Governo Lula garante orçamento recorde para saúde e educação em 2027  Partido dos Trabalhadores",
     "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
-    "data_dia": "2026-12-20",
-    "hora": "Há 10h",
+    "data_dia": "2026-12-18",
+    "hora": "18/12 17:42",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
     "id": 34,
-    "titulo": "Lula mantém Luiz Marinho no Ministério do Trabalho e Emprego",
-    "veiculo": "Exame",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMVdLaGNLRE9CUFJQRFBZRm0zdFRveUZLcG1IR3UteDFuc2p2MFpaOVN4N0MtX2l0MktNNHk2VmdBTFBzRDFPbXFZdHdiOWFmQ3NTYllKb0x1ZnROQzYzT2FSYjB4Qno1MWlHZll0Q1ZiMVFfMUdZNmdnVmk2RUlmVHBPTzZTTVY5QTZ4ZEs4VQ?oc=5",
-    "resumo": "Lula mantém Luiz Marinho no Ministério do Trabalho e Emprego  Exame",
-    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
-    "categoria": "economia",
-    "categoria_label": "📈 Conquistas & Economia",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-20",
-    "hora": "Há 4h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 35,
     "titulo": "Lula sanciona lei que institucionaliza a Força Nacional do SUS para fortalecer assistência a emergências",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNDdtd2pwSU5LRWxESUJ6UU9QQzZJcEZGV1c3cmYwRUtLNkhHV0Z4Y29yaHh1VXdkNFg5bFo2em1qVldTVG5MUUctN0xyX3Y4WVFJMnpoR096RU8zeElvSVRFMEswZ1F4bEhQa2NPb2kxaHU1ajktaU50OHM2ajlEMjdFaUFKNUF0Y3pYR182VnRheklQckxSRzZjdlRRX3RpaUNhUVlVbjVpanRXa3NHd25SMmdKVkZROTh2bkxyeXZ3c1ZZbGpLZnNITzZTT3ZDNmNrUHhjY0xDZkJHeHlYV1RGUjgtclhRNzBSRnZPRnZHOTFDeV9aSlA4aw?oc=5",
@@ -525,7 +510,7 @@
     "urgente": false
   },
   {
-    "id": 36,
+    "id": 35,
     "titulo": "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde",
     "veiculo": "Agência Brasil",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZFpnSjhwTlotXy04OTY3c1Q5QkE2WW0tbXdkNzRwdThoemgwODlhOHVKdEU1NjJmaUFWSHhiVkF3MEZMd0JoaTR6YmtjMDRnaVNjTFY1TDl3R29QWUFEX3VKTnBnZ080TjF5YWpqdE5Bbjd6XzgzWkhVaVg2bUJKcDR4dFJyY2RRMzNtQk1DeWw3SVNtSmotQXREaWRVdl9Ya2FmeTF6V2k5Yk40T2IxV0l2ZTJpeUJSSHY1QVhn?oc=5",
@@ -540,7 +525,7 @@
     "urgente": false
   },
   {
-    "id": 37,
+    "id": 36,
     "titulo": "Mpox: Ministério da Saúde inicia distribuição das 25 mil novas doses da vacina e solicita mais 127 mil ao fundo da Organização Pan-Americana da Saúde",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZjBJMzk3X3IyQV93NGtNdEM0N2lYRi1BaF9HWE5pbUNvQVhQWUc0clVoYzVqZHdtUFc4X3BXV3VLenR0ODN0S2wtTEV5OENPYjloSk16T241ZlVkeFdma19mcTdDek04YUlUZ2JNbDB4Nlpnd0RTMzhqWFBhMjhQRlBYclFuTnN3ZVBHWi1PT0pqVXhaWVNkMWRFLXNxYnBmQndic1RVZ09ybUZsQkxiUDZpQ0RBS19xSEdnWTNaTUl1djdHX05zUnNCU0J2dTE1RVRpb29yV19SazY1QkF1SUNVYjFGQVNoeTUtbzhFSVNvUDdIQjN1bGRRc1NOeUZuSVhDVWE1UWdGRHo1TnJWSmlEY0JScXNjb2dMTGRKU1hDX0tHZ2N0MTE3aEFSR2RLWlZ6b19R?oc=5",
@@ -555,7 +540,7 @@
     "urgente": false
   },
   {
-    "id": 38,
+    "id": 37,
     "titulo": "Inaugurações do Minha Casa, Minha Vida reconstroem comunidade vitimada por enchentes",
     "veiculo": "Agência Gov",
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTjFoTjJ6YzBfU0Zta1A4cU1qVUZFb3JRVHRwRHBFZlpwZTRhMTZvR0JNRmpqeXV3dlVXUTBEZmduWTloNmZZMy1ZZU5qb243d0U3Y0o1ZE5DZEJWNGNtLWc4NThMRnZZbmRkZFdFZWdMc1RER3RPMzl3MndTazc4Y19GdlJEbUkzdEJYSGcwMk5EVXZaa1NlWVhfVGo1aVBZS3lOWEJWVUVFc0N5SW93N0RRbk9mOExqZlJRUUNGZWpsNXppNkIxYldxMTRUZlpEZ1VyRmxrTnJwNVRJX2RNbkJodDdPRGZfNEFXWG9BaHpINElDT29qanp3N3JFVGtFOHdZVTl0cEdYRFhDRXc?oc=5",
@@ -570,7 +555,7 @@
     "urgente": false
   },
   {
-    "id": 39,
+    "id": 38,
     "titulo": "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMHQ4aFlqM2VsdTBYdXd2QVZDZlU0YmRVa3JWMHNEV0xnNnFYMVRJYWZpNGxuNG85alJlVEpkcklpbV9LbDV0US1tb3NLUUVIN3RVSlpNN2M1eFJEMDc5ZnFhS19MN1poN2JhcWpDSTVtM2dZWEpoVXBhOXUwU0FSQmF1R0lOVHhXMnVMd01NbFloU0RfWjZ1enFCcFZMWi03dVBXUXVOcExWbElfWW9ZbnZhY3F2eFRGazAwdno1ek1SYUZuczdlRDk4bzdkZl9yUkNVdUdfU0VyS2NY?oc=5",
@@ -585,7 +570,7 @@
     "urgente": false
   },
   {
-    "id": 40,
+    "id": 39,
     "titulo": "Ministério da Saúde vai implementar nova estrutura digital para qualificar a assistência farmacêutica em oncologia",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeW5abHZkRWppRVZKbzk0dU9RWm1qWkFjc3ktMm9tdHhjTTJSVGNrQnBUM282T05hZlV3ZjNjcUpyVV9xeXE2V0k0SUp5bUI0Y1JQZ3l6ZlRkbHM4YnhtM2lFR0EyM29DNzhGUGlnNjdJTnNseG85N2RJMkw0VFg3d3pBOWJmejlId3RyRDZxY1dsQnhwZVJHdTRYcXhrTi1sR2thTWVDT3JrNkduNW1xRTkxejBjNXRReDVFbjFOMHROSFdidFdfbHZxemRTQ0o0S0hCNlpKeHhGVzV2a1hiM3JyREhKbzJjZWNQRklPcThFWDZfTFBqM192U2JUNzVreHBpS3FveFo?oc=5",
@@ -600,6 +585,21 @@
     "urgente": false
   },
   {
+    "id": 40,
+    "titulo": "Ministério da Saúde firma acordo para desenvolver receituário acessível a usuários do SUS",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNU1iM1M0NW5NS3JBZE1rck1fWG5pUm5iMmNOdjhKWHBRUGVrOW50T2lXNk1DSmhKNDVkNUc0RndZTmJFckQ1TFZFOE52dnRCN3ZJLVZoVFI5UTRRRTBKeTRDb3ROTlVFYW8tb3RrTEJ5NkJYR0NTcWlXV2kwbWhJYkQ1MXU1QWsyNXl4b0l3SFphZEhVeExFeXRqNjRSM0hIWk1UcndkUmRNbVR4dzFMMkxlaWZDU3pSQlp0VDZvMUdjMjRDODFkdC1yUHczTFFXVXBtRmNRck1kejRmM3NsM2JjUWJ0Z0pqMktTcEdiZkp3WkdBNUE0aXFB?oc=5",
+    "resumo": "Ministério da Saúde firma acordo para desenvolver receituário acessível a usuários do SUS  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-16",
+    "hora": "16/12 17:32",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
     "id": 41,
     "titulo": "Após derrota de Sánchez, como esquerda europeia tenta conter avanço da extrema direita",
     "veiculo": "Opera Mundi",
@@ -610,7 +610,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 5h",
+    "hora": "Há 8h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
