@@ -10,7 +10,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 8h",
+    "hora": "Há 13h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -25,7 +25,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Sudeste",
     "data_dia": "2026-12-19",
-    "hora": "Há 8h",
+    "hora": "Há 13h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -40,7 +40,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 8h",
+    "hora": "Há 14h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -55,7 +55,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-19",
-    "hora": "Há 9h",
+    "hora": "Há 14h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -70,7 +70,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 9h",
+    "hora": "Há 15h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -85,7 +85,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 9h",
+    "hora": "Há 15h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -100,7 +100,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 11h",
+    "hora": "Há 17h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -115,7 +115,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 11h",
+    "hora": "Há 17h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -130,7 +130,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-19",
-    "hora": "Há 12h",
+    "hora": "Há 17h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -295,7 +295,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 14h",
+    "hora": "Há 20h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -310,7 +310,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 14h",
+    "hora": "Há 20h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -325,7 +325,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 15h",
+    "hora": "Há 20h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -340,7 +340,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 15h",
+    "hora": "Há 21h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -355,7 +355,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-19",
-    "hora": "Há 16h",
+    "hora": "Há 22h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -451,6 +451,21 @@
   },
   {
     "id": 31,
+    "titulo": "Governo Lula quer “industrializar” obras do Minha Casa, Minha Vida",
+    "veiculo": "Poder360",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOblRzSzlaMTRCRl9zVkRtbmlKQjZfM1M3MkNEdy02bzUybEJDN3BnWDBHSHdqb0ZmMjYtZ29xTTN4VXhJUlRxVzBtbHA4T0FWbkgtVnhjdTRUdFhCNWtWNFZ5WmZsdmRIeHRJd2oyRnp1bjFEV3o0dTFxcXlmMFZWMEFkUFI0NmpEVlhURmM3dFpsX3V1YkxQRXJTbHRUU0hwUGh4WFpIZTAxUQ?oc=5",
+    "resumo": "Governo Lula quer “industrializar” obras do Minha Casa, Minha Vida  Poder360",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-20",
+    "hora": "Há 1h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 32,
     "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
     "veiculo": "Agência Brasil",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVN6cExKTk92YURGT2piZmtKVWlMazZhY29rWXJEWllwZS1jM0ZmSlZ4dDlQajliNFdwM2kyWUgxeldUR2NScjJWUU5HNW00WlFXZm9vZlptNHhUWTZIMjZXVjlvLUZuLUF5c1pHN21LUGZ4MG51ZXpkakF1Z09Mdzh5c2U3SjNCR2VWb1FRSFZBNkd5Tk14cVBBTXBqOEI2MFFxV25COTlwcHF3QWtrRm5MWlRzUWNTUTZ3VkN3?oc=5",
@@ -465,7 +480,7 @@
     "urgente": false
   },
   {
-    "id": 32,
+    "id": 33,
     "titulo": "Lula sanciona lei que institucionaliza a Força Nacional do SUS para fortalecer assistência a emergências",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNDdtd2pwSU5LRWxESUJ6UU9QQzZJcEZGV1c3cmYwRUtLNkhHV0Z4Y29yaHh1VXdkNFg5bFo2em1qVldTVG5MUUctN0xyX3Y4WVFJMnpoR096RU8zeElvSVRFMEswZ1F4bEhQa2NPb2kxaHU1ajktaU50OHM2ajlEMjdFaUFKNUF0Y3pYR182VnRheklQckxSRzZjdlRRX3RpaUNhUVlVbjVpanRXa3NHd25SMmdKVkZROTh2bkxyeXZ3c1ZZbGpLZnNITzZTT3ZDNmNrUHhjY0xDZkJHeHlYV1RGUjgtclhRNzBSRnZPRnZHOTFDeV9aSlA4aw?oc=5",
@@ -480,7 +495,7 @@
     "urgente": false
   },
   {
-    "id": 33,
+    "id": 34,
     "titulo": "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde",
     "veiculo": "Agência Brasil",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZFpnSjhwTlotXy04OTY3c1Q5QkE2WW0tbXdkNzRwdThoemgwODlhOHVKdEU1NjJmaUFWSHhiVkF3MEZMd0JoaTR6YmtjMDRnaVNjTFY1TDl3R29QWUFEX3VKTnBnZ080TjF5YWpqdE5Bbjd6XzgzWkhVaVg2bUJKcDR4dFJyY2RRMzNtQk1DeWw3SVNtSmotQXREaWRVdl9Ya2FmeTF6V2k5Yk40T2IxV0l2ZTJpeUJSSHY1QVhn?oc=5",
@@ -495,7 +510,7 @@
     "urgente": false
   },
   {
-    "id": 34,
+    "id": 35,
     "titulo": "Mpox: Ministério da Saúde inicia distribuição das 25 mil novas doses da vacina e solicita mais 127 mil ao fundo da Organização Pan-Americana da Saúde",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZjBJMzk3X3IyQV93NGtNdEM0N2lYRi1BaF9HWE5pbUNvQVhQWUc0clVoYzVqZHdtUFc4X3BXV3VLenR0ODN0S2wtTEV5OENPYjloSk16T241ZlVkeFdma19mcTdDek04YUlUZ2JNbDB4Nlpnd0RTMzhqWFBhMjhQRlBYclFuTnN3ZVBHWi1PT0pqVXhaWVNkMWRFLXNxYnBmQndic1RVZ09ybUZsQkxiUDZpQ0RBS19xSEdnWTNaTUl1djdHX05zUnNCU0J2dTE1RVRpb29yV19SazY1QkF1SUNVYjFGQVNoeTUtbzhFSVNvUDdIQjN1bGRRc1NOeUZuSVhDVWE1UWdGRHo1TnJWSmlEY0JScXNjb2dMTGRKU1hDX0tHZ2N0MTE3aEFSR2RLWlZ6b19R?oc=5",
@@ -510,7 +525,7 @@
     "urgente": false
   },
   {
-    "id": 35,
+    "id": 36,
     "titulo": "Inaugurações do Minha Casa, Minha Vida reconstroem comunidade vitimada por enchentes",
     "veiculo": "Agência Gov",
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTjFoTjJ6YzBfU0Zta1A4cU1qVUZFb3JRVHRwRHBFZlpwZTRhMTZvR0JNRmpqeXV3dlVXUTBEZmduWTloNmZZMy1ZZU5qb243d0U3Y0o1ZE5DZEJWNGNtLWc4NThMRnZZbmRkZFdFZWdMc1RER3RPMzl3MndTazc4Y19GdlJEbUkzdEJYSGcwMk5EVXZaa1NlWVhfVGo1aVBZS3lOWEJWVUVFc0N5SW93N0RRbk9mOExqZlJRUUNGZWpsNXppNkIxYldxMTRUZlpEZ1VyRmxrTnJwNVRJX2RNbkJodDdPRGZfNEFXWG9BaHpINElDT29qanp3N3JFVGtFOHdZVTl0cEdYRFhDRXc?oc=5",
@@ -525,7 +540,7 @@
     "urgente": false
   },
   {
-    "id": 36,
+    "id": 37,
     "titulo": "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMHQ4aFlqM2VsdTBYdXd2QVZDZlU0YmRVa3JWMHNEV0xnNnFYMVRJYWZpNGxuNG85alJlVEpkcklpbV9LbDV0US1tb3NLUUVIN3RVSlpNN2M1eFJEMDc5ZnFhS19MN1poN2JhcWpDSTVtM2dZWEpoVXBhOXUwU0FSQmF1R0lOVHhXMnVMd01NbFloU0RfWjZ1enFCcFZMWi03dVBXUXVOcExWbElfWW9ZbnZhY3F2eFRGazAwdno1ek1SYUZuczdlRDk4bzdkZl9yUkNVdUdfU0VyS2NY?oc=5",
@@ -540,7 +555,7 @@
     "urgente": false
   },
   {
-    "id": 37,
+    "id": 38,
     "titulo": "Ministério da Saúde firma acordo para desenvolver receituário acessível a usuários do SUS",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNU1iM1M0NW5NS3JBZE1rck1fWG5pUm5iMmNOdjhKWHBRUGVrOW50T2lXNk1DSmhKNDVkNUc0RndZTmJFckQ1TFZFOE52dnRCN3ZJLVZoVFI5UTRRRTBKeTRDb3ROTlVFYW8tb3RrTEJ5NkJYR0NTcWlXV2kwbWhJYkQ1MXU1QWsyNXl4b0l3SFphZEhVeExFeXRqNjRSM0hIWk1UcndkUmRNbVR4dzFMMkxlaWZDU3pSQlp0VDZvMUdjMjRDODFkdC1yUHczTFFXVXBtRmNRck1kejRmM3NsM2JjUWJ0Z0pqMktTcEdiZkp3WkdBNUE0aXFB?oc=5",
@@ -555,7 +570,7 @@
     "urgente": false
   },
   {
-    "id": 38,
+    "id": 39,
     "titulo": "Ministério da Saúde vai implementar nova estrutura digital para qualificar a assistência farmacêutica em oncologia",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeW5abHZkRWppRVZKbzk0dU9RWm1qWkFjc3ktMm9tdHhjTTJSVGNrQnBUM282T05hZlV3ZjNjcUpyVV9xeXE2V0k0SUp5bUI0Y1JQZ3l6ZlRkbHM4YnhtM2lFR0EyM29DNzhGUGlnNjdJTnNseG85N2RJMkw0VFg3d3pBOWJmejlId3RyRDZxY1dsQnhwZVJHdTRYcXhrTi1sR2thTWVDT3JrNkduNW1xRTkxejBjNXRReDVFbjFOMHROSFdidFdfbHZxemRTQ0o0S0hCNlpKeHhGVzV2a1hiM3JyREhKbzJjZWNQRklPcThFWDZfTFBqM192U2JUNzVreHBpS3FveFo?oc=5",
@@ -566,21 +581,6 @@
     "regiao": "Nacional",
     "data_dia": "2026-12-17",
     "hora": "17/12 17:20",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 39,
-    "titulo": "Mpox: Ministério da Saúde entrega 500 frascos da vacina contra a mpox ao Distrito Federal",
-    "veiculo": "www.gov.br",
-    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcDc0TGFxeXdVN01TUzZOR3dHT09ZYkJNNFlxN09wa21JZ09oclJvZlExQk9sR0twdTBiNm9iZG9Gd0VJd2dWVFN5TUsxNGFXdGROUlcxZjlzSk9wS3BNNy1BbGxCclZJaTFnRl9lZXlxWUxRZ3VfTWRfT3doRkU1MUVBbldqa0xJMEk5Nl9KQkI5V2prTTE1RXhzWEVHRnhHNXdxVDVkSmc2a2R2N1BVeEc1bGllOGNBc214c2drNkVHTWV6QXoxOFBtQUpHM3dMWFJCQjhHTzF1NS1IaDVfbVBPOHVqZHNQc0Jmby1VTEJBMENIbHg3dVJlYm1qVl9SS3pPVUpHSXd6bG5fWWxWOEtB?oc=5",
-    "resumo": "Mpox: Ministério da Saúde entrega 500 frascos da vacina contra a mpox ao Distrito Federal  www.gov.br",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-19",
-    "hora": "Há 7h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -616,16 +616,16 @@
   },
   {
     "id": 42,
-    "titulo": "Jovem Sem Terra afirma que o campo é também lugar de sonhos, conquistas e futuro",
+    "titulo": "Discussão sobre mineração alerta para impactos nos territórios e reforça importância da luta coletiva",
     "veiculo": "mst.org.br",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdm5GVHhQYkpSUkFCc1hRTERvSWpNdVUtcDQtZUxnSHc1QzY3NWN4a3lrU3IydTBUS0RJc3FEQVBhMndiakhMYWcwWEJCMTBfODlDUTFwSXVsVnk0NGJ3QUNtVFZ2NUllZE84UEhSdjJjY193al9UbkUtYWd4aXpaZWVtUTByb1V6blJUR1h5aEZDdTRtdXBXX3Q3dTBlMko4cmNxSmJ5VHI5SFJZZ1RN?oc=5",
-    "resumo": "Jovem Sem Terra afirma que o campo é também lugar de sonhos, conquistas e futuro  mst.org.br",
-    "imagem": "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=800&q=80",
-    "categoria": "direitos",
-    "categoria_label": "✊ Direitos & Mobilização",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd005akJFVHVBdkdHaFd5THNNb2djNWpfTnRwNzBkZElSUUl3dkZJekxJUWdGQVBpUmtnQlVFQVdoZWhTaDRRN1U1MkF4OHBSNDVPNkRMbjVPNUVadERuT0k3SzdjR1JidFk3bDBVZjhEUmVrdjlUT2NpQkJ3REMzdllFY0pOOUQyNkk4T2FPRGxjZUJMU0NxVFZLYlRNTHpGWHJRT19IYmhvQnZ4MlpkRl9GN3BwQ2xxS1h1aTU5cS1NdWRsc0cyNkdpZnk?oc=5",
+    "resumo": "Discussão sobre mineração alerta para impactos nos territórios e reforça importância da luta coletiva  mst.org.br",
+    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
+    "categoria": "economia",
+    "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-18",
-    "hora": "18/12 11:09",
+    "hora": "18/12 14:54",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   }
