@@ -1,6 +1,21 @@
 [
   {
     "id": 1,
+    "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
+    "resumo": "Os cantores Seu Jorge, Pabllo Vittar, Ney Matogrosso, Alceu Valença, Gloria Groove e Tati Quebra Barraco fazem parte da nova lista de artistas que se apresentarão em show...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-20",
+    "hora": "Há 10h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 2,
     "titulo": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
@@ -10,12 +25,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 5h",
+    "hora": "Há 11h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 2,
+    "id": 3,
     "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
@@ -25,12 +40,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 5h",
+    "hora": "Há 11h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 3,
+    "id": 4,
     "titulo": "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca",
@@ -40,12 +55,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sul",
     "data_dia": "2026-12-20",
-    "hora": "Há 7h",
+    "hora": "Há 13h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 4,
+    "id": 5,
     "titulo": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
@@ -55,12 +70,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 7h",
+    "hora": "Há 13h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 5,
+    "id": 6,
     "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
@@ -70,12 +85,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 8h",
+    "hora": "Há 14h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 6,
+    "id": 7,
     "titulo": "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
@@ -85,12 +100,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 9h",
+    "hora": "Há 15h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 7,
+    "id": 8,
     "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
@@ -100,12 +115,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 9h",
+    "hora": "Há 15h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 8,
+    "id": 9,
     "titulo": "Exposição fotográfica em São Luís faz homenagem aos impérios africanos",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos",
@@ -115,12 +130,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 9h",
+    "hora": "Há 15h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 9,
+    "id": 10,
     "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
@@ -130,22 +145,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-20",
-    "hora": "Há 10h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 10,
-    "titulo": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv",
-    "resumo": "Para homenagear a cantora e compositora Nara Leão, que faria 85 anos em janeiro, a TV Brasil resgata de seu acervo um especial produzido com a artista no programa Recorda...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-20",
-    "hora": "Há 10h",
+    "hora": "Há 16h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -310,7 +310,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 8h",
+    "hora": "Há 15h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -325,7 +325,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 13h",
+    "hora": "Há 19h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -340,7 +340,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 13h",
+    "hora": "Há 19h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -355,7 +355,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 13h",
+    "hora": "Há 20h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -370,7 +370,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 13h",
+    "hora": "Há 20h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -466,6 +466,21 @@
   },
   {
     "id": 32,
+    "titulo": "Saúde no Lula 4: governo mira a substituição da Tabela SUS e a ampliação de parcerias com hospitais privados",
+    "veiculo": "O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS1hVd1FLZ3dEeGx2SkpkY3VsMFFpSS1Vd0cwdHJmSWFmMkFrajhZeFRBaGc5ekxvblk1bWFSaUFrSjZJenl4emhIRFBCR0JDVzc3Q2E0dnZfdGhsdEloMVNvbVBCd0xVQXk2UzlWSHo2NHJsbUVRRDBoTHlsMHowcERfSjMxalptdS1DT0N0NFgwT1N1WklpdV9rSUxBYjZQaUdhYjlFbmZvQldWVmtPUFlQeV84bGljVGppTjdfeUVfNDd6UDlOT3luLWRMYmUwQV9WdnZRUXB5c3AxQ2Q4RS1Oc0ZhRmoyNkM0VWtfdE5MLTlJbEHSAYQCQVVfeXFMUHVlOXFRTTdMMmJwbVZhT0VEcWxhN09Wb0FJMDlfOTF0RUhfQTlpWFV4WWlJMnFDTDN5ZUN1Q05NM19WUTRjTTBSenNPWjJGVlpMUUVFLW1hajFneXBONEd3TzRwM1NISDNFSThVWnc0ZU1aVExVYVZxRGh2ZFoxOV9aTzc4X3B1dy1CQzgzYlhJYnp2Z3k3ZWRyNjhseGlQRjJab0hINnVaTjB3ZnNYS05aVzVwSDBGelVEQlQtd2pZOVdtVV83UThUUzYyY0g0WWlRYXhJSjhJWm5WMVoyWTZmb19zeU52WG5oZjZvUkpyRGg2UmVtRzBpU0Rjc3Q5Sjk4blI?oc=5",
+    "resumo": "Saúde no Lula 4: governo mira a substituição da Tabela SUS e a ampliação de parcerias com hospitais privados  O GLOBO",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-21",
+    "hora": "Há 22 min",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 33,
     "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
     "veiculo": "Agência Brasil",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVN6cExKTk92YURGT2piZmtKVWlMazZhY29rWXJEWllwZS1jM0ZmSlZ4dDlQajliNFdwM2kyWUgxeldUR2NScjJWUU5HNW00WlFXZm9vZlptNHhUWTZIMjZXVjlvLUZuLUF5c1pHN21LUGZ4MG51ZXpkakF1Z09Mdzh5c2U3SjNCR2VWb1FRSFZBNkd5Tk14cVBBTXBqOEI2MFFxV25COTlwcHF3QWtrRm5MWlRzUWNTUTZ3VkN3?oc=5",
@@ -480,7 +495,7 @@
     "urgente": false
   },
   {
-    "id": 33,
+    "id": 34,
     "titulo": "Governo Lula garante orçamento recorde para saúde e educação em 2027",
     "veiculo": "Partido dos Trabalhadores",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3A0WmVSMy1TYm0tZHdfWUNLTWVBend4UG9sZGE2SHMzZ0VYOVFsX3I5VWJYZ3o4dWFTOUNsRzZ0NzFfYWZCQnQ3U3loZG1aRDZvcnN6RDlSdFFjai14TFBEdW9jOEZxSENIYkdVNGlUT1hfLU5MMXoxMVYzZkRTZlBBZVFFVHcxY25zbkRmYy3SAZgBQVVfeXFMUDhQM0tsdGFqWXNWT3UyMXF1S2UxRkRMZlFLdVZya3MtWkwwaUhlSWEwNExUMm9jZWpBMDh0ekx0bFRaVlVsbzNxRzJxOEFUX0dvZ0xYejc0Q1VWemFlRFJVakNqU3pJcllLWHh4S2JNRmR4TE5jQ1dnSXpmRmx3Ri16TkVudUxjcVpadWxCQ1ZUQ05aaFJKZHM?oc=5",
@@ -495,7 +510,22 @@
     "urgente": false
   },
   {
-    "id": 34,
+    "id": 35,
+    "titulo": "Mônica Bergamo: Mulheres aprovam mais governo Lula e priorizam saúde; homens cobram segurança, diz pesquisa",
+    "veiculo": "Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2cyeVlRSVhkZXdSRGh4ay0zUzV5ZWZfa3VUOVNxaVh5Z214ZmgydmJxTHowSG5OV0xQVHJjRDFObjlReFZBWHNwYmplV0RiRlVma1FKdk5OSENCQ3YtTS1DS1pOOXM5UGswMzdYYUpFVjlrOThoOUFlUS1sS2F0bFlzSmVNZWZ1XzRVaWFoTklWYllzMEZxblNxNkRHUmdIZXN5cnRiR19neUpEZmJHWmtNU3JyWWZjY1pTcjZWbnFNcEdXNG5sMTQ0WWZYdXp6TGNrNy1rRVdXSllBaEQ1d1NMS2xQTzgxdmxr?oc=5",
+    "resumo": "Mônica Bergamo: Mulheres aprovam mais governo Lula e priorizam saúde; homens cobram segurança, diz pesquisa  Folha de S.Paulo",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-20",
+    "hora": "Há 5h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 36,
     "titulo": "Lula sanciona lei que institucionaliza a Força Nacional do SUS para fortalecer assistência a emergências",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNDdtd2pwSU5LRWxESUJ6UU9QQzZJcEZGV1c3cmYwRUtLNkhHV0Z4Y29yaHh1VXdkNFg5bFo2em1qVldTVG5MUUctN0xyX3Y4WVFJMnpoR096RU8zeElvSVRFMEswZ1F4bEhQa2NPb2kxaHU1ajktaU50OHM2ajlEMjdFaUFKNUF0Y3pYR182VnRheklQckxSRzZjdlRRX3RpaUNhUVlVbjVpanRXa3NHd25SMmdKVkZROTh2bkxyeXZ3c1ZZbGpLZnNITzZTT3ZDNmNrUHhjY0xDZkJHeHlYV1RGUjgtclhRNzBSRnZPRnZHOTFDeV9aSlA4aw?oc=5",
@@ -510,7 +540,7 @@
     "urgente": false
   },
   {
-    "id": 35,
+    "id": 37,
     "titulo": "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde",
     "veiculo": "Agência Brasil",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZFpnSjhwTlotXy04OTY3c1Q5QkE2WW0tbXdkNzRwdThoemgwODlhOHVKdEU1NjJmaUFWSHhiVkF3MEZMd0JoaTR6YmtjMDRnaVNjTFY1TDl3R29QWUFEX3VKTnBnZ080TjF5YWpqdE5Bbjd6XzgzWkhVaVg2bUJKcDR4dFJyY2RRMzNtQk1DeWw3SVNtSmotQXREaWRVdl9Ya2FmeTF6V2k5Yk40T2IxV0l2ZTJpeUJSSHY1QVhn?oc=5",
@@ -525,7 +555,7 @@
     "urgente": false
   },
   {
-    "id": 36,
+    "id": 38,
     "titulo": "Mpox: Ministério da Saúde inicia distribuição das 25 mil novas doses da vacina e solicita mais 127 mil ao fundo da Organização Pan-Americana da Saúde",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZjBJMzk3X3IyQV93NGtNdEM0N2lYRi1BaF9HWE5pbUNvQVhQWUc0clVoYzVqZHdtUFc4X3BXV3VLenR0ODN0S2wtTEV5OENPYjloSk16T241ZlVkeFdma19mcTdDek04YUlUZ2JNbDB4Nlpnd0RTMzhqWFBhMjhQRlBYclFuTnN3ZVBHWi1PT0pqVXhaWVNkMWRFLXNxYnBmQndic1RVZ09ybUZsQkxiUDZpQ0RBS19xSEdnWTNaTUl1djdHX05zUnNCU0J2dTE1RVRpb29yV19SazY1QkF1SUNVYjFGQVNoeTUtbzhFSVNvUDdIQjN1bGRRc1NOeUZuSVhDVWE1UWdGRHo1TnJWSmlEY0JScXNjb2dMTGRKU1hDX0tHZ2N0MTE3aEFSR2RLWlZ6b19R?oc=5",
@@ -540,7 +570,7 @@
     "urgente": false
   },
   {
-    "id": 37,
+    "id": 39,
     "titulo": "Inaugurações do Minha Casa, Minha Vida reconstroem comunidade vitimada por enchentes",
     "veiculo": "Agência Gov",
     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTjFoTjJ6YzBfU0Zta1A4cU1qVUZFb3JRVHRwRHBFZlpwZTRhMTZvR0JNRmpqeXV3dlVXUTBEZmduWTloNmZZMy1ZZU5qb243d0U3Y0o1ZE5DZEJWNGNtLWc4NThMRnZZbmRkZFdFZWdMc1RER3RPMzl3MndTazc4Y19GdlJEbUkzdEJYSGcwMk5EVXZaa1NlWVhfVGo1aVBZS3lOWEJWVUVFc0N5SW93N0RRbk9mOExqZlJRUUNGZWpsNXppNkIxYldxMTRUZlpEZ1VyRmxrTnJwNVRJX2RNbkJodDdPRGZfNEFXWG9BaHpINElDT29qanp3N3JFVGtFOHdZVTl0cEdYRFhDRXc?oc=5",
@@ -555,7 +585,7 @@
     "urgente": false
   },
   {
-    "id": 38,
+    "id": 40,
     "titulo": "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMHQ4aFlqM2VsdTBYdXd2QVZDZlU0YmRVa3JWMHNEV0xnNnFYMVRJYWZpNGxuNG85alJlVEpkcklpbV9LbDV0US1tb3NLUUVIN3RVSlpNN2M1eFJEMDc5ZnFhS19MN1poN2JhcWpDSTVtM2dZWEpoVXBhOXUwU0FSQmF1R0lOVHhXMnVMd01NbFloU0RfWjZ1enFCcFZMWi03dVBXUXVOcExWbElfWW9ZbnZhY3F2eFRGazAwdno1ek1SYUZuczdlRDk4bzdkZl9yUkNVdUdfU0VyS2NY?oc=5",
@@ -570,47 +600,17 @@
     "urgente": false
   },
   {
-    "id": 39,
-    "titulo": "Mpox: Ministério da Saúde entrega 350 frascos da vacina contra a mpox ao Mato Grosso do Sul",
-    "veiculo": "www.gov.br",
-    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPV0NCcU95WkY4YVhxRnB6cnZqZ0FfbWY3STRyeVJqdkJoNzRDSjRLZ1ZKQk55aUFyRjBtWFNHZGJBZ2lhLWZSWFRXcXFzRWFZYnlHVUF4a3Fyamg5ZFZGazV2QTFlMUNvTFUwR2ZpZW5SUzRNTzB0TnlxR2wxYlk5X3JVcW9LOTU1TGRQZzlzWlNKMVlwVmk0VlZSbHJrT2VBMkhRNWE0N19PYWpQNTZBOUpxZG9XalJUZFBOeDFybW5TUk1mUzVPUE5iV05zeVJRNVhqeXFTd0VjMlZiUU93NkhDbFItQjlSbWt0V0p4ODhGdF9nelp4UWpXQkE1dVhnN09wS1I2RkVydEp5N0NSOXF4WFIzY00?oc=5",
-    "resumo": "Mpox: Ministério da Saúde entrega 350 frascos da vacina contra a mpox ao Mato Grosso do Sul  www.gov.br",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Sul",
-    "data_dia": "2026-12-20",
-    "hora": "Há 2h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": true
-  },
-  {
-    "id": 40,
-    "titulo": "Ministério da Saúde vai implementar nova estrutura digital para qualificar a assistência farmacêutica em oncologia",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeW5abHZkRWppRVZKbzk0dU9RWm1qWkFjc3ktMm9tdHhjTTJSVGNrQnBUM282T05hZlV3ZjNjcUpyVV9xeXE2V0k0SUp5bUI0Y1JQZ3l6ZlRkbHM4YnhtM2lFR0EyM29DNzhGUGlnNjdJTnNseG85N2RJMkw0VFg3d3pBOWJmejlId3RyRDZxY1dsQnhwZVJHdTRYcXhrTi1sR2thTWVDT3JrNkduNW1xRTkxejBjNXRReDVFbjFOMHROSFdidFdfbHZxemRTQ0o0S0hCNlpKeHhGVzV2a1hiM3JyREhKbzJjZWNQRklPcThFWDZfTFBqM192U2JUNzVreHBpS3FveFo?oc=5",
-    "resumo": "Ministério da Saúde vai implementar nova estrutura digital para qualificar a assistência farmacêutica em oncologia  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-17",
-    "hora": "17/12 17:20",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
     "id": 41,
-    "titulo": "Após derrota de Sánchez, como esquerda europeia tenta conter avanço da extrema direita",
-    "veiculo": "Opera Mundi",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaGhaNUdiTkwxZnRiQ1V5VlF2ZkRmb0owWF9Gc21INUJpcDRZVlFDUVh6RkdrcHMzbVBvbnVGWFhQZjdXbV8xQU1LNTlUWG02bl95U2NCeE9nYVdCWS1jcDh1WWFCZ2NpUWdTcUJsZkdoc3dBQWg2aDFBb01XZElZc2hqNFlTNjctaWpGWUZnVnl0VFFBNzRSWWFEcU03UUVHeVp0OUlNQWtMamVSaHpDRUZqeFN0V2JfQm5sT0twNDU?oc=5",
-    "resumo": "Após derrota de Sánchez, como esquerda europeia tenta conter avanço da extrema direita  Opera Mundi",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
+    "titulo": "Mônica Bergamo: Hugo Motta propõe ao PSOL isolar PL em troca de apoio à reeleição na Câmara",
+    "veiculo": "Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOck52ajhOZGtLQ19iTURiYVJoUk1TVjhqeXdwdlFyRy1LWUhtYU1MZHFZMVdjSVU4YU5DRGplaS0yN1JhZWNqdGlxbzNFMlhzOXp5dk5sdDhKV2RNendEUHhpSHc2blZSeDhlNGJ4UjNZSGN6Ri1GU3p4eXRvek9paURfUURpeGg4aTBQeFQycGhwT1BWRVpVYktzOFE2ZzAwb0wtTkRRYlpsdWFiSXpOR2VtMmN4Qk9rYTE0STM5WXUycEcyZ2JwSDBnVlMtMjhJZTB2dDkxb3g?oc=5",
+    "resumo": "Mônica Bergamo: Hugo Motta propõe ao PSOL isolar PL em troca de apoio à reeleição na Câmara  Folha de S.Paulo",
+    "imagem": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=800&q=80",
+    "categoria": "eleicoes",
+    "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
-    "data_dia": "2026-12-20",
-    "hora": "Há 11h",
+    "data_dia": "2026-12-18",
+    "hora": "18/12 07:00",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -625,7 +625,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 6h",
+    "hora": "Há 12h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   }
