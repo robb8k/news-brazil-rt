@@ -10,9 +10,9 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 2h",
+    "hora": "Há 5h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
     "id": 2,
@@ -25,9 +25,9 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 2h",
+    "hora": "Há 5h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
     "id": 3,
@@ -40,7 +40,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sul",
     "data_dia": "2026-12-20",
-    "hora": "Há 4h",
+    "hora": "Há 7h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -55,7 +55,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 4h",
+    "hora": "Há 7h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -70,7 +70,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 5h",
+    "hora": "Há 8h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -85,7 +85,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 6h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -100,7 +100,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 6h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -115,7 +115,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 6h",
+    "hora": "Há 9h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -130,7 +130,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-20",
-    "hora": "Há 7h",
+    "hora": "Há 10h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -145,7 +145,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 7h",
+    "hora": "Há 10h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -310,7 +310,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 6h",
+    "hora": "Há 8h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -325,7 +325,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 10h",
+    "hora": "Há 13h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -340,7 +340,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 10h",
+    "hora": "Há 13h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -355,7 +355,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 11h",
+    "hora": "Há 13h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -370,7 +370,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 11h",
+    "hora": "Há 13h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -571,6 +571,21 @@
   },
   {
     "id": 39,
+    "titulo": "Mpox: Ministério da Saúde entrega 350 frascos da vacina contra a mpox ao Mato Grosso do Sul",
+    "veiculo": "www.gov.br",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPV0NCcU95WkY4YVhxRnB6cnZqZ0FfbWY3STRyeVJqdkJoNzRDSjRLZ1ZKQk55aUFyRjBtWFNHZGJBZ2lhLWZSWFRXcXFzRWFZYnlHVUF4a3Fyamg5ZFZGazV2QTFlMUNvTFUwR2ZpZW5SUzRNTzB0TnlxR2wxYlk5X3JVcW9LOTU1TGRQZzlzWlNKMVlwVmk0VlZSbHJrT2VBMkhRNWE0N19PYWpQNTZBOUpxZG9XalJUZFBOeDFybW5TUk1mUzVPUE5iV05zeVJRNVhqeXFTd0VjMlZiUU93NkhDbFItQjlSbWt0V0p4ODhGdF9nelp4UWpXQkE1dVhnN09wS1I2RkVydEp5N0NSOXF4WFIzY00?oc=5",
+    "resumo": "Mpox: Ministério da Saúde entrega 350 frascos da vacina contra a mpox ao Mato Grosso do Sul  www.gov.br",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Sul",
+    "data_dia": "2026-12-20",
+    "hora": "Há 2h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 40,
     "titulo": "Ministério da Saúde vai implementar nova estrutura digital para qualificar a assistência farmacêutica em oncologia",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeW5abHZkRWppRVZKbzk0dU9RWm1qWkFjc3ktMm9tdHhjTTJSVGNrQnBUM282T05hZlV3ZjNjcUpyVV9xeXE2V0k0SUp5bUI0Y1JQZ3l6ZlRkbHM4YnhtM2lFR0EyM29DNzhGUGlnNjdJTnNseG85N2RJMkw0VFg3d3pBOWJmejlId3RyRDZxY1dsQnhwZVJHdTRYcXhrTi1sR2thTWVDT3JrNkduNW1xRTkxejBjNXRReDVFbjFOMHROSFdidFdfbHZxemRTQ0o0S0hCNlpKeHhGVzV2a1hiM3JyREhKbzJjZWNQRklPcThFWDZfTFBqM192U2JUNzVreHBpS3FveFo?oc=5",
@@ -585,21 +600,6 @@
     "urgente": false
   },
   {
-    "id": 40,
-    "titulo": "Ministério da Saúde firma acordo para desenvolver receituário acessível a usuários do SUS",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNU1iM1M0NW5NS3JBZE1rck1fWG5pUm5iMmNOdjhKWHBRUGVrOW50T2lXNk1DSmhKNDVkNUc0RndZTmJFckQ1TFZFOE52dnRCN3ZJLVZoVFI5UTRRRTBKeTRDb3ROTlVFYW8tb3RrTEJ5NkJYR0NTcWlXV2kwbWhJYkQ1MXU1QWsyNXl4b0l3SFphZEhVeExFeXRqNjRSM0hIWk1UcndkUmRNbVR4dzFMMkxlaWZDU3pSQlp0VDZvMUdjMjRDODFkdC1yUHczTFFXVXBtRmNRck1kejRmM3NsM2JjUWJ0Z0pqMktTcEdiZkp3WkdBNUE0aXFB?oc=5",
-    "resumo": "Ministério da Saúde firma acordo para desenvolver receituário acessível a usuários do SUS  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-16",
-    "hora": "16/12 17:32",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
     "id": 41,
     "titulo": "Após derrota de Sánchez, como esquerda europeia tenta conter avanço da extrema direita",
     "veiculo": "Opera Mundi",
@@ -610,23 +610,23 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-20",
-    "hora": "Há 8h",
+    "hora": "Há 11h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
     "id": 42,
-    "titulo": "Discussão sobre mineração alerta para impactos nos territórios e reforça importância da luta coletiva",
-    "veiculo": "mst.org.br",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd005akJFVHVBdkdHaFd5THNNb2djNWpfTnRwNzBkZElSUUl3dkZJekxJUWdGQVBpUmtnQlVFQVdoZWhTaDRRN1U1MkF4OHBSNDVPNkRMbjVPNUVadERuT0k3SzdjR1JidFk3bDBVZjhEUmVrdjlUT2NpQkJ3REMzdllFY0pOOUQyNkk4T2FPRGxjZUJMU0NxVFZLYlRNTHpGWHJRT19IYmhvQnZ4MlpkRl9GN3BwQ2xxS1h1aTU5cS1NdWRsc0cyNkdpZnk?oc=5",
-    "resumo": "Discussão sobre mineração alerta para impactos nos territórios e reforça importância da luta coletiva  mst.org.br",
+    "titulo": "Eu vou continuar aumentando o salário mínimo acima da inflação. Enquanto for presidente, os trabalhadores irão participar do crescimento do país.",
+    "veiculo": "X",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iSmJOUlR0SGU1U2gzbFVWcE5XVExEdEhWb2Q0UDVLVm9ya216VEd6R19fS3NvVWtfV05BY25rTjI0WG92MENYYXBuZ0pZRXhmZHN2M2pKa0M1MnQ1eXg4VXNPYktTTkVQNEZhTA?oc=5",
+    "resumo": "Eu vou continuar aumentando o salário mínimo acima da inflação. Enquanto for presidente, os trabalhadores irão participar do crescimento do país.  X",
     "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
     "categoria": "economia",
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
-    "data_dia": "2026-12-18",
-    "hora": "18/12 14:54",
-    "tempo_leitura": "1 min de leitura",
+    "data_dia": "2026-12-20",
+    "hora": "Há 6h",
+    "tempo_leitura": "2 min de leitura",
     "urgente": false
   }
 ]
