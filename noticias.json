@@ -1,55 +1,40 @@
 [
   {
     "id": 1,
-    "titulo": "Governo publica decreto que regulamenta salário-paternidade",
+    "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade",
-    "resumo": "A Presidência da República publicou o decreto 13.213/2026, que regulamenta a Lei 15.371/2026, a qual amplia o período de licença-paternidade e institui o salário-paternid...",
-    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
-    "categoria": "economia",
-    "categoria_label": "📈 Conquistas & Economia",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+    "resumo": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de d...",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-24",
-    "hora": "Há 56 min",
-    "tempo_leitura": "1 min de leitura",
+    "hora": "Há 52 min",
+    "tempo_leitura": "2 min de leitura",
     "urgente": true
   },
   {
     "id": 2,
-    "titulo": "Defeso do caranguejo-uçá já está em vigor em dez estados",
+    "titulo": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0",
-    "resumo": "A captura, o transporte, beneficiamento, a industrialização e comercialização do caranguejo-uçá já está suspensa nos estados do Pará, Maranhão, Piauí, Ceará, Rio Grande d...",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nordeste",
-    "data_dia": "2026-12-24",
-    "hora": "Há 1h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": true
-  },
-  {
-    "id": 3,
-    "titulo": "Governo brasileiro repudia declarações dos EUA contra Cuba",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
-    "resumo": "O governo brasileiro repudiou as recentes ameaças dos Estados Unidos contra Cuba. Em nota divulgada na noite desta quarta-feira (23), o Ministério das Relações Exteriores...",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
+    "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nesta quinta-feira (24), as penas de mais 57 condenados pelos atos golpistas de 8 de janeiro d...",
     "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
     "categoria": "geral",
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-24",
-    "hora": "Há 1h",
+    "hora": "Há 58 min",
     "tempo_leitura": "1 min de leitura",
     "urgente": true
   },
   {
-    "id": 4,
-    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+    "id": 3,
+    "titulo": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-    "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial...",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
+    "resumo": "A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unid...",
     "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
     "categoria": "economia",
     "categoria_label": "📈 Conquistas & Economia",
@@ -60,30 +45,45 @@
     "urgente": true
   },
   {
-    "id": 5,
-    "titulo": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
+    "id": 4,
+    "titulo": "Santarém volta a registrar fumaça e baixa qualidade do ar",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio",
-    "resumo": "A fiscalização nas rodovias federais que cortam o estado do Rio de Janeiro durante o feriado de Natal é intensificada pela Polícia Rodoviária Federal (PRF). A Operação Na...",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
+    "resumo": "A cidade de Santarém, no oeste do Pará, voltou a registrar alta concentração de fumaça, nesta quinta-feira (24), véspera de Natal, em decorrência dos incêndios florestais...",
     "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
     "categoria": "geral",
     "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Sudeste",
+    "regiao": "Norte",
     "data_dia": "2026-12-24",
     "hora": "Há 1h",
     "tempo_leitura": "1 min de leitura",
     "urgente": true
   },
   {
-    "id": 6,
-    "titulo": "Onda de calor predomina em grande parte do país neste Natal",
+    "id": 5,
+    "titulo": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais",
-    "resumo": "Altas temperaturas devem predominar em grande parte do país, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste. Nesses locais, o Instituto Nacio...",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
+    "resumo": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Nata...",
     "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
     "categoria": "geral",
     "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nordeste",
+    "regiao": "Sudeste",
+    "data_dia": "2026-12-24",
+    "hora": "Há 2h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 6,
+    "titulo": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
+    "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabrica...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
     "data_dia": "2026-12-24",
     "hora": "Há 2h",
     "tempo_leitura": "1 min de leitura",
@@ -91,55 +91,40 @@
   },
   {
     "id": 7,
-    "titulo": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
+    "titulo": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
-    "resumo": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande S...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-24",
-    "hora": "Há 2h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": true
-  },
-  {
-    "id": 8,
-    "titulo": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
-    "resumo": "Para celebrar a noite de Natal, a TV Brasil e a Rádio Nacional levam ao ar um programa especial com a sambista Teresa Cristina, em um tributo a Cartola, nesta quinta-feir...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-24",
-    "hora": "Há 4h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 9,
-    "titulo": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo",
-    "resumo": "No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo. Aqui no Brasil e em muitos países, o dia é rodeada por simb...",
+    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
+    "resumo": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças c...",
     "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-24",
-    "hora": "Há 4h",
+    "hora": "Há 3h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 10,
-    "titulo": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
+    "id": 8,
+    "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
-    "resumo": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro. ...",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
+    "resumo": "As unidades móveis flutuantes da Previdência Social, conhecidas como PREVBarcos, realizaram mais de 58 mil atendimentos em 105 municípios brasileiros ao longo de 2026. A ...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-24",
+    "hora": "Há 4h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 9,
+    "titulo": "Justiça decreta prisão de responsável por obra ao lado de desabamento",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento",
+    "resumo": "A Justiça de São Paulo decretou a prisão preventiva de um homem apontado como responsável por uma obra no terreno vizinho ao desmoronamento que deixou três mortos em Fran...",
     "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
     "categoria": "geral",
     "categoria_label": "📢 Notícias do Povo",
@@ -150,7 +135,7 @@
     "urgente": false
   },
   {
-    "id": 11,
+    "id": 10,
     "titulo": "Sobre improváveis vitórias",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/crise-civilizatoria/sobre-improvaveis-vitorias/",
@@ -165,7 +150,7 @@
     "urgente": false
   },
   {
-    "id": 12,
+    "id": 11,
     "titulo": "Médicos residentes: onde está a ANMR?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/leia-tambem/medicos-residentes-onde-esta-a-anmr/",
@@ -180,7 +165,7 @@
     "urgente": false
   },
   {
-    "id": 13,
+    "id": 12,
     "titulo": "A árdua luta pelo medicamento brasileiro",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/mercadovsdemocracia/ardua-luta-pelo-medicamento-brasileiro/",
@@ -195,7 +180,7 @@
     "urgente": false
   },
   {
-    "id": 14,
+    "id": 13,
     "titulo": "O que significa ser revolucionário no século XXI?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/movimentoserebeldias/o-que-significa-ser-revolucionario-no-seculo-xxi/",
@@ -210,7 +195,7 @@
     "urgente": false
   },
   {
-    "id": 15,
+    "id": 14,
     "titulo": "Soberania: A aposta na Engenharia Estratégica",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/tecnologiaemdisputa/soberania-a-aposta-na-engenharia-estrategica/",
@@ -225,7 +210,7 @@
     "urgente": false
   },
   {
-    "id": 16,
+    "id": 15,
     "titulo": "Por que precisamos de um Novo Regime Climático?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/terraeantropoceno/por-que-precisamos-de-um-novo-regime-climatico/",
@@ -240,7 +225,7 @@
     "urgente": false
   },
   {
-    "id": 17,
+    "id": 16,
     "titulo": "Gás natural: Retrato da captura rentista",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/crise-brasileira/gas-natural-retrato-da-captura-rentista/",
@@ -255,7 +240,7 @@
     "urgente": false
   },
   {
-    "id": 18,
+    "id": 17,
     "titulo": "A cultura não começa a cada governo",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/descolonizacoes/a-cultura-nao-comeca-a-cada-governo/",
@@ -270,7 +255,7 @@
     "urgente": false
   },
   {
-    "id": 19,
+    "id": 18,
     "titulo": "Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/leia-tambem/mineradoras-miram-montes-submarinos-sem-protecao-na-costa-do-espirito-santo/",
@@ -285,7 +270,7 @@
     "urgente": false
   },
   {
-    "id": 20,
+    "id": 19,
     "titulo": "PEC da Segurança Pública – Carta ao Presidente da República",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/leia-tambem/pec-da-seguranca-publica-carta-ao-presidente-da-republica/",
@@ -300,7 +285,7 @@
     "urgente": false
   },
   {
-    "id": 21,
+    "id": 20,
     "titulo": "Paulo Guedes é indiciado em esquema de pirâmide com criptomoedas",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/24/paulo-guedes-e-indiciado-em-esquema-de-piramide-com-criptomoedas/?utm_source=rss&utm_medium=rss&utm_campaign=paulo-guedes-e-indiciado-em-esquema-de-piramide-com-criptomoedas",
@@ -310,12 +295,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-24",
-    "hora": "Há 1h",
+    "hora": "Há 6h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 22,
+    "id": 21,
     "titulo": "Itamaraty repudia ameaças dos EUA e alerta para tragédia em Cuba",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/24/itamaraty-repudia-ameacas-dos-eua-e-alerta-para-tragedia-em-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=itamaraty-repudia-ameacas-dos-eua-e-alerta-para-tragedia-em-cuba",
@@ -325,12 +310,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-24",
-    "hora": "Há 2h",
+    "hora": "Há 7h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 23,
+    "id": 22,
     "titulo": "Lula anuncia nove ministros, cria nova secretaria e a pasta da Pessoa Idosa",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/lula-anuncia-nove-ministros-cria-nova-secretaria-e-a-pasta-da-pessoa-idosa/?utm_source=rss&utm_medium=rss&utm_campaign=lula-anuncia-nove-ministros-cria-nova-secretaria-e-a-pasta-da-pessoa-idosa",
@@ -340,12 +325,12 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-23",
-    "hora": "Há 20h",
+    "hora": "23/12 17:21",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 24,
+    "id": 23,
     "titulo": "Rui Costa assume a pasta de Minas e Energia no lugar de Alexandre Silveira",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/rui-costa-assume-a-pasta-de-minas-e-energia-no-lugar-de-alexandre-silveira/?utm_source=rss&utm_medium=rss&utm_campaign=rui-costa-assume-a-pasta-de-minas-e-energia-no-lugar-de-alexandre-silveira",
@@ -355,12 +340,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-23",
-    "hora": "Há 22h",
+    "hora": "23/12 15:37",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 25,
+    "id": 24,
     "titulo": "Militar revela como recrutou Jover Telles para trair o PCdoB e promover a Chacina da Lapa",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/militar-revela-como-recrutou-jover-telles-para-trair-o-pcdob-e-promover-a-chacina-da-lapa/?utm_source=rss&utm_medium=rss&utm_campaign=militar-revela-como-recrutou-jover-telles-para-trair-o-pcdob-e-promover-a-chacina-da-lapa",
@@ -370,12 +355,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-23",
-    "hora": "Há 23h",
+    "hora": "23/12 14:06",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 26,
+    "id": 25,
     "titulo": "Lula recebe MST e projeta novos rumos para a reforma agrária",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/lula-recebe-mst-e-projeta-novos-rumos-para-a-reforma-agraria/?utm_source=rss&utm_medium=rss&utm_campaign=lula-recebe-mst-e-projeta-novos-rumos-para-a-reforma-agraria",
@@ -390,7 +375,7 @@
     "urgente": false
   },
   {
-    "id": 27,
+    "id": 26,
     "titulo": "Polícia desarticula rede suspeita de planejar ataques na posse de Lula",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/policia-desarticula-rede-suspeita-de-planejar-ataques-na-posse-de-lula/?utm_source=rss&utm_medium=rss&utm_campaign=policia-desarticula-rede-suspeita-de-planejar-ataques-na-posse-de-lula",
@@ -405,7 +390,7 @@
     "urgente": false
   },
   {
-    "id": 28,
+    "id": 27,
     "titulo": "PF encontra R$ 110,4 mil em hangar ligado a advogado e amigo de Flávio Bolsonaro",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/pf-encontra-r-1104-mil-em-hangar-ligado-a-advogado-e-amigo-de-flavio-bolsonaro/?utm_source=rss&utm_medium=rss&utm_campaign=pf-encontra-r-1104-mil-em-hangar-ligado-a-advogado-e-amigo-de-flavio-bolsonaro",
@@ -420,7 +405,7 @@
     "urgente": false
   },
   {
-    "id": 29,
+    "id": 28,
     "titulo": "Partidos comunistas exigem: Tirem as mãos de Cuba! Os povos vencerão!",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/partidos-comunistas-exigem-tirem-as-maos-de-cuba-os-povos-vencerao/?utm_source=rss&utm_medium=rss&utm_campaign=partidos-comunistas-exigem-tirem-as-maos-de-cuba-os-povos-vencerao",
@@ -435,7 +420,7 @@
     "urgente": false
   },
   {
-    "id": 30,
+    "id": 29,
     "titulo": "Comunidade peita Tarcísio e Ricardo Nunes para enfrentar enchentes em São Paulo",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/22/comunidade-peita-tarcisio-e-ricardo-nunes-para-enfrentar-enchentes-em-sao-paulo/?utm_source=rss&utm_medium=rss&utm_campaign=comunidade-peita-tarcisio-e-ricardo-nunes-para-enfrentar-enchentes-em-sao-paulo",
@@ -450,11 +435,41 @@
     "urgente": false
   },
   {
-    "id": 31,
+    "id": 30,
     "titulo": "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVm9KdFBlTlk3YlUwV19lNmw2QmF0X0x6aDRfTzR2R0YwTWxxeVBlT3VCdExaYW1DUHh4REhXbXpBQlVFOFpnVWFRSGVURDZJZ2dHTGtiQXdNak9BRnJuUkxlNHFIdm93eUZ1VmQ2R2lIemhaMFZ4aE1jNVA4MGhXbGFDYS1RZEhwUWdzZFp3bUE3djVNbHFBbUxwYzRTRkwwTkd6WEJiT3c4UTFpVGdyUGJ2eE1Bb1pLa1p5aVduYzFpOUxQLV8yS093SXhtYjh0b1Z1am5tVDhtY1VJOElxLTdKcUpsWExYbWRWUVNldTk?oc=5",
     "resumo": "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-24",
+    "hora": "Há 8h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 31,
+    "titulo": "Ministério articula ações para reforçar prevenção à mpox",
+    "veiculo": "Agência Gov",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRGlXaWg4SnlDUGZ4WDRyZG5sSEhQNXJTZEhiV0duM1haeWhBbkJ3QVV4Z1REalFPQktfT0R1cUYwc0hhZTAwNnMtVEVrMnFxdzh2MmJoQ1E1V1lWX1NSZDRaMlJCUWhpTW15bzNTQ2pBa0QxWkxQVm9iMTV0S3daOVlZaDJJLUpvYWQ3YXN0OG9qbHlkelNBQVhiUFhlWlNMQzZjTHJqdmhJZkVEWXlOMUR4N0ZJU1hfVjVtSndFOG9HMVNMRkJfNWpGRXJFLUJqM2xGd3JFcTVrdDZyc3NkZy1GbGxSN055MF9sbVVhOFE?oc=5",
+    "resumo": "Ministério articula ações para reforçar prevenção à mpox  Agência Gov",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-24",
+    "hora": "Há 4h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 32,
+    "titulo": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros",
+    "veiculo": "O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSXFRWUtBNTRoSjRyeUdOQWt4a0wxdjdIUUM5R0dFenFjSk5TdGJiOEhmZjMyNXpIVFBwbGF6a3gtVFR1ak1TTjdBc0YwOFladlc0TUZJT1NsMGZ4S0JFM3d2NVRwMHBPUWpTRU1oN2NZRmJmRkk5V1hmYlMtaHZuOXBuaVBBY1lQd3pTZlhOVWs1VENoakhzRnZMWVVhNUlRMV9EbjlnR1VLeW5NMl9BRDZ0QXZLbUEtcWhxTmJ3Y2RNZUlFQnk5WGM3Q1JGRWp6OXF3M0JFbVFvOG_SAeoBQVVfeXFMUDZUUlNjaDZfeVZCSEVzaDBJUUVDR1pmMmp6M1dkNkptenF4ZGJodUJ3NWFJT1NCenZjSTBxWWdySVRndnQtV3JFTlV2OVVDd2tNamMxOGZOUzJrYnZmSmFqOHFPcGlTemQ5QjlublB3WUJON0VXNHhxMWN1Zkp0cVRfbF9XVWJvbVNPaG1UZGdlQ05OUmt6Mk5XMnBOQzB6U2RudV9ZUzZDSnhUeFU3SmRaMnYwVGRzOFVaSml4bXl4RXFObFlPNmRLU0tpYy1uVFFWcXZmSERIaHM2aEQ5Q1JYbDA1MmlDWnJB?oc=5",
+    "resumo": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros  O GLOBO",
     "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
@@ -465,52 +480,22 @@
     "urgente": false
   },
   {
-    "id": 32,
-    "titulo": "Negociação do Ministério da Saúde amplia uso de terapia inovadora contra o câncer no SUS",
-    "veiculo": "Agência Gov",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTFlaWmd1NlZpN2dwNUlDeTl0WGo4LXdjT0l4X0xPbjJqY0ozNUdOa2NmdDZWMlFXSUJLaExtWGNPc1JGVUdEM0hyZ2tDYm5RMFNEQlJ4dmRzczFCeGdZLU1RRXpSNG00Smd1YXkwZlRhX253all5T0Q4TkpHQVYxWW1DTGRIUFZESmdfaWhmSDB1QmNGa2hxZWxpLUVteXotZUt3SkE1Y1BUZzc3cFBXbUJsQmZtNDE1R0ZJazRTcDNqamdMeDFmUl9USlFJS2JlX2hFcXhBakpDUQ?oc=5",
-    "resumo": "Negociação do Ministério da Saúde amplia uso de terapia inovadora contra o câncer no SUS  Agência Gov",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-23",
-    "hora": "Há 20h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
     "id": 33,
-    "titulo": "Lula oficializa salário mínimo de R$ 1.743 em 2027; veja o que muda com o reajuste e o fim da escala 6x1",
-    "veiculo": "O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZWlrZ2NKV0s0VXNGTUtEZ00yTXNsci1Dc1gyOXhXNlNnQnhxUkY5QmFLRlhEeEdxeHc4Y1F2R1ktZlBTSnp1X0Yzc1UyWEdvSzNJeXVlZXlWeG5HV01RM0VaeXZCSzEyTmxlbHF1UW03Qlhid1NJTEJXRm5PUTlsZUd0eng2UmNwVVNrY04xcVlDQW5QUS1UXzgwcEh1NDdWRHVFcjJaeUtRMVNJWWx5V0t6V1ZsSkRTX1JDeGR0eGk1Z0JaSHNlMFNCUDZUUFAweWF3emxxamlOVzNFaTlXcjdtbDB2Umk4UGdJUFlOVWVVd9IBgAJBVV95cUxNUTRzc3VHTHp3cms2ZV8xdVY2LTRvSkl0UXVZUlVwQTNDYVRJbjZzXzdMYVl3ZWY2RWx3c0ExM1FJeGxBX1MyQ1hiRDZ3dmt4RW1YYndrbUF0dEM4eVlHQlBzNFVsT0l3Q0ZYSXVWSVZncUFDT1o2d19QYWtTbjhGUzJFY1JwaFd4VU5YLW1RR1plZWJfZlR1aUYydi1YMFphczRfcU1kOVdQNkVOYUhoTjBkVFlwb3RHNDVlQy1fc2tEeFF2OElYY2JIdU52LXhCN0dSUUphbmgzTThvbFVwc0dHRWVvVWFtalIwUm9iSldNeUIxenVZZ1B1Nk5fNHA1?oc=5",
-    "resumo": "Lula oficializa salário mínimo de R$ 1.743 em 2027; veja o que muda com o reajuste e o fim da escala 6x1  O GLOBO",
+    "titulo": "Prorrogada as inscrições para concurso de fotografia sobre o mundo do trabalho — Ministério do Trabalho e Emprego",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcGh4SllSTF9qOXRFV25uZ3NFQjlSQ0g2Qi1GRjlSQzY2S0kwOE41dllvMUVQTlcxbFVoejRCZ0tuSnlWd1FwdFpqaHdPZnBQVDM0cUgyZlNkcUMxVFdmWlJIUWV6VjJndTBjMmY2WTA4dkxKX2VnR3NqWWt1N2d1RVowZ1dOd1FNOWl3M2tvRlRPQW9hX2ZLLUE4TnQ4eHBfNmNmc3pnNVpJU2IxYjVXUDhVOGduT3FkTHAyeFlnSUZfR1U2UVh5d2NDakgwS1FqbldOYUlfaUREbGZPMTFpMUQwTlJRMUhrTnhDMWowRQ?oc=5",
+    "resumo": "Prorrogada as inscrições para concurso de fotografia sobre o mundo do trabalho — Ministério do Trabalho e Emprego  Governo Federal",
     "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
     "categoria": "economia",
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-24",
-    "hora": "Há 2h",
+    "hora": "Há 7h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
-  },
-  {
-    "id": 34,
-    "titulo": "Projeto do IFRN é selecionado pelo Ministério da Saúde para ações de inovação no SUS",
-    "veiculo": "IFRN",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMVJZdVZJS3hUZWJ2MURldDJqUFdhQUlmOXlIc09oOGNQT2liSlVEc2FGYmg5OGlEZTJFRFB0THFoOHhELW1OSkpBRkJITFozQWVBNnpTTnlsYndMSGZKRXpKZTZaRi1lOTNZZFFlTm9ndFZzVmtxUVhQQnZkcXNjQmJncmU0Zl9jOHNwSnpVZHR4eWRYVkhLNm9GWkFDaUtjUXlWTlJCV2V5aHBBSktYanhHM19SZVZkeFFCNnVBSTdZUzQxNUlxT0hQX0Z0Y0pRdm40?oc=5",
-    "resumo": "Projeto do IFRN é selecionado pelo Ministério da Saúde para ações de inovação no SUS  IFRN",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-23",
-    "hora": "Há 21h",
-    "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 35,
+    "id": 34,
     "titulo": "O governo federal oficializou o reajuste do salário mínimo para R$ 1.743 em 2027. O decreto, assinado pelo presidente Lula, foi publicado em uma edição extra do Diário Oficial da União, nesta quarta-feira (23). O novo piso nacional representa um aumento",
     "veiculo": "Instagram",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QS1FaazVUSk95bTJpYV9ncnotSGxCMTlNOFNqVm9vb1N4ZW5rLWx2cmFFVEcyNm1CclljN3BzVUR4Q0pQelBiVDJDem1BUkFxVEE?oc=5",
@@ -520,9 +505,24 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-24",
-    "hora": "Há 1h",
+    "hora": "Há 2h",
     "tempo_leitura": "3 min de leitura",
     "urgente": true
+  },
+  {
+    "id": 35,
+    "titulo": "Projeto do IFRN é selecionado pelo Ministério da Saúde para ações de inovação no SUS",
+    "veiculo": "IFRN",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMVJZdVZJS3hUZWJ2MURldDJqUFdhQUlmOXlIc09oOGNQT2liSlVEc2FGYmg5OGlEZTJFRFB0THFoOHhELW1OSkpBRkJITFozQWVBNnpTTnlsYndMSGZKRXpKZTZaRi1lOTNZZFFlTm9ndFZzVmtxUVhQQnZkcXNjQmJncmU0Zl9jOHNwSnpVZHR4eWRYVkhLNm9GWkFDaUtjUXlWTlJCV2V5aHBBSktYanhHM19SZVZkeFFCNnVBSTdZUzQxNUlxT0hQX0Z0Y0pRdm40?oc=5",
+    "resumo": "Projeto do IFRN é selecionado pelo Ministério da Saúde para ações de inovação no SUS  IFRN",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-23",
+    "hora": "23/12 15:55",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
   },
   {
     "id": 36,
@@ -541,36 +541,21 @@
   },
   {
     "id": 37,
-    "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
-    "veiculo": "Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVN6cExKTk92YURGT2piZmtKVWlMazZhY29rWXJEWllwZS1jM0ZmSlZ4dDlQajliNFdwM2kyWUgxeldUR2NScjJWUU5HNW00WlFXZm9vZlptNHhUWTZIMjZXVjlvLUZuLUF5c1pHN21LUGZ4MG51ZXpkakF1Z09Mdzh5c2U3SjNCR2VWb1FRSFZBNkd5Tk14cVBBTXBqOEI2MFFxV25COTlwcHF3QWtrRm5MWlRzUWNTUTZ3VkN3?oc=5",
-    "resumo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox  Agência Brasil",
+    "titulo": "Negociação do Ministério da Saúde amplia uso de terapia inovadora contra o câncer no SUS",
+    "veiculo": "Agência Gov",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTFlaWmd1NlZpN2dwNUlDeTl0WGo4LXdjT0l4X0xPbjJqY0ozNUdOa2NmdDZWMlFXSUJLaExtWGNPc1JGVUdEM0hyZ2tDYm5RMFNEQlJ4dmRzczFCeGdZLU1RRXpSNG00Smd1YXkwZlRhX253all5T0Q4TkpHQVYxWW1DTGRIUFZESmdfaWhmSDB1QmNGa2hxZWxpLUVteXotZUt3SkE1Y1BUZzc3cFBXbUJsQmZtNDE1R0ZJazRTcDNqamdMeDFmUl9USlFJS2JlX2hFcXhBakpDUQ?oc=5",
+    "resumo": "Negociação do Ministério da Saúde amplia uso de terapia inovadora contra o câncer no SUS  Agência Gov",
     "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
-    "data_dia": "2026-12-18",
-    "hora": "18/12 20:42",
+    "data_dia": "2026-12-23",
+    "hora": "23/12 16:43",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
     "id": 38,
-    "titulo": "Prorrogada as inscrições para concurso de fotografia sobre o mundo do trabalho — Ministério do Trabalho e Emprego",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcGh4SllSTF9qOXRFV25uZ3NFQjlSQ0g2Qi1GRjlSQzY2S0kwOE41dllvMUVQTlcxbFVoejRCZ0tuSnlWd1FwdFpqaHdPZnBQVDM0cUgyZlNkcUMxVFdmWlJIUWV6VjJndTBjMmY2WTA4dkxKX2VnR3NqWWt1N2d1RVowZ1dOd1FNOWl3M2tvRlRPQW9hX2ZLLUE4TnQ4eHBfNmNmc3pnNVpJU2IxYjVXUDhVOGduT3FkTHAyeFlnSUZfR1U2UVh5d2NDakgwS1FqbldOYUlfaUREbGZPMTFpMUQwTlJRMUhrTnhDMWowRQ?oc=5",
-    "resumo": "Prorrogada as inscrições para concurso de fotografia sobre o mundo do trabalho — Ministério do Trabalho e Emprego  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
-    "categoria": "economia",
-    "categoria_label": "📈 Conquistas & Economia",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-24",
-    "hora": "Há 2h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": true
-  },
-  {
-    "id": 39,
     "titulo": "Ministério da Saúde envia orientações por aplicativo de mensagens para pessoas em regiões afetadas por queimadas no Norte",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNX1VCcW92RDlmUFh6VFR4N2hDZFQ3MUtIOVotcF9TMzV3RDRNMUk4b1FSamJBMk42ci05TGRXaXBOdVpvMEFpajJ1aU16QjhyZFFvcmRKcUF0SHFzNEdCUzVjZjlEUElCWElwRG5pNENvbHZDOV9NRlpKQUZZTWRqQ2tMeW9oRGhXR0drQTRJSV9RZWdIMnhIcWF2aHFaRjAtc1VaY3ZoYzlqaFlETEpwdGpraVZNazFKUlpmWnVLUUdsSzJVTXVnOE13ZGlEMElrQW95d2FHNzhLaGE2YnBGR3pWeU5PZkgtWDFFQkhlYk41QlljVzRHaElLQzJKVnp4Z1dDUldzWWdCOXNZQzVaNTh3?oc=5",
@@ -580,12 +565,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Norte",
     "data_dia": "2026-12-23",
-    "hora": "Há 21h",
+    "hora": "23/12 15:48",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 40,
+    "id": 39,
     "titulo": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões — Ministério da Saúde",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnpTcUF1b1lvNVNrMkFkbVZBem1XMW5lYzFHN3FZdHd3MzRGMUctOFAzOWRfU1lIeDl6QnM2R2dMRnRteV9zMTdJNVhKRTRJMlljdnN1eTFwNThuRWczcnUzT2xGM3JiUWZxcUNEdEVFdmdSRHdPUDVBWU9xbGp6czhvY3NoUC1hTUcxV0JWM2JpN2FQTWtVVXI5MHU2RlZvNFpaZm15bHZncmlPalRvbGNUMjVYRVUzenVKUXlGRmNqOTc1bkE?oc=5",
@@ -600,6 +585,21 @@
     "urgente": false
   },
   {
+    "id": 40,
+    "titulo": "Mpox: Ministério da Saúde reforça prevenção e assistência para festas de fim de ano e Carnaval",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQckJmMzNmVmY2ZkxCZFAyamIzcVg3V0gyTVFvWVdUWkhWZko1WENhSDBRb0Y2RzRZWjBCSTZGT1RfTnZVYm1PVnEtYW9jNTR5SG1YelNWZ3pia0wxTWJWbWVkd1pyQXg3ekNiaWhfdy02Z3EtV0RUN0lsc1ZpamdybzRsM3RQbElSdjJfYmZwWDJNRUlmTXVKWFlOalc4b0g5RVhkR0RuU0toTnNUY2g1b3NPc2lzUVU1d0JGVkQyeVFlcTluWS01c3FvRWJOY1NqMzNsRjEwTFFEcDZEZHVadHhpVjBrSlJRM2J0QQ?oc=5",
+    "resumo": "Mpox: Ministério da Saúde reforça prevenção e assistência para festas de fim de ano e Carnaval  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-22",
+    "hora": "22/12 15:13",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
     "id": 41,
     "titulo": "Amigos mobilizam campanha de apoio à jornalista Rosina Duarte e ao fotógrafo Luiz Abreu",
     "veiculo": "Brasil de Fato",
@@ -610,23 +610,23 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-24",
-    "hora": "Há 2h",
+    "hora": "Há 6h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
     "id": 42,
-    "titulo": "Governo publica decreto com novo salário mínimo de R$ 1.743 para 2027",
-    "veiculo": "Congresso em Foco",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNjFKQTJoeXdIRWVNc2hmOGNDQWIwYlVIczJOdlplR0JINWZlYW1odlZ4N29vVEJMMTVlSWZoZHh3c3pNdHdBLUdmY2ZCdnF6N3o2cTJZOXlHbXhrdDNTbURFRlloekZZR2YxOHpYbHlBaVFOMG5EaFNiMENUcm1jQjBrTi1aam1QT1IzdmZCSE5xU0JoU3RSZjVCV2R1bVZ2SlIzRmNpRVkxbnNMbEhZaGgwd2tTOUJ5S3c?oc=5",
-    "resumo": "Governo publica decreto com novo salário mínimo de R$ 1.743 para 2027  Congresso em Foco",
+    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+    "veiculo": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEpVam9yQ0VIM3dDbG9meVFaOWJkTzlDeUhKbnN6OHRaVXFCSHl0cnlwU2ZleVE5a3hUemMycW5kbWxISTRadm9RTjlJOTR4czUzb3hkY01CWDVHSHMwMkw4LWptLVlXQm1mR2RlbWtMRlNfVFV6Sm94elE1XzRVV2dqaGNQTUxBa0I5ZmREUWlUZmp0NHFkSmlMRW5OZjBjWkJYTXBtc3h1S0R3eXVmWA?oc=5",
+    "resumo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado  Agência Brasil",
     "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
     "categoria": "economia",
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-24",
-    "hora": "Há 54 min",
+    "hora": "Há 6h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   }
 ]
