@@ -1,6 +1,36 @@
 [
   {
     "id": 1,
+    "titulo": "Justiça manda restabelecer energia a consumidores no Rio",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
+    "resumo": "A Defensoria Pública do Rio de Janeiro (DPRJ) obteve, na sexta-feira (25), devido ao calor extremo em nível de calor 5, no município do Rio, liminar que determina à conce...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Sudeste",
+    "data_dia": "2026-12-26",
+    "hora": "Há 50 min",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 2,
+    "titulo": "Capital paulista tem Natal mais quente desde 1943",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
+    "resumo": "A capital paulista registrou, nesta sexta-feira (25), a maior temperatura em um dia de Natal desde o início das medições meteorológicas na estação do Mirante de Santana, ...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-26",
+    "hora": "Há 1h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 3,
     "titulo": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
@@ -10,12 +40,12 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nordeste",
     "data_dia": "2026-12-25",
-    "hora": "Há 10h",
+    "hora": "Há 17h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 2,
+    "id": 4,
     "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
@@ -25,12 +55,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 10h",
+    "hora": "Há 17h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 3,
+    "id": 5,
     "titulo": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc",
@@ -40,12 +70,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-25",
-    "hora": "Há 11h",
+    "hora": "Há 18h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 4,
+    "id": 6,
     "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo",
@@ -55,27 +85,27 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 11h",
+    "hora": "Há 18h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 5,
+    "id": 7,
     "titulo": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas",
     "resumo": "O El Niño tem mexido com o clima em todo o país. Se em alguns estados o sol forte e o calor intenso têm predominado, como no Rio de Janeiro, Minas Gerais e Bahia, no Mato...",
-    "imagem": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png",
+    "imagem": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80",
     "categoria": "ambiente",
     "categoria_label": "🌿 Meio Ambiente",
     "regiao": "Nordeste",
     "data_dia": "2026-12-25",
-    "hora": "Há 12h",
+    "hora": "Há 19h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 6,
+    "id": 8,
     "titulo": "Síndrome Respiratória Aguda Grave mantém aumento no país",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
@@ -85,12 +115,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 13h",
+    "hora": "Há 20h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 7,
+    "id": 9,
     "titulo": "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira",
@@ -100,12 +130,12 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 13h",
+    "hora": "Há 20h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 8,
+    "id": 10,
     "titulo": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
@@ -115,27 +145,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sul",
     "data_dia": "2026-12-25",
-    "hora": "Há 15h",
+    "hora": "Há 22h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 9,
-    "titulo": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
-    "resumo": "Levantamento da Fiocruz, feito com base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já s...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-25",
-    "hora": "Há 15h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 10,
+    "id": 11,
     "titulo": "Sobre improváveis vitórias",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/crise-civilizatoria/sobre-improvaveis-vitorias/",
@@ -150,7 +165,7 @@
     "urgente": false
   },
   {
-    "id": 11,
+    "id": 12,
     "titulo": "Médicos residentes: onde está a ANMR?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/leia-tambem/medicos-residentes-onde-esta-a-anmr/",
@@ -165,7 +180,7 @@
     "urgente": false
   },
   {
-    "id": 12,
+    "id": 13,
     "titulo": "A árdua luta pelo medicamento brasileiro",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/mercadovsdemocracia/ardua-luta-pelo-medicamento-brasileiro/",
@@ -180,7 +195,7 @@
     "urgente": false
   },
   {
-    "id": 13,
+    "id": 14,
     "titulo": "O que significa ser revolucionário no século XXI?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/movimentoserebeldias/o-que-significa-ser-revolucionario-no-seculo-xxi/",
@@ -195,7 +210,7 @@
     "urgente": false
   },
   {
-    "id": 14,
+    "id": 15,
     "titulo": "Soberania: A aposta na Engenharia Estratégica",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/tecnologiaemdisputa/soberania-a-aposta-na-engenharia-estrategica/",
@@ -210,7 +225,7 @@
     "urgente": false
   },
   {
-    "id": 15,
+    "id": 16,
     "titulo": "Por que precisamos de um Novo Regime Climático?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/terraeantropoceno/por-que-precisamos-de-um-novo-regime-climatico/",
@@ -225,7 +240,7 @@
     "urgente": false
   },
   {
-    "id": 16,
+    "id": 17,
     "titulo": "Gás natural: Retrato da captura rentista",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/crise-brasileira/gas-natural-retrato-da-captura-rentista/",
@@ -240,7 +255,7 @@
     "urgente": false
   },
   {
-    "id": 17,
+    "id": 18,
     "titulo": "A cultura não começa a cada governo",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/descolonizacoes/a-cultura-nao-comeca-a-cada-governo/",
@@ -255,7 +270,7 @@
     "urgente": false
   },
   {
-    "id": 18,
+    "id": 19,
     "titulo": "Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/leia-tambem/mineradoras-miram-montes-submarinos-sem-protecao-na-costa-do-espirito-santo/",
@@ -270,7 +285,7 @@
     "urgente": false
   },
   {
-    "id": 19,
+    "id": 20,
     "titulo": "PEC da Segurança Pública – Carta ao Presidente da República",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/leia-tambem/pec-da-seguranca-publica-carta-ao-presidente-da-republica/",
@@ -285,7 +300,7 @@
     "urgente": false
   },
   {
-    "id": 20,
+    "id": 21,
     "titulo": "Paulo Guedes é indiciado em esquema de pirâmide com criptomoedas",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/24/paulo-guedes-e-indiciado-em-esquema-de-piramide-com-criptomoedas/?utm_source=rss&utm_medium=rss&utm_campaign=paulo-guedes-e-indiciado-em-esquema-de-piramide-com-criptomoedas",
@@ -300,7 +315,7 @@
     "urgente": false
   },
   {
-    "id": 21,
+    "id": 22,
     "titulo": "Itamaraty repudia ameaças dos EUA e alerta para tragédia em Cuba",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/24/itamaraty-repudia-ameacas-dos-eua-e-alerta-para-tragedia-em-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=itamaraty-repudia-ameacas-dos-eua-e-alerta-para-tragedia-em-cuba",
@@ -315,7 +330,7 @@
     "urgente": false
   },
   {
-    "id": 22,
+    "id": 23,
     "titulo": "Lula anuncia nove ministros, cria nova secretaria e a pasta da Pessoa Idosa",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/lula-anuncia-nove-ministros-cria-nova-secretaria-e-a-pasta-da-pessoa-idosa/?utm_source=rss&utm_medium=rss&utm_campaign=lula-anuncia-nove-ministros-cria-nova-secretaria-e-a-pasta-da-pessoa-idosa",
@@ -330,7 +345,7 @@
     "urgente": false
   },
   {
-    "id": 23,
+    "id": 24,
     "titulo": "Rui Costa assume a pasta de Minas e Energia no lugar de Alexandre Silveira",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/rui-costa-assume-a-pasta-de-minas-e-energia-no-lugar-de-alexandre-silveira/?utm_source=rss&utm_medium=rss&utm_campaign=rui-costa-assume-a-pasta-de-minas-e-energia-no-lugar-de-alexandre-silveira",
@@ -345,7 +360,7 @@
     "urgente": false
   },
   {
-    "id": 24,
+    "id": 25,
     "titulo": "Militar revela como recrutou Jover Telles para trair o PCdoB e promover a Chacina da Lapa",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/militar-revela-como-recrutou-jover-telles-para-trair-o-pcdob-e-promover-a-chacina-da-lapa/?utm_source=rss&utm_medium=rss&utm_campaign=militar-revela-como-recrutou-jover-telles-para-trair-o-pcdob-e-promover-a-chacina-da-lapa",
@@ -360,7 +375,7 @@
     "urgente": false
   },
   {
-    "id": 25,
+    "id": 26,
     "titulo": "Lula recebe MST e projeta novos rumos para a reforma agrária",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/lula-recebe-mst-e-projeta-novos-rumos-para-a-reforma-agraria/?utm_source=rss&utm_medium=rss&utm_campaign=lula-recebe-mst-e-projeta-novos-rumos-para-a-reforma-agraria",
@@ -375,7 +390,7 @@
     "urgente": false
   },
   {
-    "id": 26,
+    "id": 27,
     "titulo": "Polícia desarticula rede suspeita de planejar ataques na posse de Lula",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/policia-desarticula-rede-suspeita-de-planejar-ataques-na-posse-de-lula/?utm_source=rss&utm_medium=rss&utm_campaign=policia-desarticula-rede-suspeita-de-planejar-ataques-na-posse-de-lula",
@@ -390,7 +405,7 @@
     "urgente": false
   },
   {
-    "id": 27,
+    "id": 28,
     "titulo": "PF encontra R$ 110,4 mil em hangar ligado a advogado e amigo de Flávio Bolsonaro",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/pf-encontra-r-1104-mil-em-hangar-ligado-a-advogado-e-amigo-de-flavio-bolsonaro/?utm_source=rss&utm_medium=rss&utm_campaign=pf-encontra-r-1104-mil-em-hangar-ligado-a-advogado-e-amigo-de-flavio-bolsonaro",
@@ -405,7 +420,7 @@
     "urgente": false
   },
   {
-    "id": 28,
+    "id": 29,
     "titulo": "Partidos comunistas exigem: Tirem as mãos de Cuba! Os povos vencerão!",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/23/partidos-comunistas-exigem-tirem-as-maos-de-cuba-os-povos-vencerao/?utm_source=rss&utm_medium=rss&utm_campaign=partidos-comunistas-exigem-tirem-as-maos-de-cuba-os-povos-vencerao",
@@ -420,7 +435,7 @@
     "urgente": false
   },
   {
-    "id": 29,
+    "id": 30,
     "titulo": "Comunidade peita Tarcísio e Ricardo Nunes para enfrentar enchentes em São Paulo",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/22/comunidade-peita-tarcisio-e-ricardo-nunes-para-enfrentar-enchentes-em-sao-paulo/?utm_source=rss&utm_medium=rss&utm_campaign=comunidade-peita-tarcisio-e-ricardo-nunes-para-enfrentar-enchentes-em-sao-paulo",
@@ -435,7 +450,7 @@
     "urgente": false
   },
   {
-    "id": 30,
+    "id": 31,
     "titulo": "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVm9KdFBlTlk3YlUwV19lNmw2QmF0X0x6aDRfTzR2R0YwTWxxeVBlT3VCdExaYW1DUHh4REhXbXpBQlVFOFpnVWFRSGVURDZJZ2dHTGtiQXdNak9BRnJuUkxlNHFIdm93eUZ1VmQ2R2lIemhaMFZ4aE1jNVA4MGhXbGFDYS1RZEhwUWdzZFp3bUE3djVNbHFBbUxwYzRTRkwwTkd6WEJiT3c4UTFpVGdyUGJ2eE1Bb1pLa1p5aVduYzFpOUxQLV8yS093SXhtYjh0b1Z1am5tVDhtY1VJOElxLTdKcUpsWExYbWRWUVNldTk?oc=5",
@@ -450,7 +465,7 @@
     "urgente": false
   },
   {
-    "id": 31,
+    "id": 32,
     "titulo": "Ministério da Saúde reforça medidas de prevenção à mpox",
     "veiculo": "Agência Brasil",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVVkNFpNczVjWWFsa2JRam05TzRtRWVveGxDb3BiaThJVnAwczhQRGk2R2ZtN1ZvdlpDckl1ZDYwX0VBdF9vcVEwZy13T2l2M1M1MGxYTFF3bDllR0Q3anJVekU0clhycHVMOWI2RUphS1dlRTZHZmdQQjJLR2p6MmdXNVhBWDBOTFhrRmRLSWhFcHBHNll4NnliRmQyak9QMHVTRXhxQTB1SENPNlNHUkl6aHlRQkVmcmlCQ3p5d2toYmx5SGs4?oc=5",
@@ -460,12 +475,27 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 8h",
+    "hora": "Há 15h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 32,
+    "id": 33,
+    "titulo": "Com avanço da covid-19 no país, Ministério da Saúde reforça vacinação antes das festas de Ano Novo",
+    "veiculo": "Agência Aids",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdVhnTGlGRU5tVXpINGJxZWNEOHFSb3Bvd1piM0h4MkRVbVlyUXZxdVBaVU10a2l2aTBqYXA3UFJPN0JJSWxXQXIweG44MjcteGoyWF9kdjIwcnpTRmJqUV83eUI4MXFQeFAtX09xWE14TkxlWm1udEVULU1pQ01hanY3cVZySkx0OVB1NGw4Ym4xMzZVNWloV3hZZ29hMnZRUWtabVlLRVIybHFfY0pKMlgyeWlZdnVpUDdYOHlZMTM3eUo5SzVrbHhkOVlsNDA?oc=5",
+    "resumo": "Com avanço da covid-19 no país, Ministério da Saúde reforça vacinação antes das festas de Ano Novo  Agência Aids",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-26",
+    "hora": "Há 1h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 34,
     "titulo": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
     "veiculo": "G1",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRzlCMENqVk5ORE9OWUJVc2FZMy1hVUVrWHVpODZTS2M3cWxjM3dLX0xia3lqc0F5NnJ1VTJLSTB1UV9EYzRYVzJhRUlWWi1VSEozUGt2bTFPUlZETjhER01pVUc2TmcwQjFMNkJFbG5nazhZZl9mdWl2U3luNXVlV0l6enV6a0lpclU4Uy1tWXJUbEZEbFgwTFRlbERRbWJFbHQ0Q25pTEZjX2lMQ3VkcE5ETDNwMkxMT09Db3RDV1R5OEdWRUFIcGFVV05PQzNsWDRZeGg0a3hxTGNMUmNkOEdPVXRWbUdpVEQ0ZzJ5VGVnZ0XSAYICQVVfeXFMT2ZXOEdycGg4NGZFWHpWaGlhUXBTQ2ZpS3ota3RpQUV0N3UwdGJXMUs1bHZnYTdvUUpZallZb29LQzVhNUpneDFhTkxveVpBdW4xOExWVmZrQTJ4anBGRERGQ24xem5ZTS1FWmpKLS1OS2huR0x2X1dXYmoyUlhLdWV3bURGbUFQbGlwcXJCekg1bzcwZVlSZnB5bjlwVjBOUWxkdTVaem1uX3dXTDlQUmtGQjJHbVNuTTdSWldTYVU2Wm1tLVdmSWJ0M0VnSW0tdFZLMFhXQ3Q1QktDcjF2bDhIMG9sNzh0OE5oSk9LQlZ3OVQwT3VwTGs0b0dDb0tKZ2dB?oc=5",
@@ -480,7 +510,7 @@
     "urgente": false
   },
   {
-    "id": 33,
+    "id": 35,
     "titulo": "Projeto do IFRN é selecionado pelo Ministério da Saúde para ações de inovação no SUS",
     "veiculo": "IFRN",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMVJZdVZJS3hUZWJ2MURldDJqUFdhQUlmOXlIc09oOGNQT2liSlVEc2FGYmg5OGlEZTJFRFB0THFoOHhELW1OSkpBRkJITFozQWVBNnpTTnlsYndMSGZKRXpKZTZaRi1lOTNZZFFlTm9ndFZzVmtxUVhQQnZkcXNjQmJncmU0Zl9jOHNwSnpVZHR4eWRYVkhLNm9GWkFDaUtjUXlWTlJCV2V5aHBBSktYanhHM19SZVZkeFFCNnVBSTdZUzQxNUlxT0hQX0Z0Y0pRdm40?oc=5",
@@ -495,7 +525,7 @@
     "urgente": false
   },
   {
-    "id": 34,
+    "id": 36,
     "titulo": "Negociação do Ministério da Saúde reduz preço do pembrolizumabe para tratamento de câncer no SUS",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdWVHOVljN2REUDRxWG9WajdoWVdUQXYtSEFvcWREdEc5OGNnd3d0N3huQy1hczdva2lMVk9WUjRULWtoMlhuVXBDN29UNWxuaVdxSGxIN19VX1BOcHZ6T0otaElzQ3hHTGR1bmFfZVJiZ2FaQ241eHJTWEZDdDV6eEhKTFdjdGhkVWhxTkNnM0dQbWpjWDdZbjEtenR1SkNQXzE1UVRkWHUxUXlYaTNFdnhSMFVDXzJpbWFRRDVyZ0NpNml6c2pDWThwSW9kMzJEYVJQcFJSME95dVNibU81NllHazNzZVZtbzF1WGJUUk4?oc=5",
@@ -510,7 +540,7 @@
     "urgente": false
   },
   {
-    "id": 35,
+    "id": 37,
     "titulo": "Ministério articula ações para reforçar prevenção à mpox",
     "veiculo": "Agência Gov",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRGlXaWg4SnlDUGZ4WDRyZG5sSEhQNXJTZEhiV0duM1haeWhBbkJ3QVV4Z1REalFPQktfT0R1cUYwc0hhZTAwNnMtVEVrMnFxdzh2MmJoQ1E1V1lWX1NSZDRaMlJCUWhpTW15bzNTQ2pBa0QxWkxQVm9iMTV0S3daOVlZaDJJLUpvYWQ3YXN0OG9qbHlkelNBQVhiUFhlWlNMQzZjTHJqdmhJZkVEWXlOMUR4N0ZJU1hfVjVtSndFOG9HMVNMRkJfNWpGRXJFLUJqM2xGd3JFcTVrdDZyc3NkZy1GbGxSN055MF9sbVVhOFE?oc=5",
@@ -525,7 +555,7 @@
     "urgente": false
   },
   {
-    "id": 36,
+    "id": 38,
     "titulo": "Ministério da Saúde envia orientações por aplicativo de mensagens para pessoas em regiões afetadas por queimadas no Norte",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNX1VCcW92RDlmUFh6VFR4N2hDZFQ3MUtIOVotcF9TMzV3RDRNMUk4b1FSamJBMk42ci05TGRXaXBOdVpvMEFpajJ1aU16QjhyZFFvcmRKcUF0SHFzNEdCUzVjZjlEUElCWElwRG5pNENvbHZDOV9NRlpKQUZZTWRqQ2tMeW9oRGhXR0drQTRJSV9RZWdIMnhIcWF2aHFaRjAtc1VaY3ZoYzlqaFlETEpwdGpraVZNazFKUlpmWnVLUUdsSzJVTXVnOE13ZGlEMElrQW95d2FHNzhLaGE2YnBGR3pWeU5PZkgtWDFFQkhlYk41QlljVzRHaElLQzJKVnp4Z1dDUldzWWdCOXNZQzVaNTh3?oc=5",
@@ -540,7 +570,7 @@
     "urgente": false
   },
   {
-    "id": 37,
+    "id": 39,
     "titulo": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões — Ministério da Saúde",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnpTcUF1b1lvNVNrMkFkbVZBem1XMW5lYzFHN3FZdHd3MzRGMUctOFAzOWRfU1lIeDl6QnM2R2dMRnRteV9zMTdJNVhKRTRJMlljdnN1eTFwNThuRWczcnUzT2xGM3JiUWZxcUNEdEVFdmdSRHdPUDVBWU9xbGp6czhvY3NoUC1hTUcxV0JWM2JpN2FQTWtVVXI5MHU2RlZvNFpaZm15bHZncmlPalRvbGNUMjVYRVUzenVKUXlGRmNqOTc1bkE?oc=5",
@@ -555,7 +585,7 @@
     "urgente": false
   },
   {
-    "id": 38,
+    "id": 40,
     "titulo": "Mpox: Ministério da Saúde reforça prevenção e assistência para festas de fim de ano e Carnaval",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQckJmMzNmVmY2ZkxCZFAyamIzcVg3V0gyTVFvWVdUWkhWZko1WENhSDBRb0Y2RzRZWjBCSTZGT1RfTnZVYm1PVnEtYW9jNTR5SG1YelNWZ3pia0wxTWJWbWVkd1pyQXg3ekNiaWhfdy02Z3EtV0RUN0lsc1ZpamdybzRsM3RQbElSdjJfYmZwWDJNRUlmTXVKWFlOalc4b0g5RVhkR0RuU0toTnNUY2g1b3NPc2lzUVU1d0JGVkQyeVFlcTluWS01c3FvRWJOY1NqMzNsRjEwTFFEcDZEZHVadHhpVjBrSlJRM2J0QQ?oc=5",
@@ -570,36 +600,6 @@
     "urgente": false
   },
   {
-    "id": 39,
-    "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-    "veiculo": "Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUNJcjc4dHg0RVRqSFQ2U1RqdkxRbGhsLXY2bC1LQ3dTaEFJOEl0M3Y4LU9uOGtJMU5ZTjJUdGpMdkpqb0xRaExCWnBXM2kxTXc1Q0hCeVpVeDhSNmVTRElQM1NnMVAzamEtYy1NMERlX3BuY0JYTmJEMWVqdUNQZzZJNXI4WVNwWmNfM2pVSkItUmp6ampxTjd6bEVxVHB4aFE1em44UG9lNkIxX2xRSUlhUXNuSm0zcm1GUjdn?oc=5",
-    "resumo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets  Agência Brasil",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-24",
-    "hora": "24/12 21:25",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 40,
-    "titulo": "Prorrogada as inscrições para concurso de fotografia sobre o mundo do trabalho — Ministério do Trabalho e Emprego",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcGh4SllSTF9qOXRFV25uZ3NFQjlSQ0g2Qi1GRjlSQzY2S0kwOE41dllvMUVQTlcxbFVoejRCZ0tuSnlWd1FwdFpqaHdPZnBQVDM0cUgyZlNkcUMxVFdmWlJIUWV6VjJndTBjMmY2WTA4dkxKX2VnR3NqWWt1N2d1RVowZ1dOd1FNOWl3M2tvRlRPQW9hX2ZLLUE4TnQ4eHBfNmNmc3pnNVpJU2IxYjVXUDhVOGduT3FkTHAyeFlnSUZfR1U2UVh5d2NDakgwS1FqbldOYUlfaUREbGZPMTFpMUQwTlJRMUhrTnhDMWowRQ?oc=5",
-    "resumo": "Prorrogada as inscrições para concurso de fotografia sobre o mundo do trabalho — Ministério do Trabalho e Emprego  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
-    "categoria": "economia",
-    "categoria_label": "📈 Conquistas & Economia",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-24",
-    "hora": "24/12 10:56",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
     "id": 41,
     "titulo": "Eleições no Senado: Marinho fará giro pelo país para ampliar apoio",
     "veiculo": "Poder360",
@@ -610,7 +610,7 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 13h",
+    "hora": "Há 20h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
