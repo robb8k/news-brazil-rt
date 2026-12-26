@@ -1,6 +1,21 @@
 [
   {
     "id": 1,
+    "titulo": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
+    "resumo": "A exposição Entre Mares, Rios e Florestas: Ofícios Quilombolas no Pará e no Maranhão, dá ao visitante a oportunidade de conhecer e observar uma história cultural ancestra...",
+    "imagem": "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=800&q=80",
+    "categoria": "direitos",
+    "categoria_label": "✊ Direitos & Mobilização",
+    "regiao": "Nordeste",
+    "data_dia": "2026-12-25",
+    "hora": "Há 4h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 2,
     "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
@@ -10,12 +25,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 53 min",
+    "hora": "Há 4h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 2,
+    "id": 3,
     "titulo": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc",
@@ -25,12 +40,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-25",
-    "hora": "Há 1h",
+    "hora": "Há 5h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 3,
+    "id": 4,
     "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo",
@@ -40,12 +55,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 1h",
+    "hora": "Há 5h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 4,
+    "id": 5,
     "titulo": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas",
@@ -55,12 +70,12 @@
     "categoria_label": "🌿 Meio Ambiente",
     "regiao": "Nordeste",
     "data_dia": "2026-12-25",
-    "hora": "Há 2h",
+    "hora": "Há 6h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
-    "id": 5,
+    "id": 6,
     "titulo": "Síndrome Respiratória Aguda Grave mantém aumento no país",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
@@ -70,12 +85,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 3h",
+    "hora": "Há 7h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 6,
+    "id": 7,
     "titulo": "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira",
@@ -85,12 +100,12 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 3h",
+    "hora": "Há 7h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 7,
+    "id": 8,
     "titulo": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
@@ -100,12 +115,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sul",
     "data_dia": "2026-12-25",
-    "hora": "Há 5h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 8,
+    "id": 9,
     "titulo": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
@@ -115,22 +130,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 5h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 9,
-    "titulo": "Brincar com as crianças pode ser o melhor presente, diz pesquisadora",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora",
-    "resumo": "Crianças de férias, mas sozinhas. Em tédio ou ansiosas diante de telas. Essas imagens não combinam com o período que deveria ser tão esperado por quem vive a pureza da in...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-25",
-    "hora": "Há 6h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -436,6 +436,21 @@
   },
   {
     "id": 30,
+    "titulo": "Ministério da Saúde reforça medidas de prevenção à mpox",
+    "veiculo": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVVkNFpNczVjWWFsa2JRam05TzRtRWVveGxDb3BiaThJVnAwczhQRGk2R2ZtN1ZvdlpDckl1ZDYwX0VBdF9vcVEwZy13T2l2M1M1MGxYTFF3bDllR0Q3anJVekU0clhycHVMOWI2RUphS1dlRTZHZmdQQjJLR2p6MmdXNVhBWDBOTFhrRmRLSWhFcHBHNll4NnliRmQyak9QMHVTRXhxQTB1SENPNlNHUkl6aHlRQkVmcmlCQ3p5d2toYmx5SGs4?oc=5",
+    "resumo": "Ministério da Saúde reforça medidas de prevenção à mpox  Agência Brasil",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-25",
+    "hora": "Há 2h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 31,
     "titulo": "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVm9KdFBlTlk3YlUwV19lNmw2QmF0X0x6aDRfTzR2R0YwTWxxeVBlT3VCdExaYW1DUHh4REhXbXpBQlVFOFpnVWFRSGVURDZJZ2dHTGtiQXdNak9BRnJuUkxlNHFIdm93eUZ1VmQ2R2lIemhaMFZ4aE1jNVA4MGhXbGFDYS1RZEhwUWdzZFp3bUE3djVNbHFBbUxwYzRTRkwwTkd6WEJiT3c4UTFpVGdyUGJ2eE1Bb1pLa1p5aVduYzFpOUxQLV8yS093SXhtYjh0b1Z1am5tVDhtY1VJOElxLTdKcUpsWExYbWRWUVNldTk?oc=5",
@@ -450,21 +465,6 @@
     "urgente": false
   },
   {
-    "id": 31,
-    "titulo": "Ministério articula ações para reforçar prevenção à mpox",
-    "veiculo": "Agência Gov",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRGlXaWg4SnlDUGZ4WDRyZG5sSEhQNXJTZEhiV0duM1haeWhBbkJ3QVV4Z1REalFPQktfT0R1cUYwc0hhZTAwNnMtVEVrMnFxdzh2MmJoQ1E1V1lWX1NSZDRaMlJCUWhpTW15bzNTQ2pBa0QxWkxQVm9iMTV0S3daOVlZaDJJLUpvYWQ3YXN0OG9qbHlkelNBQVhiUFhlWlNMQzZjTHJqdmhJZkVEWXlOMUR4N0ZJU1hfVjVtSndFOG9HMVNMRkJfNWpGRXJFLUJqM2xGd3JFcTVrdDZyc3NkZy1GbGxSN055MF9sbVVhOFE?oc=5",
-    "resumo": "Ministério articula ações para reforçar prevenção à mpox  Agência Gov",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-24",
-    "hora": "24/12 13:55",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
     "id": 32,
     "titulo": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
     "veiculo": "G1",
@@ -475,7 +475,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-24",
-    "hora": "Há 21h",
+    "hora": "24/12 20:30",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -511,6 +511,21 @@
   },
   {
     "id": 35,
+    "titulo": "Ministério articula ações para reforçar prevenção à mpox",
+    "veiculo": "Agência Gov",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRGlXaWg4SnlDUGZ4WDRyZG5sSEhQNXJTZEhiV0duM1haeWhBbkJ3QVV4Z1REalFPQktfT0R1cUYwc0hhZTAwNnMtVEVrMnFxdzh2MmJoQ1E1V1lWX1NSZDRaMlJCUWhpTW15bzNTQ2pBa0QxWkxQVm9iMTV0S3daOVlZaDJJLUpvYWQ3YXN0OG9qbHlkelNBQVhiUFhlWlNMQzZjTHJqdmhJZkVEWXlOMUR4N0ZJU1hfVjVtSndFOG9HMVNMRkJfNWpGRXJFLUJqM2xGd3JFcTVrdDZyc3NkZy1GbGxSN055MF9sbVVhOFE?oc=5",
+    "resumo": "Ministério articula ações para reforçar prevenção à mpox  Agência Gov",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-24",
+    "hora": "24/12 13:55",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 36,
     "titulo": "Ministério da Saúde envia orientações por aplicativo de mensagens para pessoas em regiões afetadas por queimadas no Norte",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNX1VCcW92RDlmUFh6VFR4N2hDZFQ3MUtIOVotcF9TMzV3RDRNMUk4b1FSamJBMk42ci05TGRXaXBOdVpvMEFpajJ1aU16QjhyZFFvcmRKcUF0SHFzNEdCUzVjZjlEUElCWElwRG5pNENvbHZDOV9NRlpKQUZZTWRqQ2tMeW9oRGhXR0drQTRJSV9RZWdIMnhIcWF2aHFaRjAtc1VaY3ZoYzlqaFlETEpwdGpraVZNazFKUlpmWnVLUUdsSzJVTXVnOE13ZGlEMElrQW95d2FHNzhLaGE2YnBGR3pWeU5PZkgtWDFFQkhlYk41QlljVzRHaElLQzJKVnp4Z1dDUldzWWdCOXNZQzVaNTh3?oc=5",
@@ -522,21 +537,6 @@
     "data_dia": "2026-12-23",
     "hora": "23/12 15:48",
     "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 36,
-    "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-    "veiculo": "Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUNJcjc4dHg0RVRqSFQ2U1RqdkxRbGhsLXY2bC1LQ3dTaEFJOEl0M3Y4LU9uOGtJMU5ZTjJUdGpMdkpqb0xRaExCWnBXM2kxTXc1Q0hCeVpVeDhSNmVTRElQM1NnMVAzamEtYy1NMERlX3BuY0JYTmJEMWVqdUNQZzZJNXI4WVNwWmNfM2pVSkItUmp6ampxTjd6bEVxVHB4aFE1em44UG9lNkIxX2xRSUlhUXNuSm0zcm1GUjdn?oc=5",
-    "resumo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets  Agência Brasil",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-24",
-    "hora": "Há 20h",
-    "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
@@ -556,21 +556,6 @@
   },
   {
     "id": 38,
-    "titulo": "Lula defende Brasil democrático, soberano, desenvolvido e mais justo",
-    "veiculo": "Agência Gov",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1F5WEMwZGh4X3gwazhLS0tmWWtIMFZTWkRRaHhiVUFGai1UUDh4RXBxeHFnajNrZFpobVlUTzl0SVFqNm5GbkI3aUVHYVRTdGhGa2ozOFdTRElTN01kUkZlVVdlbXdaRGw0OWxEN0FJb2xKZU03U3JiOXVFQThRajQ2X0dyWXlfWUFXdkpzN1o?oc=5",
-    "resumo": "Lula defende Brasil democrático, soberano, desenvolvido e mais justo  Agência Gov",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-24",
-    "hora": "Há 21h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 39,
     "titulo": "Mpox: Ministério da Saúde reforça prevenção e assistência para festas de fim de ano e Carnaval",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQckJmMzNmVmY2ZkxCZFAyamIzcVg3V0gyTVFvWVdUWkhWZko1WENhSDBRb0Y2RzRZWjBCSTZGT1RfTnZVYm1PVnEtYW9jNTR5SG1YelNWZ3pia0wxTWJWbWVkd1pyQXg3ekNiaWhfdy02Z3EtV0RUN0lsc1ZpamdybzRsM3RQbElSdjJfYmZwWDJNRUlmTXVKWFlOalc4b0g5RVhkR0RuU0toTnNUY2g1b3NPc2lzUVU1d0JGVkQyeVFlcTluWS01c3FvRWJOY1NqMzNsRjEwTFFEcDZEZHVadHhpVjBrSlJRM2J0QQ?oc=5",
@@ -581,6 +566,21 @@
     "regiao": "Nacional",
     "data_dia": "2026-12-22",
     "hora": "22/12 15:13",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 39,
+    "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+    "veiculo": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUNJcjc4dHg0RVRqSFQ2U1RqdkxRbGhsLXY2bC1LQ3dTaEFJOEl0M3Y4LU9uOGtJMU5ZTjJUdGpMdkpqb0xRaExCWnBXM2kxTXc1Q0hCeVpVeDhSNmVTRElQM1NnMVAzamEtYy1NMERlX3BuY0JYTmJEMWVqdUNQZzZJNXI4WVNwWmNfM2pVSkItUmp6ampxTjd6bEVxVHB4aFE1em44UG9lNkIxX2xRSUlhUXNuSm0zcm1GUjdn?oc=5",
+    "resumo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets  Agência Brasil",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-24",
+    "hora": "24/12 21:25",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -610,7 +610,7 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-25",
-    "hora": "Há 3h",
+    "hora": "Há 7h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
