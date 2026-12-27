@@ -1,6 +1,36 @@
 [
   {
     "id": 1,
+    "titulo": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor",
+    "resumo": "No nível máximo de alerta para o calor desde quarta-feira (23), a cidade do Rio de Janeiro deve ter mais um dia com temperaturas elevadas neste domingo, alcançando os 40 ...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Sudeste",
+    "data_dia": "2026-12-27",
+    "hora": "Há 1h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 2,
+    "titulo": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
+    "resumo": "Quatro antas serão reintroduzidas na Mata Atlântica de Guapimirim, município da Região Metropolitana do Rio de Janeiro, pelo projeto Refauna, em parceria com a Petrobras....",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Sudeste",
+    "data_dia": "2026-12-27",
+    "hora": "Há 2h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": true
+  },
+  {
+    "id": 3,
     "titulo": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
@@ -10,12 +40,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-26",
-    "hora": "Há 11h",
+    "hora": "Há 18h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 2,
+    "id": 4,
     "titulo": "Polícia do Rio apura morte de jovem na Cidade de Deus",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
@@ -25,12 +55,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-26",
-    "hora": "Há 11h",
+    "hora": "Há 18h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 3,
+    "id": 5,
     "titulo": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
@@ -40,12 +70,12 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 12h",
+    "hora": "Há 19h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 4,
+    "id": 6,
     "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
@@ -55,12 +85,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 13h",
+    "hora": "Há 20h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 5,
+    "id": 7,
     "titulo": "Programação leva público ao Museu da Imagem e do Som no Rio",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
@@ -70,12 +100,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 14h",
+    "hora": "Há 21h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 6,
+    "id": 8,
     "titulo": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
@@ -85,57 +115,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 16h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 7,
-    "titulo": "Mobilidade urbana é questão de desigualdade social, diz especialista",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista",
-    "resumo": "A mobilidade urbana é questão de desigualdade social. A conclusão é da diretora-executiva do Instituto de Políticas de Transporte e Desenvolvimento (ITDP Brasil), arquite...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-26",
-    "hora": "Há 16h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 8,
-    "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
-    "resumo": "Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio). \n\n...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-26",
-    "hora": "Há 16h",
+    "hora": "Há 23h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
     "id": 9,
-    "titulo": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
-    "resumo": "A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de imprensa neste sábado (26), que a Casa de Repouso Lírio do Campo estava com todos os alva...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-26",
-    "hora": "Há 17h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 10,
     "titulo": "Sobre improváveis vitórias",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/crise-civilizatoria/sobre-improvaveis-vitorias/",
@@ -150,7 +135,7 @@
     "urgente": false
   },
   {
-    "id": 11,
+    "id": 10,
     "titulo": "Médicos residentes: onde está a ANMR?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/leia-tambem/medicos-residentes-onde-esta-a-anmr/",
@@ -165,7 +150,7 @@
     "urgente": false
   },
   {
-    "id": 12,
+    "id": 11,
     "titulo": "A árdua luta pelo medicamento brasileiro",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/mercadovsdemocracia/ardua-luta-pelo-medicamento-brasileiro/",
@@ -180,7 +165,7 @@
     "urgente": false
   },
   {
-    "id": 13,
+    "id": 12,
     "titulo": "O que significa ser revolucionário no século XXI?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/movimentoserebeldias/o-que-significa-ser-revolucionario-no-seculo-xxi/",
@@ -195,7 +180,7 @@
     "urgente": false
   },
   {
-    "id": 14,
+    "id": 13,
     "titulo": "Soberania: A aposta na Engenharia Estratégica",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/tecnologiaemdisputa/soberania-a-aposta-na-engenharia-estrategica/",
@@ -210,7 +195,7 @@
     "urgente": false
   },
   {
-    "id": 15,
+    "id": 14,
     "titulo": "Por que precisamos de um Novo Regime Climático?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/terraeantropoceno/por-que-precisamos-de-um-novo-regime-climatico/",
@@ -225,7 +210,7 @@
     "urgente": false
   },
   {
-    "id": 16,
+    "id": 15,
     "titulo": "Gás natural: Retrato da captura rentista",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/crise-brasileira/gas-natural-retrato-da-captura-rentista/",
@@ -240,7 +225,7 @@
     "urgente": false
   },
   {
-    "id": 17,
+    "id": 16,
     "titulo": "A cultura não começa a cada governo",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/descolonizacoes/a-cultura-nao-comeca-a-cada-governo/",
@@ -255,7 +240,7 @@
     "urgente": false
   },
   {
-    "id": 18,
+    "id": 17,
     "titulo": "Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/leia-tambem/mineradoras-miram-montes-submarinos-sem-protecao-na-costa-do-espirito-santo/",
@@ -270,7 +255,7 @@
     "urgente": false
   },
   {
-    "id": 19,
+    "id": 18,
     "titulo": "PEC da Segurança Pública – Carta ao Presidente da República",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/leia-tambem/pec-da-seguranca-publica-carta-ao-presidente-da-republica/",
@@ -285,6 +270,21 @@
     "urgente": false
   },
   {
+    "id": 19,
+    "titulo": "Amigos de Cuba convocam ato em SP contra ameaças de agressão dos EUA",
+    "veiculo": "Vermelho",
+    "link": "https://vermelho.org.br/2026/12/27/amigos-de-cuba-convocam-ato-em-sp-contra-ameacas-de-agressao-dos-eua/?utm_source=rss&utm_medium=rss&utm_campaign=amigos-de-cuba-convocam-ato-em-sp-contra-ameacas-de-agressao-dos-eua",
+    "resumo": "O presidente de Cuba, Miguel Díaz-Canel, disse que o país não vai se render diante das ameaças de agressão militar por parte dos Estados Unidos\nO post Amigos de Cuba conv...",
+    "imagem": "https://vermelho.org.br/wp-content/uploads/2026/06/Presidente-cubano-Miguel-Diaz-Canel-_foto_-Presidencia-Cuba.jpeg",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-27",
+    "hora": "Há 2 min",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": true
+  },
+  {
     "id": 20,
     "titulo": "Fachin dá 5 dias para Mendonça se manifestar sobre relatoria do caso Master",
     "veiculo": "Vermelho",
@@ -295,7 +295,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 12h",
+    "hora": "Há 19h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -310,7 +310,7 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 13h",
+    "hora": "Há 21h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -325,7 +325,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sul",
     "data_dia": "2026-12-26",
-    "hora": "Há 15h",
+    "hora": "Há 23h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -340,7 +340,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nordeste",
     "data_dia": "2026-12-26",
-    "hora": "Há 17h",
+    "hora": "26/12 11:41",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -355,7 +355,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 17h",
+    "hora": "26/12 10:57",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -421,21 +421,6 @@
   },
   {
     "id": 29,
-    "titulo": "Militar revela como recrutou Jover Telles para trair o PCdoB e promover a Chacina da Lapa",
-    "veiculo": "Vermelho",
-    "link": "https://vermelho.org.br/2026/12/23/militar-revela-como-recrutou-jover-telles-para-trair-o-pcdob-e-promover-a-chacina-da-lapa/?utm_source=rss&utm_medium=rss&utm_campaign=militar-revela-como-recrutou-jover-telles-para-trair-o-pcdob-e-promover-a-chacina-da-lapa",
-    "resumo": "Segundo o jornalista Osvaldo Bertolino , cooptação do dirigente do PCdoB fazia parte de uma infiltração anterior à Chacina\nO post Militar revela como recrutou Jover Telle...",
-    "imagem": "https://vermelho.org.br/wp-content/uploads/2026/12/Recorte-Fiel-da-Rua-1024x728.jpg",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-23",
-    "hora": "23/12 14:06",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 30,
     "titulo": "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVm9KdFBlTlk3YlUwV19lNmw2QmF0X0x6aDRfTzR2R0YwTWxxeVBlT3VCdExaYW1DUHh4REhXbXpBQlVFOFpnVWFRSGVURDZJZ2dHTGtiQXdNak9BRnJuUkxlNHFIdm93eUZ1VmQ2R2lIemhaMFZ4aE1jNVA4MGhXbGFDYS1RZEhwUWdzZFp3bUE3djVNbHFBbUxwYzRTRkwwTkd6WEJiT3c4UTFpVGdyUGJ2eE1Bb1pLa1p5aVduYzFpOUxQLV8yS093SXhtYjh0b1Z1am5tVDhtY1VJOElxLTdKcUpsWExYbWRWUVNldTk?oc=5",
@@ -450,37 +435,22 @@
     "urgente": false
   },
   {
+    "id": 30,
+    "titulo": "Ministério articula ações para reforçar prevenção à mpox",
+    "veiculo": "Agência Gov",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRGlXaWg4SnlDUGZ4WDRyZG5sSEhQNXJTZEhiV0duM1haeWhBbkJ3QVV4Z1REalFPQktfT0R1cUYwc0hhZTAwNnMtVEVrMnFxdzh2MmJoQ1E1V1lWX1NSZDRaMlJCUWhpTW15bzNTQ2pBa0QxWkxQVm9iMTV0S3daOVlZaDJJLUpvYWQ3YXN0OG9qbHlkelNBQVhiUFhlWlNMQzZjTHJqdmhJZkVEWXlOMUR4N0ZJU1hfVjVtSndFOG9HMVNMRkJfNWpGRXJFLUJqM2xGd3JFcTVrdDZyc3NkZy1GbGxSN055MF9sbVVhOFE?oc=5",
+    "resumo": "Ministério articula ações para reforçar prevenção à mpox  Agência Gov",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-24",
+    "hora": "24/12 13:55",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
     "id": 31,
-    "titulo": "Lula diz querer levar investimento do Brasil no PIB a 21%",
-    "veiculo": "UOL Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXRKQnpoR3lXZkJMUG5FSWFMMTd4QlFTazJrenJuR0RVTVczcXdKdmdqczAtVzV4dGotU2p4RTdhdWxremQ3Uk9wdDFrUmFaZ1dKckZHZUZCYklpZzUycUx5UXMybGdpYU1EOExCMm5Qb0J5NEQ5Q2hNbm9mSWdrLUJ1VnJ5VUI5cXVTLVJjUjJNZjlvcnpWZGxxTjE2N1pSaGRwLVo2ZGxXTHI1Y201Z0ctTWtTbzdNcm8xMjlCZXRNc29wMXRKUjAwWQ?oc=5",
-    "resumo": "Lula diz querer levar investimento do Brasil no PIB a 21%  UOL Notícias",
-    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
-    "categoria": "economia",
-    "categoria_label": "📈 Conquistas & Economia",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-26",
-    "hora": "Há 13h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 32,
-    "titulo": "Lula manifesta solidariedade e envia equipe do SUS após incêndio em SC",
-    "veiculo": "Poder360",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY0FFTmpEWkJhV3FxY3ozR2pwdHNUVklaalVUY1MzVklnSlo2WXBubURPaTJ1NjFSX3RCOC0yWUJ6Q242OVN1T3ZiZ2NxTGhmWVlaRkFEZWJuZUNoY0tKbHJXMV92c2RjbzZoMDBBM3RKREZwa1pWSGtNMl9VQWVEbExMY3h4UmpSZHptMWhhc3FSbGE2S3E4Yk1IcnAzelZKV0xmUVI5VTFRcXdoZkJKNEJLOA?oc=5",
-    "resumo": "Lula manifesta solidariedade e envia equipe do SUS após incêndio em SC  Poder360",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-26",
-    "hora": "Há 16h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 33,
     "titulo": "Projeto do IFRN é selecionado pelo Ministério da Saúde para ações de inovação no SUS",
     "veiculo": "IFRN",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMVJZdVZJS3hUZWJ2MURldDJqUFdhQUlmOXlIc09oOGNQT2liSlVEc2FGYmg5OGlEZTJFRFB0THFoOHhELW1OSkpBRkJITFozQWVBNnpTTnlsYndMSGZKRXpKZTZaRi1lOTNZZFFlTm9ndFZzVmtxUVhQQnZkcXNjQmJncmU0Zl9jOHNwSnpVZHR4eWRYVkhLNm9GWkFDaUtjUXlWTlJCV2V5aHBBSktYanhHM19SZVZkeFFCNnVBSTdZUzQxNUlxT0hQX0Z0Y0pRdm40?oc=5",
@@ -495,7 +465,7 @@
     "urgente": false
   },
   {
-    "id": 34,
+    "id": 32,
     "titulo": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
     "veiculo": "G1",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRzlCMENqVk5ORE9OWUJVc2FZMy1hVUVrWHVpODZTS2M3cWxjM3dLX0xia3lqc0F5NnJ1VTJLSTB1UV9EYzRYVzJhRUlWWi1VSEozUGt2bTFPUlZETjhER01pVUc2TmcwQjFMNkJFbG5nazhZZl9mdWl2U3luNXVlV0l6enV6a0lpclU4Uy1tWXJUbEZEbFgwTFRlbERRbWJFbHQ0Q25pTEZjX2lMQ3VkcE5ETDNwMkxMT09Db3RDV1R5OEdWRUFIcGFVV05PQzNsWDRZeGg0a3hxTGNMUmNkOEdPVXRWbUdpVEQ0ZzJ5VGVnZ0XSAYICQVVfeXFMT2ZXOEdycGg4NGZFWHpWaGlhUXBTQ2ZpS3ota3RpQUV0N3UwdGJXMUs1bHZnYTdvUUpZallZb29LQzVhNUpneDFhTkxveVpBdW4xOExWVmZrQTJ4anBGRERGQ24xem5ZTS1FWmpKLS1OS2huR0x2X1dXYmoyUlhLdWV3bURGbUFQbGlwcXJCekg1bzcwZVlSZnB5bjlwVjBOUWxkdTVaem1uX3dXTDlQUmtGQjJHbVNuTTdSWldTYVU2Wm1tLVdmSWJ0M0VnSW0tdFZLMFhXQ3Q1QktDcjF2bDhIMG9sNzh0OE5oSk9LQlZ3OVQwT3VwTGs0b0dDb0tKZ2dB?oc=5",
@@ -507,6 +477,36 @@
     "data_dia": "2026-12-24",
     "hora": "24/12 20:30",
     "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 33,
+    "titulo": "Lula diz querer levar investimento do Brasil no PIB a 21%",
+    "veiculo": "UOL Notícias",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXRKQnpoR3lXZkJMUG5FSWFMMTd4QlFTazJrenJuR0RVTVczcXdKdmdqczAtVzV4dGotU2p4RTdhdWxremQ3Uk9wdDFrUmFaZ1dKckZHZUZCYklpZzUycUx5UXMybGdpYU1EOExCMm5Qb0J5NEQ5Q2hNbm9mSWdrLUJ1VnJ5VUI5cXVTLVJjUjJNZjlvcnpWZGxxTjE2N1pSaGRwLVo2ZGxXTHI1Y201Z0ctTWtTbzdNcm8xMjlCZXRNc29wMXRKUjAwWQ?oc=5",
+    "resumo": "Lula diz querer levar investimento do Brasil no PIB a 21%  UOL Notícias",
+    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
+    "categoria": "economia",
+    "categoria_label": "📈 Conquistas & Economia",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-26",
+    "hora": "Há 20h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 34,
+    "titulo": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões — Ministério da Saúde",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnpTcUF1b1lvNVNrMkFkbVZBem1XMW5lYzFHN3FZdHd3MzRGMUctOFAzOWRfU1lIeDl6QnM2R2dMRnRteV9zMTdJNVhKRTRJMlljdnN1eTFwNThuRWczcnUzT2xGM3JiUWZxcUNEdEVFdmdSRHdPUDVBWU9xbGp6czhvY3NoUC1hTUcxV0JWM2JpN2FQTWtVVXI5MHU2RlZvNFpaZm15bHZncmlPalRvbGNUMjVYRVUzenVKUXlGRmNqOTc1bkE?oc=5",
+    "resumo": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões — Ministério da Saúde  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-22",
+    "hora": "22/12 19:26",
+    "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
@@ -526,16 +526,16 @@
   },
   {
     "id": 36,
-    "titulo": "Ministério articula ações para reforçar prevenção à mpox",
-    "veiculo": "Agência Gov",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRGlXaWg4SnlDUGZ4WDRyZG5sSEhQNXJTZEhiV0duM1haeWhBbkJ3QVV4Z1REalFPQktfT0R1cUYwc0hhZTAwNnMtVEVrMnFxdzh2MmJoQ1E1V1lWX1NSZDRaMlJCUWhpTW15bzNTQ2pBa0QxWkxQVm9iMTV0S3daOVlZaDJJLUpvYWQ3YXN0OG9qbHlkelNBQVhiUFhlWlNMQzZjTHJqdmhJZkVEWXlOMUR4N0ZJU1hfVjVtSndFOG9HMVNMRkJfNWpGRXJFLUJqM2xGd3JFcTVrdDZyc3NkZy1GbGxSN055MF9sbVVhOFE?oc=5",
-    "resumo": "Ministério articula ações para reforçar prevenção à mpox  Agência Gov",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
+    "titulo": "Ministério da Saúde reforça medidas de prevenção à mpox | Radioagência Nacional",
+    "veiculo": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVVkNFpNczVjWWFsa2JRam05TzRtRWVveGxDb3BiaThJVnAwczhQRGk2R2ZtN1ZvdlpDckl1ZDYwX0VBdF9vcVEwZy13T2l2M1M1MGxYTFF3bDllR0Q3anJVekU0clhycHVMOWI2RUphS1dlRTZHZmdQQjJLR2p6MmdXNVhBWDBOTFhrRmRLSWhFcHBHNll4NnliRmQyak9QMHVTRXhxQTB1SENPNlNHUkl6aHlRQkVmcmlCQ3p5d2toYmx5SGs4?oc=5",
+    "resumo": "Ministério da Saúde reforça medidas de prevenção à mpox | Radioagência Nacional  Agência Brasil",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
-    "data_dia": "2026-12-24",
-    "hora": "24/12 13:55",
+    "data_dia": "2026-12-25",
+    "hora": "25/12 19:25",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -556,17 +556,17 @@
   },
   {
     "id": 38,
-    "titulo": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões — Ministério da Saúde",
+    "titulo": "Prorrogada as inscrições para concurso de fotografia sobre o mundo do trabalho — Ministério do Trabalho e Emprego",
     "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnpTcUF1b1lvNVNrMkFkbVZBem1XMW5lYzFHN3FZdHd3MzRGMUctOFAzOWRfU1lIeDl6QnM2R2dMRnRteV9zMTdJNVhKRTRJMlljdnN1eTFwNThuRWczcnUzT2xGM3JiUWZxcUNEdEVFdmdSRHdPUDVBWU9xbGp6czhvY3NoUC1hTUcxV0JWM2JpN2FQTWtVVXI5MHU2RlZvNFpaZm15bHZncmlPalRvbGNUMjVYRVUzenVKUXlGRmNqOTc1bkE?oc=5",
-    "resumo": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões — Ministério da Saúde  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcGh4SllSTF9qOXRFV25uZ3NFQjlSQ0g2Qi1GRjlSQzY2S0kwOE41dllvMUVQTlcxbFVoejRCZ0tuSnlWd1FwdFpqaHdPZnBQVDM0cUgyZlNkcUMxVFdmWlJIUWV6VjJndTBjMmY2WTA4dkxKX2VnR3NqWWt1N2d1RVowZ1dOd1FNOWl3M2tvRlRPQW9hX2ZLLUE4TnQ4eHBfNmNmc3pnNVpJU2IxYjVXUDhVOGduT3FkTHAyeFlnSUZfR1U2UVh5d2NDakgwS1FqbldOYUlfaUREbGZPMTFpMUQwTlJRMUhrTnhDMWowRQ?oc=5",
+    "resumo": "Prorrogada as inscrições para concurso de fotografia sobre o mundo do trabalho — Ministério do Trabalho e Emprego  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
+    "categoria": "economia",
+    "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
-    "data_dia": "2026-12-22",
-    "hora": "22/12 19:26",
-    "tempo_leitura": "1 min de leitura",
+    "data_dia": "2026-12-24",
+    "hora": "24/12 10:56",
+    "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
@@ -586,16 +586,16 @@
   },
   {
     "id": 40,
-    "titulo": "Ministério da Saúde reforça medidas de prevenção à mpox",
+    "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
     "veiculo": "Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVVkNFpNczVjWWFsa2JRam05TzRtRWVveGxDb3BiaThJVnAwczhQRGk2R2ZtN1ZvdlpDckl1ZDYwX0VBdF9vcVEwZy13T2l2M1M1MGxYTFF3bDllR0Q3anJVekU0clhycHVMOWI2RUphS1dlRTZHZmdQQjJLR2p6MmdXNVhBWDBOTFhrRmRLSWhFcHBHNll4NnliRmQyak9QMHVTRXhxQTB1SENPNlNHUkl6aHlRQkVmcmlCQ3p5d2toYmx5SGs4?oc=5",
-    "resumo": "Ministério da Saúde reforça medidas de prevenção à mpox  Agência Brasil",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUNJcjc4dHg0RVRqSFQ2U1RqdkxRbGhsLXY2bC1LQ3dTaEFJOEl0M3Y4LU9uOGtJMU5ZTjJUdGpMdkpqb0xRaExCWnBXM2kxTXc1Q0hCeVpVeDhSNmVTRElQM1NnMVAzamEtYy1NMERlX3BuY0JYTmJEMWVqdUNQZzZJNXI4WVNwWmNfM2pVSkItUmp6ampxTjd6bEVxVHB4aFE1em44UG9lNkIxX2xRSUlhUXNuSm0zcm1GUjdn?oc=5",
+    "resumo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets  Agência Brasil",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
-    "data_dia": "2026-12-25",
-    "hora": "25/12 19:25",
+    "data_dia": "2026-12-24",
+    "hora": "24/12 21:25",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -616,17 +616,17 @@
   },
   {
     "id": 42,
-    "titulo": "Um dos primeiros indígenas no Itamaraty, paraibano quer levar identidade à diplomacia",
-    "veiculo": "G1",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjRQdHU0OEtoeGctUGdPR0tERm5ELURjLThXVHMtbmdZbm9rMTh6SUxCMjNEbnNIRmc1SmRaRVJRdmFfSGNCTVQ0V0FzM09qUkN1SDFhSVR0WVVNMXBhb05VdnlITVpEQnFVTGZmdGZvQXMzOFhWYVJNUEstLWcwY2lYdFJscHlkVGx1WUdlSEZxaG45c2tIUXhmX2UyYWJ1MFdzSVhveUFqMk1NaVdkUHBDN3dLa1lkU2pXei03MVd1RW1TNG44ZzRvLUFZQ3hLWDNfVjVEWU_SAecBQVVfeXFMUFlGMk0wYXZRRUdiZ0NtT2ZIZWhldm5tTDY4d2RHcE11MnNJZndaLU8wUkt0U2R6bFpySTE0cnVnNUdqRTZ2N1RhV0hiMU1OTDExRTMyZklXUXpsSW9Cb3lJa0lzanlDTkw2Ykp2ZDM1M3pWaFhER0UzVVIxYnVzdmlDTkpNS1k2TU52MFRTWTdCeDhaZy1HTmV6bWFNWXFQaC1Ucnhkdm1HeF9idjdWOFdGWFpncUEtc0lWemN1OU5OdnJfSVY3Q1ViLUs2Y2dFZjNEaEtFd2ljU0twekhtcnJ3SlFtVXNN?oc=5",
-    "resumo": "Um dos primeiros indígenas no Itamaraty, paraibano quer levar identidade à diplomacia  G1",
+    "titulo": "‘Todos os olhos em Cuba’: MST integra ações internacionais em apoio à soberania da ilha socialista",
+    "veiculo": "Brasil de Fato",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaXZCZXlKVXNsRFdoYV9rV3dRSVo4TXg0RXRQcDAwdy1xS0tJcUlzNW1nWE9uUTJ1MTRpT1lMS2xsRHoxZERqVzlpVDVIRk9XbnB6S2kwQlIyZHd3STNIZDZ5X1B0Zy1NSG91aUc5MDlkWGc4LWVJZWwtRWYtNUdXZ2I5eU0wbG5rOUV5NEpSSHFkTHBHbzRQVnpMaVVWSnFIR3RWSzIxRlNHN3RhZVBETU50VXBVeUl5OG5rY2RPajEtSW5fbXMxNE14blh3UWJ5RkpqZ3dR?oc=5",
+    "resumo": "‘Todos os olhos em Cuba’: MST integra ações internacionais em apoio à soberania da ilha socialista  Brasil de Fato",
     "imagem": "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=800&q=80",
     "categoria": "direitos",
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
-    "data_dia": "2026-12-26",
-    "hora": "Há 8h",
+    "data_dia": "2026-12-27",
+    "hora": "Há 1h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": false
+    "urgente": true
   }
 ]
