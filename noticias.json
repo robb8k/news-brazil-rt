@@ -1,6 +1,36 @@
 [
   {
     "id": 1,
+    "titulo": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
+    "resumo": "Os termômetros na capital São Paulo registraram neste sábado (26) a maior temperatura do ano: 37,2 graus Celsius (°C). O dado é do Instituto Nacional de Meteorologia (Inm...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Sudeste",
+    "data_dia": "2026-12-26",
+    "hora": "Há 11h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 2,
+    "titulo": "Polícia do Rio apura morte de jovem na Cidade de Deus",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
+    "resumo": "A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido no peito por um disparo na Cidade de Deus, zona sudoes...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Sudeste",
+    "data_dia": "2026-12-26",
+    "hora": "Há 11h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 3,
     "titulo": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
@@ -10,12 +40,12 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 6h",
+    "hora": "Há 12h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 2,
+    "id": 4,
     "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
@@ -25,12 +55,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 7h",
+    "hora": "Há 13h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 3,
+    "id": 5,
     "titulo": "Programação leva público ao Museu da Imagem e do Som no Rio",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
@@ -40,12 +70,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 8h",
+    "hora": "Há 14h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 4,
+    "id": 6,
     "titulo": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
@@ -55,12 +85,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 10h",
+    "hora": "Há 16h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 5,
+    "id": 7,
     "titulo": "Mobilidade urbana é questão de desigualdade social, diz especialista",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista",
@@ -70,12 +100,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 10h",
+    "hora": "Há 16h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 6,
+    "id": 8,
     "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
@@ -85,12 +115,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 10h",
+    "hora": "Há 16h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 7,
+    "id": 9,
     "titulo": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
     "veiculo": "Agência Brasil",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
@@ -100,37 +130,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 11h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 8,
-    "titulo": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
-    "resumo": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Mili...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-26",
-    "hora": "Há 11h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 9,
-    "titulo": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
-    "resumo": "Catorze pessoas morreram após incêndio na casa de repouso Lírio do Campo, na noite de sexta (25), em Porto Belo (SC), no litoral norte de Santa Catarina. Outras sete fora...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Norte",
-    "data_dia": "2026-12-26",
-    "hora": "Há 12h",
+    "hora": "Há 17h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -295,7 +295,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 6h",
+    "hora": "Há 12h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -310,7 +310,7 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 7h",
+    "hora": "Há 13h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -325,7 +325,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sul",
     "data_dia": "2026-12-26",
-    "hora": "Há 9h",
+    "hora": "Há 15h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -340,7 +340,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nordeste",
     "data_dia": "2026-12-26",
-    "hora": "Há 11h",
+    "hora": "Há 17h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -355,7 +355,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 11h",
+    "hora": "Há 17h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -451,21 +451,6 @@
   },
   {
     "id": 31,
-    "titulo": "Lula manifesta solidariedade e envia equipe do SUS após incêndio em SC",
-    "veiculo": "Poder360",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY0FFTmpEWkJhV3FxY3ozR2pwdHNUVklaalVUY1MzVklnSlo2WXBubURPaTJ1NjFSX3RCOC0yWUJ6Q242OVN1T3ZiZ2NxTGhmWVlaRkFEZWJuZUNoY0tKbHJXMV92c2RjbzZoMDBBM3RKREZwa1pWSGtNMl9VQWVEbExMY3h4UmpSZHptMWhhc3FSbGE2S3E4Yk1IcnAzelZKV0xmUVI5VTFRcXdoZkJKNEJLOA?oc=5",
-    "resumo": "Lula manifesta solidariedade e envia equipe do SUS após incêndio em SC  Poder360",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-26",
-    "hora": "Há 10h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 32,
     "titulo": "Lula diz querer levar investimento do Brasil no PIB a 21%",
     "veiculo": "UOL Notícias",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXRKQnpoR3lXZkJMUG5FSWFMMTd4QlFTazJrenJuR0RVTVczcXdKdmdqczAtVzV4dGotU2p4RTdhdWxremQ3Uk9wdDFrUmFaZ1dKckZHZUZCYklpZzUycUx5UXMybGdpYU1EOExCMm5Qb0J5NEQ5Q2hNbm9mSWdrLUJ1VnJ5VUI5cXVTLVJjUjJNZjlvcnpWZGxxTjE2N1pSaGRwLVo2ZGxXTHI1Y201Z0ctTWtTbzdNcm8xMjlCZXRNc29wMXRKUjAwWQ?oc=5",
@@ -475,7 +460,22 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 7h",
+    "hora": "Há 13h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 32,
+    "titulo": "Lula manifesta solidariedade e envia equipe do SUS após incêndio em SC",
+    "veiculo": "Poder360",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY0FFTmpEWkJhV3FxY3ozR2pwdHNUVklaalVUY1MzVklnSlo2WXBubURPaTJ1NjFSX3RCOC0yWUJ6Q242OVN1T3ZiZ2NxTGhmWVlaRkFEZWJuZUNoY0tKbHJXMV92c2RjbzZoMDBBM3RKREZwa1pWSGtNMl9VQWVEbExMY3h4UmpSZHptMWhhc3FSbGE2S3E4Yk1IcnAzelZKV0xmUVI5VTFRcXdoZkJKNEJLOA?oc=5",
+    "resumo": "Lula manifesta solidariedade e envia equipe do SUS após incêndio em SC  Poder360",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-26",
+    "hora": "Há 16h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -625,8 +625,8 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-26",
-    "hora": "Há 2h",
+    "hora": "Há 8h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   }
 ]
