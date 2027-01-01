@@ -10,9 +10,9 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 2h",
+    "hora": "Há 7h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
     "id": 2,
@@ -25,9 +25,9 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sul",
     "data_dia": "2026-12-31",
-    "hora": "Há 2h",
+    "hora": "Há 7h",
     "tempo_leitura": "1 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
     "id": 3,
@@ -40,7 +40,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 3h",
+    "hora": "Há 8h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -55,7 +55,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sudeste",
     "data_dia": "2026-12-31",
-    "hora": "Há 4h",
+    "hora": "Há 8h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -70,7 +70,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sul",
     "data_dia": "2026-12-31",
-    "hora": "Há 4h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -85,7 +85,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 5h",
+    "hora": "Há 9h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -100,7 +100,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 5h",
+    "hora": "Há 10h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -115,7 +115,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Norte",
     "data_dia": "2026-12-31",
-    "hora": "Há 6h",
+    "hora": "Há 10h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -130,7 +130,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Sul",
     "data_dia": "2026-12-31",
-    "hora": "Há 6h",
+    "hora": "Há 11h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -145,7 +145,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 11h",
+    "hora": "Há 15h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -295,7 +295,7 @@
     "categoria_label": "🗳️ Eleições & Campanhas",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 4h",
+    "hora": "Há 8h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -310,7 +310,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 5h",
+    "hora": "Há 9h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -325,7 +325,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 7h",
+    "hora": "Há 11h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -340,7 +340,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 8h",
+    "hora": "Há 12h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -355,7 +355,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 8h",
+    "hora": "Há 13h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -370,7 +370,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-30",
-    "hora": "Há 22h",
+    "hora": "30/12 20:53",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -445,7 +445,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Sudeste",
     "data_dia": "2026-12-31",
-    "hora": "Há 5h",
+    "hora": "Há 10h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -460,7 +460,7 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Sul",
     "data_dia": "2026-12-31",
-    "hora": "Há 8h",
+    "hora": "Há 13h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
@@ -475,7 +475,7 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 6h",
+    "hora": "Há 11h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -490,12 +490,27 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 9h",
+    "hora": "Há 14h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
     "id": 34,
+    "titulo": "“Mais emprego depende de mais investimento”, defende Lula",
+    "veiculo": "Hora do Povo",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3pKZExxbzRMM2JsUlFaS1VaS1B2MkxJSmk4WTB5QmVzcTN2MjBkZnVkV0JmY21hb3RaLXJVM0JmaF9DQVl4SW5IN1VnVU44Znl2Qzd2WVdueGt1UXRlUjR4VDFSNzJWZl9Da0hELTlpdlE3UVhVeDFvQkJMS1ZPLXZLMnY2SWFN?oc=5",
+    "resumo": "“Mais emprego depende de mais investimento”, defende Lula  Hora do Povo",
+    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
+    "categoria": "economia",
+    "categoria_label": "📈 Conquistas & Economia",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-31",
+    "hora": "Há 3h",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 35,
     "titulo": "Alerta aos esportistas: ministério da saúde reforça cuidados para corredores durante ondas de calor",
     "veiculo": "Agência Gov",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkltVDQ2V0xkTkhGVmFBNHNmMnE3eTFZbXl1VEVKM2Q1dlZYOHJ0am5BT1JIR3dZWHhVUGhIVm9NUlpsQW00dWVSbGh6OVI1N29SS0NrTEJ1V0JWdnl3b2ZrWlc2eWU4X0h4VG9hczlGUmNkUnNNOVI3XzBUTXdUWEd6V3FxdFIzcWY3MmhPN3ZNOVhScFE3Um55eVRZaTJfZVBNSmtVNnhXZmM3d3FOM0lnb2gwSnBIb3p5OWFB?oc=5",
@@ -505,12 +520,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-30",
-    "hora": "Há 22h",
+    "hora": "30/12 21:02",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 35,
+    "id": 36,
     "titulo": "Decreto consolida marco para produzir no Brasil tecnologias estratégicas do SUS — Ministério da Saúde",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT1Q5T3hDZ09VQmFCNzA0MGJsQUwxR0Z0YVJld3BrUE1pczlUNnNlNXA5OUdUQ2JBQzVzZTRfSFBkd0hZQ1UxS0hiLVFrcnc5MG9NR0pRUGR3bFhNUmxqdE02cG9UT0QxMkJZTVNJSTZzTWU5OWJEQjFXMXMxN3VERGQwTC1DQmVMTGhKRWxPSzN5TXBiOGJQMjc4TE5YWjlESURhVWZFX1JaMkpKWVVudUY5aGQ4a0d6Yzg0SXRxSVBXM0FhOU5rOFBUWDhBeG1Yek5hamJNVDhDQQ?oc=5",
@@ -520,23 +535,8 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2026-12-30",
-    "hora": "Há 23h",
+    "hora": "30/12 19:33",
     "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 36,
-    "titulo": "Força Nacional do SUS inicia ação no Rio de Janeiro para reforçar a resposta da rede de saúde ao calor extremo",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPYU9IOV9jZkR1RWdDaGlWYmdoV3FUbHpFcDFPc3NmWGFQQTljVjJIekdrNmgwYmluLVFMaVNQZ1lrX3pzRXU0Z3k4MFNqRU9wa3Q4cnZ2TmNxekJ2VHFlbWNKMUlaQ0RKeFNWY0RZaWZsc2hzTFQxMXZOUmVjWVpFWlo2SUVoWWROX3FOdnNFTjJrS3dOOWVjbXpxa1V3Z1JrRlVhOF96cy1zXzZ5Mk51ZnJ2TEttbVdDWFkwOWx3SjJCcW1FMTlHV1ZrZjNPQTc2ck80N0VfVXE2TUxEaTB3WTlYZkY1QVV0RUl4V0FuWEFmSHh0Tlc5RkFzOFZtb09Vc2Q4?oc=5",
-    "resumo": "Força Nacional do SUS inicia ação no Rio de Janeiro para reforçar a resposta da rede de saúde ao calor extremo  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Sudeste",
-    "data_dia": "2026-12-30",
-    "hora": "Há 23h",
-    "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
@@ -556,21 +556,6 @@
   },
   {
     "id": 38,
-    "titulo": "Ministério da Saúde reforça prevenção contra dengue diante do período de sazonalidade das arboviroses",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVnNrN2pzejBTekhsaFRKUThHcUVKWElDVndWazJWR2JweUJUSVZudkttSjdiTmlkNnAyMmhSSEdwRmdrV3M1ZkFNN21tNnk4SVJMUFJKTzZMWGRsWlRvaTF0eW5BMVdwdDBhRW9GSkVnenZtZ0R0OGJEVUZqRDl5NG9xcFZHRFFUc1dpd2lvWkpleXRfT0tEdHdEVXZjbFVpM05mLW16dVN0ZGM2WHBLY2hCMmRSZ0stTy0xUVhac01tNU9CaGE2bVBQWjRuX1hNakVwcVB3LUo0TGoxUUlHLXlXWVhYODdOclUtOTdOUmV3ekVqT1RN?oc=5",
-    "resumo": "Ministério da Saúde reforça prevenção contra dengue diante do período de sazonalidade das arboviroses  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-30",
-    "hora": "30/12 19:22",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 39,
     "titulo": "Ministério da Saúde reforça orientações para proteger pessoas idosas do calor extremo",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRVN4M1NkLTFZNmtHNVNkSDlWNlcza1ZhMFRsVTRuZ2ZBdW1lTzhhZEZVWThCa1B5NU16T0l4aGo3ZWxEMGVJMmQ0RjRaeGZHWk5wWXlPVkUwVXZRYVQ3YW12bEtLTDk4OXNxQmU5QUxmYTlGSVZtakdGVVpobW1WTG5falpPdzFwaEhwcVl3eGpvcExYVEJWZVNFQ0NqaU84LTBkWkdqcnRSejN4Q2paS0hGM3BIb09ZQTdrVXJrcGd0V3hNSnBRRGFjbDVQaDZhZlJweGdONnM1QmNhMjRfMHZR?oc=5",
@@ -585,34 +570,49 @@
     "urgente": false
   },
   {
-    "id": 40,
-    "titulo": "Ministério da Saúde alerta para aumento do calor e reforça medidas de proteção para o Ano Novo",
+    "id": 39,
+    "titulo": "Ministério da Saúde reforça prevenção contra dengue diante do período de sazonalidade das arboviroses",
     "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUNES2tPTk05WjQwdS1OeThTaS13VWt5YV9ZT3E3MEFBM3VUMFdGMWpabUd6V2FtZW5uZVRkbkpFQ1pqbHI5TUxHejZwT0NNVElJVldoTkpqYzhhLXlza1NuOTRRTURWNFVKZWtaN0FqNGlYZ2diM1JiT3RXUFNzZlpUQkN3R2Z6TGtkR0YyZ0ExYl96QkMzbUhjRjQ2MXZCeE9wVmJiMDZ6emp5R3NZZlVLeHFFQlpqVkFpczMzSGtCaU1vaVc3d2Q0OW5UenNNOFRZWk9YQnhEaFEwYmZvbVJwdjlZTjNrc0R6bF9R?oc=5",
-    "resumo": "Ministério da Saúde alerta para aumento do calor e reforça medidas de proteção para o Ano Novo  Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVnNrN2pzejBTekhsaFRKUThHcUVKWElDVndWazJWR2JweUJUSVZudkttSjdiTmlkNnAyMmhSSEdwRmdrV3M1ZkFNN21tNnk4SVJMUFJKTzZMWGRsWlRvaTF0eW5BMVdwdDBhRW9GSkVnenZtZ0R0OGJEVUZqRDl5NG9xcFZHRFFUc1dpd2lvWkpleXRfT0tEdHdEVXZjbFVpM05mLW16dVN0ZGM2WHBLY2hCMmRSZ0stTy0xUVhac01tNU9CaGE2bVBQWjRuX1hNakVwcVB3LUo0TGoxUUlHLXlXWVhYODdOclUtOTdOUmV3ekVqT1RN?oc=5",
+    "resumo": "Ministério da Saúde reforça prevenção contra dengue diante do período de sazonalidade das arboviroses  Governo Federal",
     "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
     "categoria": "social",
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
-    "data_dia": "2026-12-28",
-    "hora": "28/12 13:47",
+    "data_dia": "2026-12-30",
+    "hora": "30/12 19:22",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 41,
-    "titulo": "Diretório do PT de Aracaju ratifica apoio ao prefeito Edvaldo Nogueira",
-    "veiculo": "Prefeitura de Aracaju",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzRzQ2dlV2tIVHVwWWlHVk5IYXZxNHVyZUdBZ1ppUU5qMEFQeXc5STlqbEw1bWJMUDc1OGF1MmdZWVJPWWFoZlVCUTY2Qm1EaS1iOGtqM2psSFpwUHBrSVZEUHFWd3VIeU16ejk4RWRDZVBwZzVyMTYzUlFyZlVseG5HcHRGM2l2dFdwQ2JaRHd3ZXVVd0djT2ZlQTZlZFNCYlUzZEpKaEVOdHp0RWdZNTA2UVVRQQ?oc=5",
-    "resumo": "Diretório do PT de Aracaju ratifica apoio ao prefeito Edvaldo Nogueira  Prefeitura de Aracaju",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-29",
-    "hora": "29/12 22:54",
-    "tempo_leitura": "1 min de leitura",
+    "id": 40,
+    "titulo": "Força Nacional do SUS inicia ação no Rio de Janeiro para reforçar a resposta da rede de saúde ao calor extremo",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPYU9IOV9jZkR1RWdDaGlWYmdoV3FUbHpFcDFPc3NmWGFQQTljVjJIekdrNmgwYmluLVFMaVNQZ1lrX3pzRXU0Z3k4MFNqRU9wa3Q4cnZ2TmNxekJ2VHFlbWNKMUlaQ0RKeFNWY0RZaWZsc2hzTFQxMXZOUmVjWVpFWlo2SUVoWWROX3FOdnNFTjJrS3dOOWVjbXpxa1V3Z1JrRlVhOF96cy1zXzZ5Mk51ZnJ2TEttbVdDWFkwOWx3SjJCcW1FMTlHV1ZrZjNPQTc2ck80N0VfVXE2TUxEaTB3WTlYZkY1QVV0RUl4V0FuWEFmSHh0Tlc5RkFzOFZtb09Vc2Q4?oc=5",
+    "resumo": "Força Nacional do SUS inicia ação no Rio de Janeiro para reforçar a resposta da rede de saúde ao calor extremo  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Sudeste",
+    "data_dia": "2026-12-30",
+    "hora": "30/12 19:52",
+    "tempo_leitura": "2 min de leitura",
     "urgente": false
+  },
+  {
+    "id": 41,
+    "titulo": "Eleições em 2027 testam avanço da ultradireita na Europa e continuidade de Milei",
+    "veiculo": "Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3JDLTlaZEhMMkxiUEIyWFZnRVQ0V0NOaGU2d1IxTW1DQVl2bDh1TWRteC1Ca2VKZHZwaEZBSUNlT2xVd2dhaHMtMXdvZUZjUHpKdTZMM20xSFBkaEhSdVkyaEwwVl96Y01ReDBIVFU3Z1puVTlxYkhkaXJZNDhhZ2VkUHdVeHVtcVZxZDBiS1FKc1dJYV9kZWJaNG1UdFNDNjAwcTlPVThidkk5SnByMGJmRVh3Tm1LenlSSWlYTXN4djRVRWhGdmxn?oc=5",
+    "resumo": "Eleições em 2027 testam avanço da ultradireita na Europa e continuidade de Milei  Folha de S.Paulo",
+    "imagem": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=800&q=80",
+    "categoria": "eleicoes",
+    "categoria_label": "🗳️ Eleições & Campanhas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-31",
+    "hora": "Há 58 min",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": true
   },
   {
     "id": 42,
@@ -625,7 +625,7 @@
     "categoria_label": "✊ Direitos & Mobilização",
     "regiao": "Nacional",
     "data_dia": "2026-12-31",
-    "hora": "Há 15h",
+    "hora": "Há 19h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   }
