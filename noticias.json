@@ -1,85 +1,25 @@
 [
   {
     "id": 1,
-    "titulo": "Jogador brasileiro morre na África do Sul após acidente em treino",
+    "titulo": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/jogador-brasileiro-morre-na-africa-do-sul-apos-acidente-em-treino",
-    "resumo": "Morreu nesta sexta-feira (1º) o jogador brasileiro Arthur Sales, do Mamelodi Sundowns, da África do Sul, aos 24 anos. O atacante estava internado desde o último dia 19 de...",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza",
+    "resumo": "Mais de 1 milhão de pessoas se reuniram no Aterro da Praia de Iracema, em Fortaleza, para celebrar a chegada de 2027. A noite da virada (31) e a madrugada desta quinta-fe...",
     "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
     "categoria": "geral",
     "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Sul",
+    "regiao": "Nacional",
     "data_dia": "2027-01-01",
-    "hora": "Há 53 min",
+    "hora": "Há 3h",
     "tempo_leitura": "2 min de leitura",
-    "urgente": true
+    "urgente": false
   },
   {
     "id": 2,
-    "titulo": "Limpeza da orla carioca após Ano Novo é feita em tempo recorde",
+    "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/limpeza-da-orla-carioca-apos-ano-novo-e-feita-em-tempo-recorde",
-    "resumo": "O dia ainda estava fresco quando garis da companhia de limpeza urbana da cidade do Rio de Janeiro começaram, por volta das 6h desta sexta-feira (1º), a recolher o lixo da...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Sudeste",
-    "data_dia": "2027-01-01",
-    "hora": "Há 1h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": true
-  },
-  {
-    "id": 3,
-    "titulo": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-alerta-para-riscos-de-queda-de-energia-durante-ondas-de-calor",
-    "resumo": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e de...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2027-01-01",
-    "hora": "Há 1h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": true
-  },
-  {
-    "id": 4,
-    "titulo": "Notificações de multas passam a ser digitais a partir desta sexta",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/notificacoes-de-multas-passam-ser-digitais-partir-desta-sexta",
-    "resumo": "A partir desta sexta-feira (1º), as notificações de multas de trânsito passam a ser enviadas por meio eletrônico em todo o país. Com a mudança, proprietários de veículos ...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2027-01-01",
-    "hora": "Há 1h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": true
-  },
-  {
-    "id": 5,
-    "titulo": "Rio inicia 2027 com 40 mil casas sem energia e temperatura  de 40ºC",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/rio-inicia-2027-com-40-mil-casas-sem-energia-e-temperatura-de-40oc",
-    "resumo": "A intermitência no fornecimento de energia elétrica do Rio de Janeiro, que começou antes mesmo do Natal, permanece afetando famílias em bairros de toda a cidade. Nesta se...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Sudeste",
-    "data_dia": "2027-01-01",
-    "hora": "Há 2h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": true
-  },
-  {
-    "id": 6,
-    "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste",
-    "resumo": "A previsão do Instituto Nacional de Meteorologia (Inmet) para janeiro de 2027 indica chuvas acima da média na região Nordeste, em áreas do Sudeste e nos estados de Tocant...",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/mulher-morre-em-festa-de-ano-novo-em-salvador-apos-desabamento-em-bar",
+    "resumo": "Uma mulher de 27 anos morreu após o desabamento da estrutura de um bar em uma festa de réveillon em Salvador (BA). Ao menos outras cinco pessoas foram encaminhadas ao Hos...",
     "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
     "categoria": "geral",
     "categoria_label": "📢 Notícias do Povo",
@@ -90,44 +30,14 @@
     "urgente": false
   },
   {
-    "id": 7,
-    "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+    "id": 3,
+    "titulo": "Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
-    "resumo": "As instituições financeiras terão novas obrigações para acompanhar o uso do crédito rotativo do cartão a partir desta sexta-feira, 1º de janeiro. A mudança está prevista ...",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/bombeiros-buscam-3-desaparecidos-apos-naufragio-na-regiao-dos-lagos",
+    "resumo": "O Corpo de Bombeiros Militar do Estado do Rio de Janeiro (CBMERJ) informou que seguem nesta sexta-feira (1º) as buscas por três pessoas desaparecidas após o naufrágio de ...",
     "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
     "categoria": "geral",
     "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2027-01-01",
-    "hora": "Há 3h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 8,
-    "titulo": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
-    "resumo": "A posse para o quarto mandato do presidente Luiz Inácio Lula da Silva, em Brasília, se aproxima. Pela primeira vez, a cerimônia cívico-popular será realizada em 5 de jane...",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Centro-Oeste",
-    "data_dia": "2027-01-01",
-    "hora": "Há 3h",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 9,
-    "titulo": "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla",
-    "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/reveillon-no-rio-de-janeiro-reune-5-milhoes-de-pessoas-em-orla",
-    "resumo": "A maior festa de réveillon do mundo, registrada no Guinness World Records (TM), reuniu 2,6 milhões de pessoas na Praia de Copacabana, segundo balanço divulgado pela prefe...",
-    "imagem": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80",
-    "categoria": "economia",
-    "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Sudeste",
     "data_dia": "2027-01-01",
     "hora": "Há 3h",
@@ -135,22 +45,97 @@
     "urgente": false
   },
   {
-    "id": 10,
-    "titulo": "Confira os números sorteados na Mega da Virada",
+    "id": 4,
+    "titulo": "Campeã da Libertadores, Byanca Brasil se consagra Rainha da América",
     "veiculo": "Agência Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/confira-os-numeros-sorteados-na-mega-da-virada",
-    "resumo": "A Mega-Sena sorteou na manhã desta sexta-feira (1º ) o seu segundo maior prêmio da história. Os números sorteados no concurso especial 3.100 da Mega-Sena da Virada foram:...",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/campea-da-libertadores-byanca-brasil-se-consagra-rainha-da-america",
+    "resumo": "Campeã da Libertadores Feminina pelo Cruzeiro, Byanca Brasil foi a ganhadora do prêmio Rainha da América, organizado pelo jornal uruguaio El País. Em pleito que teve a pa...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2027-01-01",
+    "hora": "Há 3h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 5,
+    "titulo": "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados",
+    "resumo": "A onda de calor que atravessa o país traz ainda outras consequências. Segundo o Instituto Nacional de Meteorologia (Inmet), 21 estados brasileiros estão sob aviso amarelo...",
     "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
     "categoria": "geral",
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2027-01-01",
     "hora": "Há 4h",
-    "tempo_leitura": "1 min de leitura",
+    "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 11,
+    "id": 6,
+    "titulo": "Paulista reúne milhares com queima de fogos de 16 minutos",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/paulista-reune-milhares-com-queima-de-fogos-de-16-minutos",
+    "resumo": "A festa de réveillon na cidade de São Paulo reuniu uma multidão em 14 horas de evento. Milhares de pessoas acompanharam a queima de fogos na Virada Paulista, na Avenida P...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Sudeste",
+    "data_dia": "2027-01-01",
+    "hora": "Há 4h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 7,
+    "titulo": "Presidente do Santos afirma que contrato de Diógenes será cumprido",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/presidente-do-santos-afirma-que-contrato-de-diogenes-sera-cumprido",
+    "resumo": "O presidente do Santos, Marcelo Teixeira, afirmou nesta quinta-feira (1º) que o clube cumprirá o contrato do goleiro Diógenes, válido até 31 de dezembro de 2028. O atleta...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2027-01-01",
+    "hora": "Há 5h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 8,
+    "titulo": "Jogador brasileiro morre na África do Sul após acidente em treino",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/jogador-brasileiro-morre-na-africa-do-sul-apos-acidente-em-treino",
+    "resumo": "Morreu nesta sexta-feira (1º) o jogador brasileiro Arthur Sales, do Mamelodi Sundowns, da África do Sul, aos 24 anos. O atacante estava internado desde o último dia 19 de...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Sul",
+    "data_dia": "2027-01-01",
+    "hora": "Há 6h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 9,
+    "titulo": "Limpeza da orla carioca após Ano Novo é feita em tempo recorde",
+    "veiculo": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/limpeza-da-orla-carioca-apos-ano-novo-e-feita-em-tempo-recorde",
+    "resumo": "O dia ainda estava fresco quando garis da companhia de limpeza urbana da cidade do Rio de Janeiro começaram, por volta das 6h desta sexta-feira (1º), a recolher o lixo da...",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Sudeste",
+    "data_dia": "2027-01-01",
+    "hora": "Há 6h",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 10,
     "titulo": "Crônica de Santarém, com olhos postos em Cuba",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/terraeantropoceno/cronica-de-santarem-com-olhos-postos-em-cuba/",
@@ -165,7 +150,7 @@
     "urgente": false
   },
   {
-    "id": 12,
+    "id": 11,
     "titulo": "“Quem bombardeia Havana quer leiloar Cuba”",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/geopoliticaeguerra/quem-bombardeia-havana-quer-leiloar-cuba/",
@@ -180,7 +165,7 @@
     "urgente": false
   },
   {
-    "id": 13,
+    "id": 12,
     "titulo": "Cuba, a ilha que Washington não perdoa",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/geopoliticaeguerra/cuba-a-ilha-que-washington-nao-perdoa/",
@@ -195,7 +180,7 @@
     "urgente": false
   },
   {
-    "id": 14,
+    "id": 13,
     "titulo": "Sobre improváveis vitórias",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/crise-civilizatoria/sobre-improvaveis-vitorias/",
@@ -210,7 +195,7 @@
     "urgente": false
   },
   {
-    "id": 15,
+    "id": 14,
     "titulo": "Médicos residentes: onde está a ANMR?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/leia-tambem/medicos-residentes-onde-esta-a-anmr/",
@@ -225,7 +210,7 @@
     "urgente": false
   },
   {
-    "id": 16,
+    "id": 15,
     "titulo": "A árdua luta pelo medicamento brasileiro",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/mercadovsdemocracia/ardua-luta-pelo-medicamento-brasileiro/",
@@ -240,7 +225,7 @@
     "urgente": false
   },
   {
-    "id": 17,
+    "id": 16,
     "titulo": "O que significa ser revolucionário no século XXI?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/movimentoserebeldias/o-que-significa-ser-revolucionario-no-seculo-xxi/",
@@ -255,7 +240,7 @@
     "urgente": false
   },
   {
-    "id": 18,
+    "id": 17,
     "titulo": "Soberania: A aposta na Engenharia Estratégica",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/tecnologiaemdisputa/soberania-a-aposta-na-engenharia-estrategica/",
@@ -270,7 +255,7 @@
     "urgente": false
   },
   {
-    "id": 19,
+    "id": 18,
     "titulo": "Por que precisamos de um Novo Regime Climático?",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/terraeantropoceno/por-que-precisamos-de-um-novo-regime-climatico/",
@@ -285,7 +270,7 @@
     "urgente": false
   },
   {
-    "id": 20,
+    "id": 19,
     "titulo": "Gás natural: Retrato da captura rentista",
     "veiculo": "Outras Palavras",
     "link": "https://outraspalavras.net/crise-brasileira/gas-natural-retrato-da-captura-rentista/",
@@ -300,7 +285,7 @@
     "urgente": false
   },
   {
-    "id": 21,
+    "id": 20,
     "titulo": "Radicalidade no discurso, impotência na prática",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2027/01/01/radicalidade-no-discurso-impotencia-na-pratica/?utm_source=rss&utm_medium=rss&utm_campaign=radicalidade-no-discurso-impotencia-na-pratica",
@@ -310,12 +295,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2027-01-01",
-    "hora": "Há 5h",
+    "hora": "Há 11h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 22,
+    "id": 21,
     "titulo": "João Amazonas, 115 anos: um revolucionário que fez da resistência e da luta pelo socialismo uma causa histórica",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2027/01/01/joao-amazonas-115-anos-um-revolucionario-que-fez-da-resistencia-e-da-luta-pelo-socialismo-uma-causa-historica/?utm_source=rss&utm_medium=rss&utm_campaign=joao-amazonas-115-anos-um-revolucionario-que-fez-da-resistencia-e-da-luta-pelo-socialismo-uma-causa-historica",
@@ -325,12 +310,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Norte",
     "data_dia": "2027-01-01",
-    "hora": "Há 6h",
+    "hora": "Há 11h",
     "tempo_leitura": "2 min de leitura",
     "urgente": false
   },
   {
-    "id": 23,
+    "id": 22,
     "titulo": "Com plano para IA, Brasil avança para alcançar soberania tecnológica e digital",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2027/01/01/com-plano-para-ia-brasil-avanca-para-alcancar-soberania-tecnologica-e-digital/?utm_source=rss&utm_medium=rss&utm_campaign=com-plano-para-ia-brasil-avanca-para-alcancar-soberania-tecnologica-e-digital",
@@ -340,12 +325,12 @@
     "categoria_label": "📢 Notícias do Povo",
     "regiao": "Nacional",
     "data_dia": "2027-01-01",
-    "hora": "Há 7h",
+    "hora": "Há 13h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 24,
+    "id": 23,
     "titulo": "Trabalho, consciência e desenvolvimento: os comunistas diante do empreendedorismo",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/31/trabalho-consciencia-e-desenvolvimento-os-comunistas-diante-do-empreendedorismo/?utm_source=rss&utm_medium=rss&utm_campaign=trabalho-consciencia-e-desenvolvimento-os-comunistas-diante-do-empreendedorismo",
@@ -360,7 +345,7 @@
     "urgente": false
   },
   {
-    "id": 25,
+    "id": 24,
     "titulo": "Lula deve priorizar desenvolvimento, crescimento e empregos de qualidade, diz Nádia Campeão",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/31/lula-deve-priorizar-desenvolvimento-crescimento-e-empregos-de-qualidade-diz-nadia-campeao/?utm_source=rss&utm_medium=rss&utm_campaign=lula-deve-priorizar-desenvolvimento-crescimento-e-empregos-de-qualidade-diz-nadia-campeao",
@@ -375,7 +360,7 @@
     "urgente": false
   },
   {
-    "id": 26,
+    "id": 25,
     "titulo": "Das periferias aos laboratórios, MCTI abre caminhos para novos cientistas",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/31/das-periferias-aos-laboratorios-mcti-abre-caminhos-para-novos-cientistas/?utm_source=rss&utm_medium=rss&utm_campaign=das-periferias-aos-laboratorios-mcti-abre-caminhos-para-novos-cientistas",
@@ -390,7 +375,7 @@
     "urgente": false
   },
   {
-    "id": 27,
+    "id": 26,
     "titulo": "Bens apreendidos do crime podem gerar R$ 800 milhões para políticas públicas",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/31/bens-apreendidos-do-crime-podem-gerar-r-800-milhoes-para-politicas-publicas/?utm_source=rss&utm_medium=rss&utm_campaign=bens-apreendidos-do-crime-podem-gerar-r-800-milhoes-para-politicas-publicas",
@@ -405,7 +390,7 @@
     "urgente": false
   },
   {
-    "id": 28,
+    "id": 27,
     "titulo": "Lula finaliza ministério e diz esperar compromisso com votações no Congresso",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/31/lula-finaliza-ministerio-e-diz-esperar-compromisso-com-votacoes-no-congresso/?utm_source=rss&utm_medium=rss&utm_campaign=lula-finaliza-ministerio-e-diz-esperar-compromisso-com-votacoes-no-congresso",
@@ -420,7 +405,7 @@
     "urgente": false
   },
   {
-    "id": 29,
+    "id": 28,
     "titulo": "Luciana Santos será ministra do Empreendedorismo no 4º governo Lula",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/30/luciana-santos-sera-ministra-do-empreendedorismo-no-4o-governo-lula/?utm_source=rss&utm_medium=rss&utm_campaign=luciana-santos-sera-ministra-do-empreendedorismo-no-4o-governo-lula",
@@ -435,7 +420,7 @@
     "urgente": false
   },
   {
-    "id": 30,
+    "id": 29,
     "titulo": "Com Luciana Santos, mulheres ganham força na ciência brasileira",
     "veiculo": "Vermelho",
     "link": "https://vermelho.org.br/2026/12/30/com-luciana-santos-mulheres-ganham-forca-na-ciencia-brasileira/?utm_source=rss&utm_medium=rss&utm_campaign=com-luciana-santos-mulheres-ganham-forca-na-ciencia-brasileira",
@@ -450,7 +435,7 @@
     "urgente": false
   },
   {
-    "id": 31,
+    "id": 30,
     "titulo": "Decreto consolida marco para produzir no Brasil tecnologias estratégicas do SUS — Ministério da Saúde",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT1Q5T3hDZ09VQmFCNzA0MGJsQUwxR0Z0YVJld3BrUE1pczlUNnNlNXA5OUdUQ2JBQzVzZTRfSFBkd0hZQ1UxS0hiLVFrcnc5MG9NR0pRUGR3bFhNUmxqdE02cG9UT0QxMkJZTVNJSTZzTWU5OWJEQjFXMXMxN3VERGQwTC1DQmVMTGhKRWxPSzN5TXBiOGJQMjc4TE5YWjlESURhVWZFX1JaMkpKWVVudUY5aGQ4a0d6Yzg0SXRxSVBXM0FhOU5rOFBUWDhBeG1Yek5hamJNVDhDQQ?oc=5",
@@ -465,7 +450,7 @@
     "urgente": false
   },
   {
-    "id": 32,
+    "id": 31,
     "titulo": "Lula e o tempo do SUS -",
     "veiculo": "A Terra e Redonda",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DMjBqcWFueUlYZWhSNWdtamJkLUhzc243RURBV25VYUNJRjJLRUhWOGI1QTljSThPdURaaFdUNWsxNDNIanJDUmlIUzlxV2M5RTR0endUMGMzMWJkbnAtd3JB?oc=5",
@@ -475,27 +460,12 @@
     "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
     "data_dia": "2027-01-01",
-    "hora": "Há 3h",
+    "hora": "Há 9h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
   {
-    "id": 33,
-    "titulo": "Alerta aos esportistas: ministério da saúde reforça cuidados para corredores durante ondas de calor",
-    "veiculo": "Agência Gov",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkltVDQ2V0xkTkhGVmFBNHNmMnE3eTFZbXl1VEVKM2Q1dlZYOHJ0am5BT1JIR3dZWHhVUGhIVm9NUlpsQW00dWVSbGh6OVI1N29SS0NrTEJ1V0JWdnl3b2ZrWlc2eWU4X0h4VG9hczlGUmNkUnNNOVI3XzBUTXdUWEd6V3FxdFIzcWY3MmhPN3ZNOVhScFE3Um55eVRZaTJfZVBNSmtVNnhXZmM3d3FOM0lnb2gwSnBIb3p5OWFB?oc=5",
-    "resumo": "Alerta aos esportistas: ministério da saúde reforça cuidados para corredores durante ondas de calor  Agência Gov",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-30",
-    "hora": "30/12 21:02",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 34,
+    "id": 32,
     "titulo": "Experiência do Consultório na Rua de Campina Grande é selecionada pelo Ministério da Saúde e integra e-book nacional",
     "veiculo": "Prefeitura de Campina Grande",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdHlYY0FJRy1HYWpUaHhtNEJRMnRBRW44OFdCRUNaQmpISUVBTFBPOWJtVUp0VEczV211NjNVLTJjYUZCWmxJRmVwNHZtYkVsWkZxSXpRSS1QN1RuMTgtZ0I5Q1pPSE9tTzJCQ2J5RnNJaUFYRUZXTTlhN2NpYm9CbTgxdVFuTlhTS24yOW9xYzM3aXV4R29KajBpMjRNSlFRREVTVFN5QzUtTEstSGdSUEdnWTFwc1A1MnBHb01TcndyTUJfZGhBelFSSUFaRjd1M0gtY1Y3TFJiRTIwbHFlT0lpaw?oc=5",
@@ -510,67 +480,7 @@
     "urgente": false
   },
   {
-    "id": 35,
-    "titulo": "Lula sanciona Orçamento de 2027 com vetos e mantém reajuste de auxílio-moradia de parlamentares",
-    "veiculo": "Rádio Metrópole",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNGtvNXBHVXhLaVRhR3ppSGhZbl9idmNSd2dmeC1nQVlHUHc4YWpWZ3RKQVlBUEI0RDBhVXVKR1EwVUxXUllMU214aUJWYXp5aldBUTBFd2hCSHFkc2JHT2Q4b3ZvMmpSTWpLNnNnbmZxaDRBVEFPYjhzSDF3ZV9hRkk1MFhMU05mQ19MRlE4MTlXVGVxajF4bGhaVHpndGxRWnlDdlFuOWRSWnhONFFaQ0FCcUFSQUgwZkNFVm8tYUV5bDQtTFpNOFJSdkp3Y2lvR2I5VGw4OFFpeEpSTGUw?oc=5",
-    "resumo": "Lula sanciona Orçamento de 2027 com vetos e mantém reajuste de auxílio-moradia de parlamentares  Rádio Metrópole",
-    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
-    "categoria": "geral",
-    "categoria_label": "📢 Notícias do Povo",
-    "regiao": "Nacional",
-    "data_dia": "2027-01-01",
-    "hora": "Há 2h",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": true
-  },
-  {
-    "id": 36,
-    "titulo": "Ministério da Saúde aciona Força Nacional do SUS para enfrentamento às ondas de calor extremo no Rio de Janeiro (RJ)",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQjNPM0ZmcEpkeWtiTUEwbWJfZ044OVBycHIxSllEQ1AwVWNOVGFJZnJpZ3VpUnVQdGpKU0dJSGdxM2IyTzM3TDFIR2d3X1dQbzY4bUFaUU1ndWc0Z0RPSmJ5MkU2cHgzcE5GUFBCa3pMaE9UNGFkWlJESExpRGpZc2g4YWRCdlJ1WVRjMDVfeWtFVmdNMTA2cWFzRWZaWl8wenJQR0ZUNHNxRjR2d2xLNVFCclVoWGRBWldqUkl1SHRGRlZvNVJzTWhkVG1mcE5IdU45aEVEYzJzY2VhSXN1c3BHdXRybmdvYjRwbFk3cnBncWFpcUwySzJBMDd2ZUpmUUFiZVNuQi0?oc=5",
-    "resumo": "Ministério da Saúde aciona Força Nacional do SUS para enfrentamento às ondas de calor extremo no Rio de Janeiro (RJ)  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Sudeste",
-    "data_dia": "2026-12-29",
-    "hora": "29/12 21:27",
-    "tempo_leitura": "2 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 37,
-    "titulo": "Calor extremo: Saúde publica orientações para proteger idosos",
-    "veiculo": "Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVJvSGJUOThJWWJPcTctc1E3WWxMS092LU55bXFIX1FGeGZLLVZqYlZLeWlHN2hESGlhMHh2dW9wTHF6WTg4SnV3UE1qOFF4bEZIMzdpdnJGT3RtdGNyMmE5M0FteDA4X0wwYmt3cXpYWGpUYUlTM0IxWXdaZzlFVkxKdFJzeExlSmk4cVRKVC1MVUJGd3owWlhjeTgxVk43Q1BCZ3ByMEpMOFA2dld5RXpmQVY0WnMtUEE?oc=5",
-    "resumo": "Calor extremo: Saúde publica orientações para proteger idosos  Agência Brasil",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-30",
-    "hora": "30/12 12:14",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 38,
-    "titulo": "Ministério da Saúde reforça orientações para proteger pessoas idosas do calor extremo",
-    "veiculo": "Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRVN4M1NkLTFZNmtHNVNkSDlWNlcza1ZhMFRsVTRuZ2ZBdW1lTzhhZEZVWThCa1B5NU16T0l4aGo3ZWxEMGVJMmQ0RjRaeGZHWk5wWXlPVkUwVXZRYVQ3YW12bEtLTDk4OXNxQmU5QUxmYTlGSVZtakdGVVpobW1WTG5falpPdzFwaEhwcVl3eGpvcExYVEJWZVNFQ0NqaU84LTBkWkdqcnRSejN4Q2paS0hGM3BIb09ZQTdrVXJrcGd0V3hNSnBRRGFjbDVQaDZhZlJweGdONnM1QmNhMjRfMHZR?oc=5",
-    "resumo": "Ministério da Saúde reforça orientações para proteger pessoas idosas do calor extremo  Governo Federal",
-    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
-    "categoria": "social",
-    "categoria_label": "🏛️ Políticas Públicas",
-    "regiao": "Nacional",
-    "data_dia": "2026-12-30",
-    "hora": "30/12 10:28",
-    "tempo_leitura": "1 min de leitura",
-    "urgente": false
-  },
-  {
-    "id": 39,
+    "id": 33,
     "titulo": "Covid-19: crianças e idosos concentram 74% das hospitalizações e Ministério da Saúde reforça importância da vacinação",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQmJTbHdCMVNGc0Y4ZEhDTGJEQzh5T3N5UFZ2YkRpYUtfaEFQS3lPeUpJY3JyVVoxNnQ5NUdWREpieWxNOUNZSjJvMGpTTzRUYVY1TFBjM1g5YXhiZEFxQXh5YWg0bzhqLWxUQ20tTjkwZmJSUm9xSVNFSzdmUHJFV0NXSS1GQV9XSDJkWk1QdGI5VE9UVlFIaEJKSUJ2YlE2dy01TnRsSnNXTjltOVc0V29OUVJsVUJPQ0NKNzRhMjRXTW5WdjlPRk4wUWNBN2xfZnJGLVdhWW5LSm5MODl0QU9La0xtU25KWHR6OVhDUkxnU09mdjFDVk5kSVBXN0RMRWhMaThQZjdpdw?oc=5",
@@ -585,7 +495,37 @@
     "urgente": false
   },
   {
-    "id": 40,
+    "id": 34,
+    "titulo": "Ministério da Saúde aciona Força Nacional do SUS para enfrentamento às ondas de calor extremo no Rio de Janeiro (RJ)",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQjNPM0ZmcEpkeWtiTUEwbWJfZ044OVBycHIxSllEQ1AwVWNOVGFJZnJpZ3VpUnVQdGpKU0dJSGdxM2IyTzM3TDFIR2d3X1dQbzY4bUFaUU1ndWc0Z0RPSmJ5MkU2cHgzcE5GUFBCa3pMaE9UNGFkWlJESExpRGpZc2g4YWRCdlJ1WVRjMDVfeWtFVmdNMTA2cWFzRWZaWl8wenJQR0ZUNHNxRjR2d2xLNVFCclVoWGRBWldqUkl1SHRGRlZvNVJzTWhkVG1mcE5IdU45aEVEYzJzY2VhSXN1c3BHdXRybmdvYjRwbFk3cnBncWFpcUwySzJBMDd2ZUpmUUFiZVNuQi0?oc=5",
+    "resumo": "Ministério da Saúde aciona Força Nacional do SUS para enfrentamento às ondas de calor extremo no Rio de Janeiro (RJ)  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Sudeste",
+    "data_dia": "2026-12-29",
+    "hora": "29/12 21:27",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 35,
+    "titulo": "Ministério da Saúde reforça orientações para proteger pessoas idosas do calor extremo",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRVN4M1NkLTFZNmtHNVNkSDlWNlcza1ZhMFRsVTRuZ2ZBdW1lTzhhZEZVWThCa1B5NU16T0l4aGo3ZWxEMGVJMmQ0RjRaeGZHWk5wWXlPVkUwVXZRYVQ3YW12bEtLTDk4OXNxQmU5QUxmYTlGSVZtakdGVVpobW1WTG5falpPdzFwaEhwcVl3eGpvcExYVEJWZVNFQ0NqaU84LTBkWkdqcnRSejN4Q2paS0hGM3BIb09ZQTdrVXJrcGd0V3hNSnBRRGFjbDVQaDZhZlJweGdONnM1QmNhMjRfMHZR?oc=5",
+    "resumo": "Ministério da Saúde reforça orientações para proteger pessoas idosas do calor extremo  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-30",
+    "hora": "30/12 10:28",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 36,
     "titulo": "Ministério da Saúde reforça prevenção contra dengue diante do período de sazonalidade das arboviroses",
     "veiculo": "Governo Federal",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVnNrN2pzejBTekhsaFRKUThHcUVKWElDVndWazJWR2JweUJUSVZudkttSjdiTmlkNnAyMmhSSEdwRmdrV3M1ZkFNN21tNnk4SVJMUFJKTzZMWGRsWlRvaTF0eW5BMVdwdDBhRW9GSkVnenZtZ0R0OGJEVUZqRDl5NG9xcFZHRFFUc1dpd2lvWkpleXRfT0tEdHdEVXZjbFVpM05mLW16dVN0ZGM2WHBLY2hCMmRSZ0stTy0xUVhac01tNU9CaGE2bVBQWjRuX1hNakVwcVB3LUo0TGoxUUlHLXlXWVhYODdOclUtOTdOUmV3ekVqT1RN?oc=5",
@@ -600,17 +540,77 @@
     "urgente": false
   },
   {
-    "id": 41,
-    "titulo": "Eleições em 2027 testam avanço da ultradireita na Europa e continuidade de Milei",
-    "veiculo": "Folha de S.Paulo",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3JDLTlaZEhMMkxiUEIyWFZnRVQ0V0NOaGU2d1IxTW1DQVl2bDh1TWRteC1Ca2VKZHZwaEZBSUNlT2xVd2dhaHMtMXdvZUZjUHpKdTZMM20xSFBkaEhSdVkyaEwwVl96Y01ReDBIVFU3Z1puVTlxYkhkaXJZNDhhZ2VkUHdVeHVtcVZxZDBiS1FKc1dJYV9kZWJaNG1UdFNDNjAwcTlPVThidkk5SnByMGJmRVh3Tm1LenlSSWlYTXN4djRVRWhGdmxn?oc=5",
-    "resumo": "Eleições em 2027 testam avanço da ultradireita na Europa e continuidade de Milei  Folha de S.Paulo",
-    "imagem": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=800&q=80",
-    "categoria": "eleicoes",
-    "categoria_label": "🗳️ Eleições & Campanhas",
+    "id": 37,
+    "titulo": "Ministério da Saúde reforça cuidados para corredores durante ondas de calor",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSEZobE1QaElfSEt5NEczR1NwZ3pwUjZOQWV3RWMybU5NdGNBYkUyTVFIcU8xQ1dGZ05fRm1qdkVjbnBQTGZpdXJoZ2ZJMk5iYThFQnlVNktaYXBkdjVjSHVGeGJWYjhfdG1uVDhYSS1MeWJoR1pEMGU4RVBIVHlBSjJzN0lhMzUzWmJ4a3BLVXdrOWhGVHA5TjBoNlBaN2tiTzF0bDJGLTVVc2NnMS02TXJQQUdXZ3gwZ0dCMlVTMlQxLXZsS2NkQWVLVXFIT29aeC0xRg?oc=5",
+    "resumo": "Ministério da Saúde reforça cuidados para corredores durante ondas de calor  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
     "regiao": "Nacional",
+    "data_dia": "2026-12-30",
+    "hora": "30/12 21:02",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 38,
+    "titulo": "Força Nacional do SUS inicia ação no Rio de Janeiro para reforçar a resposta da rede de saúde ao calor extremo",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPYU9IOV9jZkR1RWdDaGlWYmdoV3FUbHpFcDFPc3NmWGFQQTljVjJIekdrNmgwYmluLVFMaVNQZ1lrX3pzRXU0Z3k4MFNqRU9wa3Q4cnZ2TmNxekJ2VHFlbWNKMUlaQ0RKeFNWY0RZaWZsc2hzTFQxMXZOUmVjWVpFWlo2SUVoWWROX3FOdnNFTjJrS3dOOWVjbXpxa1V3Z1JrRlVhOF96cy1zXzZ5Mk51ZnJ2TEttbVdDWFkwOWx3SjJCcW1FMTlHV1ZrZjNPQTc2ck80N0VfVXE2TUxEaTB3WTlYZkY1QVV0RUl4V0FuWEFmSHh0Tlc5RkFzOFZtb09Vc2Q4?oc=5",
+    "resumo": "Força Nacional do SUS inicia ação no Rio de Janeiro para reforçar a resposta da rede de saúde ao calor extremo  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Sudeste",
+    "data_dia": "2026-12-30",
+    "hora": "30/12 19:52",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 39,
+    "titulo": "Ministério da Saúde destina R$ 21,9 milhões para reforçar cuidado com idosos durante calor extremo no Rio de Janeiro",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOd2lKYzZrSEFOXzNkaUJWSm81TU41eUVnVVVoYjNPQnhkemQzdG9MVktJUEEyTXFUclE1amJxc0x3bEZ1ZjFwX3ZwQ0pBaEd5T3R5bk9nUjNwcUtad0VERkhPMDFzR2F1eTRjcTFlcXFlZkNLLTVyWV9LSXMzaVRnMHRtWVBEQnp2Y2NHVFJHSHVIZnM4NGtkMFFEQVZZWkQzSmJjLWZKNDFTbWV4RENZNVQ3UERLa0tRVm1MZ0hqSW11MkhVZ0xhWUp3MDJndDFRdW9nM1ZsYkxsaUJmNFlfT0hkcWwwdUFWU0Y3SG01UXprSXp5NXNBY0tNX3lfOEdoQmdsV3FRMDlmUQ?oc=5",
+    "resumo": "Ministério da Saúde destina R$ 21,9 milhões para reforçar cuidado com idosos durante calor extremo no Rio de Janeiro  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Sudeste",
     "data_dia": "2026-12-31",
-    "hora": "Há 16h",
+    "hora": "31/12 13:57",
+    "tempo_leitura": "2 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 40,
+    "titulo": "Ministério da Saúde alerta para aumento do calor e reforça medidas de proteção para o Ano Novo",
+    "veiculo": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUNES2tPTk05WjQwdS1OeThTaS13VWt5YV9ZT3E3MEFBM3VUMFdGMWpabUd6V2FtZW5uZVRkbkpFQ1pqbHI5TUxHejZwT0NNVElJVldoTkpqYzhhLXlza1NuOTRRTURWNFVKZWtaN0FqNGlYZ2diM1JiT3RXUFNzZlpUQkN3R2Z6TGtkR0YyZ0ExYl96QkMzbUhjRjQ2MXZCeE9wVmJiMDZ6emp5R3NZZlVLeHFFQlpqVkFpczMzSGtCaU1vaVc3d2Q0OW5UenNNOFRZWk9YQnhEaFEwYmZvbVJwdjlZTjNrc0R6bF9R?oc=5",
+    "resumo": "Ministério da Saúde alerta para aumento do calor e reforça medidas de proteção para o Ano Novo  Governo Federal",
+    "imagem": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
+    "categoria": "social",
+    "categoria_label": "🏛️ Políticas Públicas",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-28",
+    "hora": "28/12 13:47",
+    "tempo_leitura": "1 min de leitura",
+    "urgente": false
+  },
+  {
+    "id": 41,
+    "titulo": "Diretório do PT de Aracaju ratifica apoio ao prefeito Edvaldo Nogueira",
+    "veiculo": "Prefeitura de Aracaju",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzRzQ2dlV2tIVHVwWWlHVk5IYXZxNHVyZUdBZ1ppUU5qMEFQeXc5STlqbEw1bWJMUDc1OGF1MmdZWVJPWWFoZlVCUTY2Qm1EaS1iOGtqM2psSFpwUHBrSVZEUHFWd3VIeU16ejk4RWRDZVBwZzVyMTYzUlFyZlVseG5HcHRGM2l2dFdwQ2JaRHd3ZXVVd0djT2ZlQTZlZFNCYlUzZEpKaEVOdHp0RWdZNTA2UVVRQQ?oc=5",
+    "resumo": "Diretório do PT de Aracaju ratifica apoio ao prefeito Edvaldo Nogueira  Prefeitura de Aracaju",
+    "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+    "categoria": "geral",
+    "categoria_label": "📢 Notícias do Povo",
+    "regiao": "Nacional",
+    "data_dia": "2026-12-29",
+    "hora": "29/12 22:54",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   },
@@ -625,7 +625,7 @@
     "categoria_label": "📈 Conquistas & Economia",
     "regiao": "Nacional",
     "data_dia": "2027-01-01",
-    "hora": "Há 4h",
+    "hora": "Há 9h",
     "tempo_leitura": "1 min de leitura",
     "urgente": false
   }
